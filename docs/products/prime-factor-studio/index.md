@@ -198,8 +198,11 @@ hide:
 
       <!-- Clear Primary CTA Hierarchy -->
       <div class="ec-actions-row" style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.85rem;">
+        <a href="https://link.amazon/B0cxKFY1f" target="_blank" rel="noopener noreferrer" class="ec-btn-primary" style="background-color: #FF9900; border-color: #FF9900; color: #0F172A; flex: 1; min-width: 220px; text-align: center; justify-content: center; font-weight: 800;">
+          Order on Amazon ($46.00) ↗
+        </a>
         <a href="https://www.etsy.com/listing/4600598672/prime-factorization-towers-gcf-lcm-kit" target="_blank" rel="noopener noreferrer" class="ec-btn-primary" style="background-color: #f1641e; border-color: #f1641e; color: #ffffff; flex: 1; min-width: 220px; text-align: center; justify-content: center; font-weight: 800;">
-          Order Complete Boxed Kit on Etsy ($46.00) ↗
+          Order on Etsy ($46.00) ↗
         </a>
         <a href="../../lab/prime-factor-studio/" class="ec-btn-secondary" style="border-color: #10B981; color: #10B981; font-weight: 700;">
           Try Free 2D Prime Lab ⛶

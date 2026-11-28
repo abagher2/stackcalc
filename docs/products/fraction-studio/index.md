@@ -204,8 +204,11 @@ hide:
 
       <!-- Clear Primary CTA Hierarchy -->
       <div class="ec-actions-row" style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 0.85rem;">
+        <a href="https://link.amazon/B03oJWVkT" target="_blank" rel="noopener noreferrer" class="ec-btn-primary" style="background-color: #FF9900; border-color: #FF9900; color: #0F172A; flex: 1; min-width: 220px; text-align: center; justify-content: center; font-weight: 800;">
+          Order on Amazon ($48.00) ↗
+        </a>
         <a href="https://www.etsy.com/listing/4600567381/fraction-towers-equivalency-blocks-4-in" target="_blank" rel="noopener noreferrer" class="ec-btn-primary" style="background-color: #f1641e; border-color: #f1641e; color: #ffffff; flex: 1; min-width: 220px; text-align: center; justify-content: center; font-weight: 800;">
-          Order Complete Boxed Kit on Etsy ($48.00) ↗
+          Order on Etsy ($48.00) ↗
         </a>
         <a href="../../lab/fraction-studio/" class="ec-btn-secondary" style="border-color: #38BDF8; color: #38BDF8; font-weight: 700;">
           Try Free 2D Fraction Lab ⛶
