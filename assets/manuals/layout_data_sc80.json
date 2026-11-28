@@ -318,7 +318,7 @@
       "alphaLabel" : "J",
       "blueAction" : "medDoseToMassRate",
       "blueBitmapIdentifier" : "operation.510",
-      "blueLabel" : "MGH",
+      "blueLabel" : "mg\/h",
       "col" : 3,
       "cx" : 41.75,
       "cy" : 78.625,

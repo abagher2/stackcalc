@@ -243,7 +243,7 @@
       "isShiftYellow" : false,
       "primaryAction" : "sysLog2",
       "primaryBitmapIdentifier" : "operation.534",
-      "primaryLabel" : "lg",
+      "primaryLabel" : "log₂",
       "row" : 1,
       "w" : 7,
       "yellowAction" : "oct",
