@@ -538,6 +538,155 @@ BOOK_COVER_SPECS = {
         isbn_digits="",
         price_label="",
     ),
+    "bridges": CurriculumBookCoverSpec(
+        book_id="bridges",
+        title_line_1="BRIDGES IN MATH",
+        title_line_2="GRADES 3–6 LAB",
+        subtitle="Open Number Lines, Ratio Tables, Open Arrays & Fraction Towers with Stack Verification (Grades 3–6)",
+        edition_badge="THE STACKCALC LIBRARY  •  GRADES 3–6 (SC-6)  •  10 UNITS / 1,000 PROBLEMS",
+        accent_hex="#059669",
+        category_line="MATHEMATICS  /  BRIDGES IN MATHEMATICS COMPANION WORKBOOK (GRADES 3–6)",
+        hook_line_1="Master Open Number Lines, Ratio Tables,",
+        hook_line_2="and Open Arrays—hands-on and verified.",
+        paragraph_1_html=(
+            "The <b>Bridges in Mathematics</b> visual models—Open Number Line jumps, Give &amp; Take compensation, "
+            "Constant Difference, Ratio Tables, 4-Part Open Arrays, and Money &amp; Clock Fraction Models—build "
+            "deep number sense when students pair them with physical math blocks and verify every step on the "
+            "<b>StackCalc SC-6</b> stack."
+        ),
+        paragraph_2_html=(
+            "100% self-contained for Grades 3–6 classrooms, intervention labs, and homeschooling families, "
+            "this section-by-section companion delivers <b>10 Units and 45 Sections</b>, 90 Practice A &amp; B worksheets "
+            "(900 problems), <b>10 End-of-Unit Mastery Quizzes</b> (100 items), complete back-of-book answer keys "
+            "with paper-and-pencil setups, and <b>3D Block Studio (PLACE-01, PRIME-01, FRAC-01) &amp; SC-6 Reference Guides</b>."
+        ),
+        inside_note_html=(
+            "<b>Inside the Grades 3–6 Bridges Companion:</b> 10 Units &amp; 45 Sections  •  90 Practice A &amp; B Worksheets (900 problems)  "
+            "•  10 End-of-Unit Mastery Quizzes (100 items)  •  Complete Back-of-Book Answer Keys &amp; 3D Block Studio Guides  •  128 Pages."
+        ),
+        isbn_hyphenated="",
+        isbn_digits="",
+        price_label="",
+    ),
+    "bridges_g3": CurriculumBookCoverSpec(
+        book_id="bridges_g3",
+        title_line_1="BRIDGES IN MATH",
+        title_line_2="GRADE 3 LAB",
+        subtitle="Section-by-Section Guide: Open Number Lines, Loops & Groups, Arrays & Fractions (Grade 3)",
+        edition_badge="THE STACKCALC LIBRARY  •  GRADE 3 (SC-6)  •  8 UNITS / 32 MODULES / 720 PROBLEMS",
+        accent_hex="#0D9488",
+        category_line="MATHEMATICS  /  BRIDGES IN MATHEMATICS GRADE 3 COMPANION WORKBOOK",
+        hook_line_1="Every Grade 3 Bridges unit and module—",
+        hook_line_2="taught with stories, blocks, and the stack.",
+        paragraph_1_html=(
+            "Aligned section-by-section to all <b>8 Units and 32 Modules (1.1–8.4)</b> of <b>Bridges in Mathematics Grade 3</b>, "
+            "this lab workbook brings <i>Addition &amp; Subtraction Patterns</i>, <i>Introduction to Multiplication</i>, "
+            "<i>Multi-Digit Addition &amp; Subtraction</i>, <i>Measurement &amp; Fractions</i>, <i>Multiplication, Division &amp; Area</i>, "
+            "<i>Geometry</i>, <i>Extending Multiplication &amp; Fractions</i>, and <i>Bridge Design &amp; Construction</i> to life."
+        ),
+        paragraph_2_html=(
+            "Every module pairs an illustrated Unit Story Introduction, two worked examples, and two independent "
+            "Bridges methods with physical 3D math blocks (<b>Place Value Blocks, Prime Factor Blocks, 84 mm Fraction Bars</b>) "
+            "and step-by-step verification on the <b>StackCalc SC-6</b>—including <b>64 Practice A &amp; B worksheets (640 problems)</b>, "
+            "<b>8 End-of-Unit Mastery Quizzes (80 problems)</b>, and complete back-of-book answer keys with worked paper setups."
+        ),
+        inside_note_html=(
+            "<b>Inside the Grade 3 Bridges Lab:</b> 8 Official Units &amp; 32 Modules (1.1–8.4)  •  64 Practice A &amp; B Worksheets (640 problems)  "
+            "•  8 End-of-Unit Mastery Quizzes (80 items)  •  Complete Worked-Setup Answer Keys &amp; 3D Block Guides  •  108 Pages."
+        ),
+        isbn_hyphenated="",
+        isbn_digits="",
+        price_label="",
+    ),
+    "bridges_g4": CurriculumBookCoverSpec(
+        book_id="bridges_g4",
+        title_line_1="BRIDGES IN MATH",
+        title_line_2="GRADE 4 LAB",
+        subtitle="Section-by-Section Guide: Ratio Tables, 4-Part Open Arrays, Fractions, Decimals & Angles (Grade 4)",
+        edition_badge="THE STACKCALC LIBRARY  •  GRADE 4 (SC-6)  •  8 UNITS / 32 MODULES / 720 PROBLEMS",
+        accent_hex="#059669",
+        category_line="MATHEMATICS  /  BRIDGES IN MATHEMATICS GRADE 4 COMPANION WORKBOOK",
+        hook_line_1="Master Ratio Tables, 4-Part Open Arrays,",
+        hook_line_2="and Fraction Benchmarks—section by section.",
+        paragraph_1_html=(
+            "Aligned section-by-section to all <b>8 Units and 32 Modules (1.1–8.4)</b> of <b>Bridges in Mathematics Grade 4</b>, "
+            "this lab workbook covers <i>Multiplicative Thinking</i>, <i>Multi-Digit Multiplication &amp; Early Division</i>, "
+            "<i>Fractions &amp; Decimals</i>, <i>Addition, Subtraction &amp; Measurement</i>, <i>Geometry &amp; Measurement</i>, "
+            "<i>Multiplication &amp; Division, Data &amp; Fractions</i>, <i>Extending Fractions, Decimals &amp; Multiplication</i>, and <i>Playground Design</i>."
+        ),
+        paragraph_2_html=(
+            "Every module pairs an illustrated Unit Story Introduction, two worked examples, and two independent "
+            "Bridges methods with physical 3D math blocks (<b>Place Value Blocks, Prime Factor Blocks, 84 mm Fraction Bars</b>) "
+            "and step-by-step verification on the <b>StackCalc SC-6</b>—including <b>64 Practice A &amp; B worksheets (640 problems)</b>, "
+            "<b>8 End-of-Unit Mastery Quizzes (80 problems)</b>, and complete back-of-book answer keys with worked paper setups."
+        ),
+        inside_note_html=(
+            "<b>Inside the Grade 4 Bridges Lab:</b> 8 Official Units &amp; 32 Modules (1.1–8.4)  •  64 Practice A &amp; B Worksheets (640 problems)  "
+            "•  8 End-of-Unit Mastery Quizzes (80 items)  •  Complete Worked-Setup Answer Keys &amp; 3D Block Guides  •  108 Pages."
+        ),
+        isbn_hyphenated="",
+        isbn_digits="",
+        price_label="",
+    ),
+    "bridges_g5": CurriculumBookCoverSpec(
+        book_id="bridges_g5",
+        title_line_1="BRIDGES IN MATH",
+        title_line_2="GRADE 5 LAB",
+        subtitle="Section-by-Section Guide: 3D Volume, Money & Clock Fractions, Decimals & Solar Design (Grade 5)",
+        edition_badge="THE STACKCALC LIBRARY  •  GRADE 5 (SC-6)  •  8 UNITS / 32 MODULES / 720 PROBLEMS",
+        accent_hex="#0284C7",
+        category_line="MATHEMATICS  /  BRIDGES IN MATHEMATICS GRADE 5 COMPANION WORKBOOK",
+        hook_line_1="From 3D Prism Volume and Clock Fractions",
+        hook_line_2="to Decimal Grids—verified on the stack.",
+        paragraph_1_html=(
+            "Aligned section-by-section to all <b>8 Units and 32 Modules (1.1–8.4)</b> of <b>Bridges in Mathematics Grade 5</b>, "
+            "this lab workbook covers <i>Expressions, Equations &amp; Volume</i>, <i>Adding &amp; Subtracting Fractions</i>, "
+            "<i>Place Value &amp; Decimals</i>, <i>Multiplication &amp; Division with Decimals</i>, <i>Multiplying &amp; Dividing Fractions</i>, "
+            "<i>Graphing, Geometry &amp; Volume</i>, <i>Division &amp; Decimals</i>, and <i>Solar Design</i>."
+        ),
+        paragraph_2_html=(
+            "Every module pairs an illustrated Unit Story Introduction, two worked examples, and two independent "
+            "Bridges methods with physical 3D math blocks (<b>Place Value Blocks, Prime Factor Blocks, 84 mm Fraction Bars</b>) "
+            "and step-by-step verification on the <b>StackCalc SC-6</b>—including <b>64 Practice A &amp; B worksheets (640 problems)</b>, "
+            "<b>8 End-of-Unit Mastery Quizzes (80 problems)</b>, and complete back-of-book answer keys with worked paper setups."
+        ),
+        inside_note_html=(
+            "<b>Inside the Grade 5 Bridges Lab:</b> 8 Official Units &amp; 32 Modules (1.1–8.4)  •  64 Practice A &amp; B Worksheets (640 problems)  "
+            "•  8 End-of-Unit Mastery Quizzes (80 items)  •  Complete Worked-Setup Answer Keys &amp; 3D Block Guides  •  108 Pages."
+        ),
+        isbn_hyphenated="",
+        isbn_digits="",
+        price_label="",
+    ),
+    "bridges_blocks": CurriculumBookCoverSpec(
+        book_id="bridges_blocks",
+        title_line_1="BRIDGES IN MATH",
+        title_line_2="3D BLOCKS LAB",
+        subtitle="Hands-On 3D Block Studio Lessons, Worked Examples & SC-6 Checks for Bridges in Mathematics (Grades 3–5)",
+        edition_badge="THE STACKCALC LIBRARY  •  GRADES 3–5 (3D BLOCKS + SC-6)  •  8 UNITS / 32 LESSONS / 720 PROBLEMS",
+        accent_hex="#0D9488",
+        category_line="MATHEMATICS  /  BRIDGES IN MATHEMATICS HANDS-ON 3D BLOCK & SC-6 COMPANION (GRADES 3–5)",
+        hook_line_1="Every Bridges lesson that comes alive",
+        hook_line_2="with our 3D Block Studios—and the stack.",
+        paragraph_1_html=(
+            "Curated specifically for use with our three physical <b>3D Block Studios</b>—the <b>Place Value Studio (PLACE-01)</b>, "
+            "the <b>Prime Factor &amp; Ratio/Tape Studio (PRIME-01)</b>, and the <b>84 mm Fraction Studio (FRAC-01)</b>—this hands-on "
+            "companion brings the 32 core manipulatives-driven lessons of <b>Bridges in Mathematics (Grades 3–5)</b> to life."
+        ),
+        paragraph_2_html=(
+            "Every lesson is cross-referenced to its official Bridges Grade, Unit &amp; Module and includes <b>step-by-step physical "
+            "block-building instructions</b>, two worked examples solved with the blocks and Bridges visual models (Give &amp; Take, "
+            "Constant Difference, Doubling &amp; Halving, Ratio Tables, Tape Diagrams, and 84 mm Fraction Comparisons), and "
+            "<b>SC-6 calculator verification</b>—with 64 Practice A &amp; B sheets, 8 Unit Quizzes, and complete worked answer keys."
+        ),
+        inside_note_html=(
+            "<b>Inside the Bridges 3D Blocks Lab:</b> 8 Block Studio Units &amp; 32 Curated Bridges Lessons (Grades 3–5)  •  "
+            "64 Practice A &amp; B Worksheets (640 problems)  •  8 Unit Mastery Quizzes (80 items)  •  Complete Worked Keys  •  108 Pages."
+        ),
+        isbn_hyphenated="",
+        isbn_digits="",
+        price_label="",
+    ),
 }
 
 
@@ -733,6 +882,91 @@ def _draw_cover_centerpiece_illustration(
             ("Y", "GCF: 6", "#1E293B", "#94A3B8", "#FFFFFF"),
             ("X", "LCM: 36", "#0284C7", "#E0F2FE", "#FFFFFF"),
         ]
+        for idx_b, (lbl, val, fill_hex, lbl_hex, val_hex) in enumerate(stack_bars):
+            by = top_bar_y - idx_b * (bar_h + bar_gap)
+            c.setFillColor(to_color(fill_hex))
+            c.roundRect(bar_x, by, bar_w, bar_h, 4.5, fill=1, stroke=0)
+            c.setFont(FONT_MONO_BOLD, 9.5)
+            c.setFillColor(to_color(lbl_hex))
+            c.drawString(bar_x + 10.0, by + 8.5, lbl)
+            c.setFont(FONT_MONO_BOLD, 11.0)
+            c.setFillColor(to_color(val_hex))
+            c.drawRightString(bar_x + bar_w - 10.0, by + 8.0, val)
+
+    elif book_id in ("bridges", "bridges_blocks", "bridges_g3", "bridges_g4", "bridges_g5"):
+        left_x = cx - 170.0
+        base_y = cy - 66.0
+        w1, w2 = 82.0, 50.0
+        h1, h2 = 76.0, 52.0
+        if book_id == "bridges_blocks":
+            quads = [
+                (left_x, base_y + h2 + 4.0, w1, h1, "#0D9488", "PLACE-01 [+1]", "#FFFFFF"),
+                (left_x + w1 + 4.0, base_y + h2 + 4.0, w2, h1, "#F59E0B", "[2][3]", "#0F172A"),
+                (left_x, base_y, w1, h2, "#0284C7", "84mm FRAC-01", "#FFFFFF"),
+                (left_x + w1 + 4.0, base_y, w2, h2, "#E11D48", "A1:B1", "#FFFFFF"),
+            ]
+            stack_bars = [
+                ("T", "499 - 267", "#E6E1D3", "#64748B", "#475569"),
+                ("Z", "35×16=70×8", "#DCD6C6", "#475569", "#334155"),
+                ("Y", "2/3 = 4/6", "#1E293B", "#94A3B8", "#FFFFFF"),
+                ("X", "3D BLOCKS", "#0D9488", "#CCFBF1", "#FFFFFF"),
+            ]
+        elif book_id == "bridges_g3":
+            # Grade 3: Split Array 7 × 8 = (5 × 8) + (2 × 8) = 40 + 16 = 56 & 1/4 + 3/4 = 1
+            quads = [
+                (left_x, base_y + h2 + 4.0, w1, h1, "#0D9488", "5×8 = 40", "#FFFFFF"),
+                (left_x + w1 + 4.0, base_y + h2 + 4.0, w2, h1, "#F59E0B", "2×8=16", "#0F172A"),
+                (left_x, base_y, w1, h2, "#0284C7", "3/4 (63mm)", "#FFFFFF"),
+                (left_x + w1 + 4.0, base_y, w2, h2, "#E11D48", "1/4", "#FFFFFF"),
+            ]
+            stack_bars = [
+                ("T", "5 × 8 = 40", "#E6E1D3", "#64748B", "#475569"),
+                ("Z", "2 × 8 = 16", "#DCD6C6", "#475569", "#334155"),
+                ("Y", "40 + 16", "#1E293B", "#94A3B8", "#FFFFFF"),
+                ("X", "56", "#0D9488", "#CCFBF1", "#FFFFFF"),
+            ]
+        elif book_id == "bridges_g5":
+            # Grade 5: 3D Layer Volume (4×5)×3 = 60 & Money/Clock Fractions 3/4 + 2/5 = 1_3/20
+            quads = [
+                (left_x, base_y + h2 + 4.0, w1, h1, "#0284C7", "(4×5)×3=60", "#FFFFFF"),
+                (left_x + w1 + 4.0, base_y + h2 + 4.0, w2, h1, "#0D9488", "B = 20", "#FFFFFF"),
+                (left_x, base_y, w1, h2, "#059669", "3/4 = 75¢", "#FFFFFF"),
+                (left_x + w1 + 4.0, base_y, w2, h2, "#F59E0B", "2/5=40¢", "#0F172A"),
+            ]
+            stack_bars = [
+                ("T", "3/4 = 0.75", "#E6E1D3", "#64748B", "#475569"),
+                ("Z", "2/5 = 0.40", "#DCD6C6", "#475569", "#334155"),
+                ("Y", "115/100", "#1E293B", "#94A3B8", "#FFFFFF"),
+                ("X", "1_3/20", "#0284C7", "#E0F2FE", "#FFFFFF"),
+            ]
+        else:
+            # Grade 4 / Default Bridges: 4-Quadrant Open Array (26 × 14 = 200 + 80 + 60 + 24 = 364)
+            quads = [
+                (left_x, base_y + h2 + 4.0, w1, h1, "#059669", "20×10 = 200", "#FFFFFF"),
+                (left_x + w1 + 4.0, base_y + h2 + 4.0, w2, h1, "#0284C7", "6×10=60", "#FFFFFF"),
+                (left_x, base_y, w1, h2, "#F59E0B", "20×4 = 80", "#0F172A"),
+                (left_x + w1 + 4.0, base_y, w2, h2, "#E11D48", "6×4=24", "#FFFFFF"),
+            ]
+            stack_bars = [
+                ("T", "200 + 60", "#E6E1D3", "#64748B", "#475569"),
+                ("Z", "+ 80 + 24", "#DCD6C6", "#475569", "#334155"),
+                ("Y", "26 × 14", "#1E293B", "#94A3B8", "#FFFFFF"),
+                ("X", "364", "#059669", "#D1FAE5", "#FFFFFF"),
+            ]
+        for qx, qy, qw, qh, col_hex, lbl, txt_hex in quads:
+            c.setFillColor(to_color("#E2DDD0"))
+            c.roundRect(qx + 2.0, qy - 2.0, qw, qh, 4.5, fill=1, stroke=0)
+            c.setFillColor(to_color(col_hex))
+            c.roundRect(qx, qy, qw, qh, 4.5, fill=1, stroke=0)
+            c.setFont(FONT_MONO_BOLD, 9.5)
+            c.setFillColor(to_color(txt_hex))
+            c.drawCentredString(qx + qw * 0.5, qy + qh * 0.5 - 3.5, lbl)
+
+        bar_x = cx + 12.0
+        bar_w = 158.0
+        bar_h = 26.0
+        bar_gap = 10.0
+        top_bar_y = base_y + 3 * (bar_h + bar_gap)
         for idx_b, (lbl, val, fill_hex, lbl_hex, val_hex) in enumerate(stack_bars):
             by = top_bar_y - idx_b * (bar_h + bar_gap)
             c.setFillColor(to_color(fill_hex))

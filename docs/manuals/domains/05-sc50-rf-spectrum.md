@@ -912,14 +912,14 @@ For our CubeSat transmitting at $f_0 = 437.0\text{ MHz}$ ($4.37 \times 10^8\text
 
 ## Rescuing Weak Telemetry Signals and Auditing Channel Capacity on the Stack
 
-The **SC-50** executes two-stage and multi-stage Friis noise cascades ({{key:NF}} taking $F_1$ in Register $Z$, $F_2$ in Register $Y$, and linear gain $G_1$ in Register $X$), thermal noise floor evaluation ({{key:Pₙ}}, {{key:T₀}}, {{key:kB}}), third-order intermodulation and spurious-free dynamic range ({{key:IP3}}, {{key:FDR}}), Shannon–Hartley channel capacity ({{key:C/B}}), and Doppler / monostatic radar cross-section scaling ({{key:Δf}}, {{key:RCS}}) directly on the RPN stack, while providing **Bidirectional Equation Solver Workspaces** ({{key:SOLVE}} / {{key:XEQ}}) for {{key:NF}} (`F = A + (B - 1) / G`, softkeys {{keycap:F}}, {{keycap:A}}, {{keycap:B}}, {{keycap:G}}) and {{key:C/B}} (`C = B × LN(1 + S) / LN(2)`, softkeys {{keycap:C}}, {{keycap:B}}, {{keycap:S}}):
+The **SC-50** executes two-stage and multi-stage Friis noise cascades ({{key:NF}} taking $F_1$ in Register $Z$, $F_2$ in Register $Y$, and linear gain $G_1$ in Register $X$), thermal noise floor evaluation ({{key:Pₙ}}, {{key:T₀}}, {{key:kB}}), third-order intermodulation and spurious-free dynamic range ({{key:IP3}}, {{key:SFDR}}), Shannon–Hartley channel capacity ({{key:C/B}}), and Doppler / monostatic radar cross-section scaling ({{key:Δf}}, {{key:RCS}}) directly on the RPN stack, while providing **Bidirectional Equation Solver Workspaces** ({{key:SOLVE}} / {{key:XEQ}}) for {{key:NF}} (`F = A + (B - 1) / G`, softkeys {{keycap:F}}, {{keycap:A}}, {{keycap:B}}, {{keycap:G}}) and {{key:C/B}} (`C = B × LN(1 + S) / LN(2)`, softkeys {{keycap:C}}, {{keycap:B}}, {{keycap:S}}):
 
 | Button | Operation | Register Z | Register Y | Register X | Governing Expression & Solver Schema |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | `{{key:NF}}` | 2-Stage Friis Factor | Linear $F_1$ | Linear $F_2$ | Linear Gain $G_1$ | Stack: $F_1 + (F_2 - 1) / G_1$; Solver: `F = A + (B - 1) / G` (`{{keycap:F}}`,`{{keycap:A}}`,`{{keycap:B}}`,`{{keycap:G}}`) |
 | `{{key:Pₙ}}` | Thermal Noise Floor | — | — | Bandwidth $B_{\text{Hz}}$ ($\text{Hz}$) | Immediate stack: $-173.977 + 10\log_{10}(B_{\text{Hz}})$ ($\text{dBm}$) |
 | `{{key:T₀}}` / `{{key:kB}}` | Thermal Reference & Boltzmann | — | — | — | Pushes $T_0 = 290\text{ K}$ (`{{key:T₀}}`) or $k_B = 1.380649 \times 10^{-23}\text{ J/K}$ (`{{key:kB}}`) |
-| `{{key:FDR}}` / `{{key:IP3}}` | Spurious-Free Dynamic Range | — | $\text{IIP3}$ ($\text{dBm}$) | $N_{\text{floor}}$ ($\text{dBm}$) | $\text{SFDR}_{\text{dB}} = \frac{2}{3}(\text{IIP3} - N_{\text{floor}})$ (`{{key:FDR}}`); cascaded IIP3 (`{{key:IP3}}`) |
+| `{{key:SFDR}}` / `{{key:IP3}}` | Spurious-Free Dynamic Range | — | $\text{IIP3}$ ($\text{dBm}$) | $N_{\text{floor}}$ ($\text{dBm}$) | $\text{SFDR}_{\text{dB}} = \frac{2}{3}(\text{IIP3} - N_{\text{floor}})$ (`{{key:SFDR}}`); cascaded IIP3 (`{{key:IP3}}`) |
 | `{{key:C/B}}` | Shannon–Hartley Capacity | — | Bandwidth $B$ ($\text{Hz}$) | Linear $\text{SNR}$ | Stack: $C = B \log_2(1 + \text{SNR})$; Solver: `C = B × LOG2(1 + S)` (`{{keycap:C}}`,`{{keycap:B}}`,`{{keycap:S}}`) |
 | `{{key:Δf}}` | One-Way & Two-Way Doppler | — | Carrier $f_0$ ($\text{MHz}$/$\text{Hz}$) | Velocity $v$ ($\text{m/s}$) | $X' = f_0 v / c$ (1-way $\text{Hz}$), $Y' = 2 f_0 v / c$ (2-way radar $\text{Hz}$) |
 | `{{key:RCS}}` | Monostatic Radar Factor | — | Range $R$ ($\text{m}$) | Cross-Section $\sigma$ ($\text{m}^2$) | Two-way geometric factor $\sigma / ((4\pi)^3 R^4)$ (and dB in $Y$) |
@@ -966,7 +966,7 @@ Characterizing the satellite telemetry channel—evaluating thermal noise floor,
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `8 {{key:ENTER}} 1000000 {{key:Pₙ}}` | $0$ | $0$ | $8$ | $-113.977$ | Thermal noise floor $N_{\text{floor}} = -113.98\text{ dBm}$ at $B = 1\text{ MHz}$; $\text{IIP3} = 8$ in $Y$ |
-| `{{key:FDR}}` | $0$ | $0$ | $0$ | $81.318$ | Spurious-Free Dynamic Range $\text{SFDR} = \frac{2}{3}(8 - (-113.977)) = 81.32\text{ dB}$ |
+| `{{key:SFDR}}` | $0$ | $0$ | $0$ | $81.318$ | Spurious-Free Dynamic Range $\text{SFDR} = \frac{2}{3}(8 - (-113.977)) = 81.32\text{ dB}$ |
 | `1000000 {{key:ENTER}} 15 {{key:C/B}}` | $0$ | $0$ | $81.318$ | $4000000$ | Shannon capacity $C = 10^6 \log_2(1 + 15) = 4.00\text{ Mbps}$ ($4{,}000{,}000\text{ bps}$) |
 | `437 {{key:ENTER}} 7500 {{key:Δf}}` | $81.318$ | $4000000$ | $21865.1$ | **$10932.6$** | One-way downlink shift $\Delta f = 10{,}932.6\text{ Hz}$ in $X$; two-way radar shift $21{,}865.1\text{ Hz}$ in $Y$ |
 

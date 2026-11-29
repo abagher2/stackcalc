@@ -141,7 +141,7 @@ Every worked example, story, and 4-register stack trace in both books is verifie
     </p>
     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
       <a href="https://link.amazon/B0f5cP0Ur" target="_blank" rel="noopener noreferrer" style="padding: 0.5rem 0.9rem; background: #FF9900; color: #111827; font-weight: 800; font-size: 0.8rem; border-radius: 6px; text-decoration: none;">Order on Amazon ($16) ↗</a>
-      <a href="output/sc6-elementary-manual.pdf" download style="padding: 0.5rem 0.9rem; background: rgba(16, 185, 129, 0.2); border: 1px solid #10B981; color: #10B981; font-weight: 700; font-size: 0.8rem; border-radius: 6px; text-decoration: none;">Download PDF (286 pp.) &darr;</a>
+      <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold text-xs">Print Books on Amazon ↗</a>
       <a href="../products/sc6-book.md" style="padding: 0.5rem 0.9rem; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.2); color: #FFFFFF; font-weight: 600; font-size: 0.8rem; border-radius: 6px; text-decoration: none;">Book Details &rarr;</a>
     </div>
   </div>
@@ -150,11 +150,11 @@ Every worked example, story, and 4-register stack trace in both books is verifie
 Written directly for curious 3rd–6th graders, parents, and teachers, ***From Blocks to the Stack*** begins with a simple observation: before you ever learned to write equations with parentheses and equals signs, your hands already knew how to do math by **stacking physical things**. Pairing the **StackCalc SC-6** with nine 3D-printed manipulative studios (Ten-Frames, Counting Tiles, $84\text{ mm}$ Fraction Towers, Prime Factor Blocks, and a Planetary Geared Clock), the book gently guides young learners from their very first stack addition to multi-step problem solving without parentheses.
 
 - **[Order on Amazon: Paperback Bookstore Edition ($16.00) ↗](https://link.amazon/B0f5cP0Ur)**
-- **[Download Official Publication PDF Manual (286 pp.) &darr;](output/sc6-elementary-manual.pdf)**
+- **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu)**
 - **[Order Handcrafted 3D-Printed Manipulative Boxed Kits on Etsy ↗](https://stackcalcmath.etsy.com)**
 - **[Order Physical Math Blocks & Refills via Slant 3D Portal ↗](https://teleportpod.com/portals/profile/StackCalc)**
 - **[Explore Dedicated Book Product Page & TOC &rarr;](../products/sc6-book.md)**
-- **[Download Student Lab Companion Workbook PDF &darr;](../downloads/StackCalc-Book-2-Student-Lab-Workbook.pdf)**
+- **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu)**
 
 | Chapter / Appendix | Story & Mathematical Journey |
 | :--- | :--- |
@@ -185,7 +185,7 @@ Written directly for curious 3rd–6th graders, parents, and teachers, ***From B
     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
       <a href="https://link.amazon/B07DqTRR5" target="_blank" rel="noopener noreferrer" style="padding: 0.5rem 0.9rem; background: #FF9900; color: #111827; font-weight: 800; font-size: 0.8rem; border-radius: 6px; text-decoration: none;">Paperback on Amazon ($16) ↗</a>
       <a href="https://link.amazon/B09AnTIQI" target="_blank" rel="noopener noreferrer" style="padding: 0.5rem 0.9rem; background: #FF9900; color: #111827; font-weight: 800; font-size: 0.8rem; border-radius: 6px; text-decoration: none;">Hardcover ($28) ↗</a>
-      <a href="output/sc32-scientific-manual.pdf" download style="padding: 0.5rem 0.9rem; background: rgba(56, 189, 248, 0.2); border: 1px solid #38BDF8; color: #38BDF8; font-weight: 700; font-size: 0.8rem; border-radius: 6px; text-decoration: none;">Download PDF (264 pp.) &darr;</a>
+      <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold text-xs">Print Books on Amazon ↗</a>
       <a href="../products/sc32-calculator/index.md" style="padding: 0.5rem 0.9rem; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.2); color: #FFFFFF; font-weight: 600; font-size: 0.8rem; border-radius: 6px; text-decoration: none;">Hardware Specs &rarr;</a>
     </div>
   </div>
@@ -195,9 +195,9 @@ Written in the narrative tradition of popular mathematics and classic Corvallis 
 
 - **[Order on Amazon: Paperback Bookstore Edition ($16.00) ↗](https://link.amazon/B07DqTRR5)**
 - **[Order on Amazon: Hardcover Casebound Edition ($28.00) ↗](https://link.amazon/B09AnTIQI)**
-- **[Download Official Publication PDF Manual (264 pp.) &darr;](output/sc32-scientific-manual.pdf)**
+- **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu)**
 - **[Explore SC-32 Hardware & Architecture &rarr;](../products/sc32-calculator/index.md)**
-- **[Download High School STEM Lab Workbook PDF &darr;](../downloads/StackCalc-Book-4-High-School-Lab.pdf)**
+- **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu)**
 
 | Chapter / Appendix | Core Narrative & Engineering Focus |
 | :--- | :--- |
@@ -232,7 +232,7 @@ Written in the narrative tradition of popular mathematics and classic Corvallis 
     </p>
     <div style="display: flex; flex-wrap: wrap; gap: 0.5rem;">
       <a href="https://link.amazon/B07bxzYKq" target="_blank" rel="noopener noreferrer" style="padding: 0.5rem 0.9rem; background: #FF9900; color: #111827; font-weight: 800; font-size: 0.8rem; border-radius: 6px; text-decoration: none;">Order on Amazon ($14.99) ↗</a>
-      <a href="../downloads/StackCalc-Book-3-Middle-School-Math-Lab.pdf" download style="padding: 0.5rem 0.9rem; background: rgba(16, 185, 129, 0.15); border: 1px solid #10B981; color: #10B981; font-weight: 700; font-size: 0.8rem; border-radius: 6px; text-decoration: none;">Download PDF (128 pp.) &darr;</a>
+      <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold text-xs">Print Books on Amazon ↗</a>
       <a href="../curriculum/index.md" style="padding: 0.5rem 0.9rem; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.2); color: #FFFFFF; font-weight: 600; font-size: 0.8rem; border-radius: 6px; text-decoration: none;">Curriculum Guide &rarr;</a>
     </div>
   </div>
@@ -241,7 +241,7 @@ Written in the narrative tradition of popular mathematics and classic Corvallis 
 Written specifically for middle school math classrooms, homeschool families, and intervention specialists, the ***Middle School Math Block Supplement & Student Workbook*** bridges 3D-printed math blocks (Prime Factor Studio, Fraction Studio, Place Value Studio, and Algebra Factoring Tiles) with standard middle school math curricula (Big Ideas Math, Common Core, Texas TEKS, Florida B.E.S.T.). Features 10 units, 45 textbook sections, 90 daily practice worksheets (Practice A & B), 90 multi-way worked examples, and 900 practice problems.
 
 - **[Order on Amazon: Middle School Math Workbook ($14.99) ↗](https://link.amazon/B07bxzYKq)**
-- **[Download Middle School Math Lab Workbook PDF (128 pp.) &darr;](../downloads/StackCalc-Book-3-Middle-School-Math-Lab.pdf)**
+- **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu)**
 - **[Explore Curriculum Alignment Matrix &rarr;](../curriculum/alignment-matrix.md)**
 
 ---
@@ -251,7 +251,7 @@ Written specifically for middle school math classrooms, homeschool families, and
 The complete teacher facilitator guide and classroom lesson plan companion connecting 3D-printed math blocks with RPN calculator instruction. Features 12 unified curriculum units, 25 turnkey 45-minute lesson plans, concrete-representational-abstract (CRA) scaffolding, 30-second misconception diagnostics, and station rotation guides.
 
 - **[Order on Amazon: Teacher's Curriculum Guide ($16.00) ↗](https://link.amazon/B05RFHqeu)**
-- **[Download Teacher's Curriculum Guide PDF (46 pp.) &darr;](../downloads/StackCalc-Book-1-Teaching-with-the-Stack.pdf)**
+- **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu)**
 - **[Explore Teacher Facilitator Guide &rarr;](../curriculum/teacher-guide.md)**
 
 ---

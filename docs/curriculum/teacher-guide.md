@@ -181,8 +181,8 @@ Every curriculum unit below is aligned to the mathematical progressions in **[Fr
 | **[Unit 12: Digital Logic, Base Conversions & Computer Architecture](#unit-12)** | Grades 9–12 / AP CS | [Place Value Studio (`PLACE-01`)](../products/place-value/index.md) — Place Value Studio (Binary [0]/[1] Register Trays & Base-N Columns) + **SC-32 Scientific** | *Leibniz's Binary Medallion, Claude Shannon's 1937 Relay Basement & NASA's 36-Bit IBM 7090 Word* (SC-32 Manual, Ch. 10) | **[View Unit 12 Lesson & Rubric](#unit-12)** |
 
 > [!TIP] **Companion Workbooks & Printable Chapter Supplements**
-> * **[Big Ideas Math Middle School Student Lab Workbook (.PDF) &darr;](../downloads/StackCalc-Book-3-Middle-School-Math-Lab.pdf):** 114-page student workbook (`900 problems`), 10 separate printable chapter packets, and the 15-page Teacher Coach Guide.
-> * **[SC-6 Elementary Companion Problem Workbook (.PDF) &darr;](../downloads/StackCalc-Book-2-Student-Lab-Workbook.pdf)** & **[SC-32 Scientific Companion Casebook (.PDF) &darr;](../downloads/StackCalc-Book-4-High-School-Lab.pdf)**.
+> * **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu):** 114-page student workbook (`900 problems`), 10 separate printable chapter packets, and the 15-page Teacher Coach Guide.
+> * **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu)** & **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu)**.
 > * **[120 Pre-Generated Classroom Station Guides (Form A & Form B PDFs)](worksheets.md)** for Singapore Dimensions, Bridges in Mathematics, and Big Ideas Math.
 
 ---
@@ -1238,4 +1238,4 @@ Designed for middle school courses, summer bridge, or daily 15-minute skill rein
 * **2 Differentiated Pages Per Textbook Section (114-Page Student Workbook • 90 Worksheets • 900 Problems):** Every Big Ideas section across **Units 1–10 (Sections 1.1–10.4)** includes a **1-Page Chapter Story Opener**, **Practice A (Foundational Fluency)**, and **Practice B (Application & Verification)**—each with a **Two-Method Worked Example** connecting the concept, published block kit (`PRIME-01`, `FRAC-01`, or `PLACE-01`, when applicable), and SC-6 stack trace, followed by **10 Practice Problems (`Q1`–`Q10`)**.
 * **10 Separate Printable Chapter PDFs (`Unit 1`–`Unit 10`):** Download and print any single chapter (`10–12 pages each`) containing that chapter's Concept Opener, Practice A & B worksheets, and 1-page Answer Key.
 * **15-Page Teacher Coach Guide:** Section-by-section coaching (**1. Concept → 2. Blocks (When Applicable) → 3. Calculator**) plus all 900 worked answers and SC-6 keystrokes.
-* **[Download Middle School Student Workbook PDF (128 pp.) &darr;](../downloads/StackCalc-Book-3-Middle-School-Math-Lab.pdf)**
+* **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu)**

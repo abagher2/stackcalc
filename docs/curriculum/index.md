@@ -71,7 +71,7 @@ StackCalc literature is built to drop directly into existing school district pac
     </p>
     <div class="flex flex-wrap gap-4">
       <a href="big-ideas-middle-school-sc6-workbook/" class="text-xs font-mono text-amber-400 hover:underline font-bold">Open Big Ideas Middle School Curriculum &rarr;</a>
-      <a href="https://link.amazon/B07bxzYKq" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-sky-400 hover:underline font-bold">Order Workbook on Amazon ($14.99) ↗</a>
+      <a href="https://link.amazon/B07bxzYKq" target="_blank" rel="noopener noreferrer" class="text-xs font-mono text-sky-400 hover:underline font-bold">Order Workbook on Amazon ↗</a>
       <a href="alignment-matrix/#big-ideas-math" class="text-xs font-mono text-slate-400 hover:underline font-bold">Standards Matrix &rarr;</a>
     </div>
   </div>
@@ -180,10 +180,10 @@ All StackCalc educational literature is licensed under Creative Commons with **u
     </div>
     <div class="space-y-2">
       <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="w-full py-2 text-center rounded bg-amber-500 hover:bg-amber-400 text-slate-950 font-mono text-xs font-bold transition block">
-        Book 1: Master Teacher Guide (Amazon $16) ↗
+        Book 1: Master Teacher Guide on Amazon ↗
       </a>
       <a href="https://link.amazon/B07bxzYKq" target="_blank" rel="noopener noreferrer" class="w-full py-2 text-center rounded bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 font-mono text-xs font-bold transition block">
-        Book 2: Student Lab Workbook (Amazon $14.99) ↗
+        Book 2: Student Lab Workbook on Amazon ↗
       </a>
       <a href="teacher-guide/" class="w-full py-2 text-center rounded bg-white/10 hover:bg-white/20 text-white font-mono text-xs font-bold transition block">
         Explore Online Teacher Guide &rarr;
@@ -199,13 +199,10 @@ All StackCalc educational literature is licensed under Creative Commons with **u
     </div>
     <div class="space-y-2">
       <a href="https://link.amazon/B07bxzYKq" target="_blank" rel="noopener noreferrer" class="w-full py-2 text-center rounded bg-purple-500 hover:bg-purple-400 text-slate-950 font-mono text-xs font-bold transition block">
-        Book 3: Middle School Workbook (Amazon $16) ↗
+        Book 3: Middle School Workbook on Amazon ↗
       </a>
       <a href="https://link.amazon/B0f5cP0Ur" target="_blank" rel="noopener noreferrer" class="w-full py-2 text-center rounded bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-500/30 font-mono text-xs font-bold transition block">
-        SC-6 Elementary Book (Amazon $16) ↗
-      </a>
-      <a href="../downloads/StackCalc-Book-3-Middle-School-Math-Lab.pdf" download class="w-full py-2 text-center rounded bg-white/10 hover:bg-white/20 text-white font-mono text-xs font-bold transition block">
-        Download Middle School PDF (128 pp.) &darr;
+        SC-6 Elementary Book on Amazon ↗
       </a>
     </div>
   </div>
@@ -233,9 +230,6 @@ Every curriculum unit, manipulative studio, and station worksheet is anchored by
       <a href="../manuals/#volume-i-from-blocks-to-the-stack-hands-on-math-the-sc-6-stack-calculator-grades-36" class="px-3 py-2 rounded bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-mono text-xs font-bold transition">
         Book Showcase &amp; TOC &rarr;
       </a>
-      <a href="../downloads/StackCalc-Book-2-Student-Lab-Workbook.pdf" download class="px-3 py-2 rounded bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/30 font-mono text-xs font-bold transition">
-        Companion Workbook PDF &darr;
-      </a>
       <a href="https://link.amazon/B0f5cP0Ur" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded bg-amber-500 hover:bg-amber-400 text-slate-950 font-mono text-xs font-bold transition">
         Print Book on Amazon ↗
       </a>
@@ -257,11 +251,8 @@ Every curriculum unit, manipulative studio, and station worksheet is anchored by
       <a href="../manuals/#volume-ii-thinking-in-the-stack-the-art-of-reverse-polish-notation-sc-32-scientific" class="px-3 py-2 rounded bg-sky-500 hover:bg-sky-400 text-slate-950 font-mono text-xs font-bold transition">
         Book Showcase &amp; TOC &rarr;
       </a>
-      <a href="../downloads/StackCalc-Book-4-High-School-Lab.pdf" download class="px-3 py-2 rounded bg-sky-500/20 hover:bg-sky-500/30 text-sky-300 border border-sky-500/30 font-mono text-xs font-bold transition">
-        Companion Casebook PDF &darr;
-      </a>
       <a href="https://link.amazon/B07DqTRR5" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded bg-amber-500 hover:bg-amber-400 text-slate-950 font-mono text-xs font-bold transition">
-        Order on Amazon ($16) ↗
+        Order on Amazon ↗
       </a>
     </div>
   </div>
@@ -276,7 +267,7 @@ Every lesson in our **12-Unit Teacher Curriculum Guide**, **45-Section Big Ideas
 
 1. **[Flagship Textbooks & Teacher Guides on Amazon (`link.amazon/B05RFHqeu`) ↗](https://link.amazon/B05RFHqeu):** Official print editions of the *Teacher's Curriculum Guide* ([Amazon B05RFHqeu](https://link.amazon/B05RFHqeu)), *From Blocks to the Stack (SC-6)* ([Amazon B0f5cP0Ur](https://link.amazon/B0f5cP0Ur)), *Thinking in the Stack (SC-32)* ([Paperback B07DqTRR5](https://link.amazon/B07DqTRR5) • [Hardcover B09AnTIQI](https://link.amazon/B09AnTIQI)), and *Middle School Math Blocks Workbook* ([Amazon B07bxzYKq](https://link.amazon/B07bxzYKq)).
 2. **[Handcrafted 3D-Printed Manipulative Boxed Kits & Hardware on Etsy (`stackcalcmath.etsy.com`) ↗](https://stackcalcmath.etsy.com):** Physical 3D-printed manipulative studios (`PLACE-01` Place Value Studio, `FRAC-01` Fraction Studio, and `PRIME-01` Prime Factor Studio) and calculator hardware kits.
-3. **[On-Demand Factory Printed Manipulative Kits & Replacement Parts on Slant 3D (`teleportpod.com/portals/profile/StackCalc`) ↗](https://teleportpod.com/portals/profile/StackCalc):** Direct factory-printed manipulative kits and `$2.49` single-piece classroom refills.
+3. **[On-Demand Factory Printed Manipulative Kits & Replacement Parts on Slant 3D (`teleportpod.com/portals/profile/StackCalc`) ↗](https://teleportpod.com/portals/profile/StackCalc):** Direct factory-printed manipulative kits and single-piece classroom refills.
 4. **[100% Free Open-Source STLs & 3MF Print Plates on Printables (`printables.com/@StackCalc_5593834`) ↗](https://www.printables.com/@StackCalc_5593834)** & **[Complete Product Specs (`stackcalc.io/products/`) &rarr;](../products/curriculum-and-decks.md)**.
 
 ---
@@ -285,8 +276,8 @@ Every lesson in our **12-Unit Teacher Curriculum Guide**, **45-Section Big Ideas
 
 Explore the comprehensive sub-sections of our curriculum and competition ecosystem:
 
-* **[SC-6 Elementary Companion Problem Workbook (.PDF) &darr;](../downloads/StackCalc-Book-2-Student-Lab-Workbook.pdf):** Chapter-by-chapter extended problem sets, physical Gridfinity manipulative setups, fluency drills, and applied STEM lab challenges accompanying the Bookstore Edition of *From Blocks to the Stack*.
-* **[SC-32 Scientific Companion Problem & Casebook Workbook (.PDF) &darr;](../downloads/StackCalc-Book-4-High-School-Lab.pdf):** Chapter-by-chapter extended engineering, scientific, corporate finance, and UIL competition problem sets accompanying the Bookstore Edition of *Thinking in the Stack*.
+* **[SC-6 Elementary Companion Problem Workbook (Amazon) ↗](https://link.amazon/B0f5cP0Ur):** Chapter-by-chapter extended problem sets, physical Gridfinity manipulative setups, fluency drills, and applied STEM lab challenges accompanying the Bookstore Edition of *From Blocks to the Stack*.
+* **[SC-32 Scientific Companion Problem & Casebook Workbook (Amazon) ↗](https://link.amazon/B07DqTRR5):** Chapter-by-chapter extended engineering, scientific, corporate finance, and UIL competition problem sets accompanying the Bookstore Edition of *Thinking in the Stack*.
 * **[RPN Elementary Power Guide (4-Stack XYZT, LastX & REP) &rarr;](rpn-elementary-guide.md):** The definitive pedagogical manual on why 4-stack XYZT RPN accelerates elementary math: default 4-stack XYZT operational display (with toggleable 2-stack mode for counting racks and dice), `{{key:÷R}}` simultaneous quotient and remainder division, `{{key:LASTX}}` instant inverse verification, and `{{key:REP}}` rhythmic skip-counting fact ladders.
 * **[Pre-Generated Classroom Station Guides & Worksheets (120 Editions) &rarr;](worksheets.md):** 2-page visual companions with CPA CAD diagrams, step-by-step LCD stack traces, authentic math workspace, and teacher rubrics for Singapore Dimensions, Bridges in Mathematics, and Big Ideas Math.
 * **[Texas UIL & TMSCA Calculator Applications Competition Center &rarr;](uil-competition.md):** 12 authentic 30-minute tournament practice exams and official 3-sig-fig scoring keys for High School (SC-32), Junior High (Grades 7–8 & 26MS/PSIA), and Elementary (Grades 3–6 on SC-6).

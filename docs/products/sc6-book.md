@@ -130,9 +130,7 @@ hide:
           <a href="https://teleportpod.com/portals/profile/StackCalc" target="_blank" rel="noopener noreferrer" class="ec-btn-secondary" style="flex: 1; min-width: 180px; text-align: center; border-color: #38BDF8; color: #38BDF8; font-weight: 700;">
             Factory Blocks on Slant 3D ↗
           </a>
-          <a href="../../downloads/manuals/sc6-elementary-manual.pdf" download class="ec-btn-secondary" style="flex: 1; min-width: 180px; text-align: center; font-weight: 700;">
-            Download Official PDF &darr;
-          </a>
+          <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold text-xs">Print Books on Amazon ↗</a>
         </div>
       </div>
 
@@ -140,12 +138,8 @@ hide:
       <div class="mt-4 pt-4 border-t border-white/10 flex flex-wrap items-center justify-between gap-2">
         <span class="text-xs text-slate-400">Complete Open Curriculum &amp; Aligned Standards</span>
         <div class="flex flex-wrap gap-3">
-          <a href="../../downloads/manuals/sc6-elementary-manual.pdf" download class="text-xs font-bold text-sky-400 hover:text-sky-300">
-            Download Book PDF &darr;
-          </a>
-          <a href="../../downloads/StackCalc-Book-3-Middle-School-Math-Lab.pdf" download class="text-xs font-bold text-amber-400 hover:text-amber-300">
-            Middle School Workbook (PDF) &darr;
-          </a>
+          <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold text-xs">Print Books on Amazon ↗</a>
+          <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold text-xs">Print Books on Amazon ↗</a>
           <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="text-xs font-bold text-emerald-400 hover:text-emerald-300">
             Teacher Guide (Amazon) ↗
           </a>

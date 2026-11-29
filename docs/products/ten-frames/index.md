@@ -642,9 +642,7 @@ hide:
             <strong>Sample Page 04</strong> from the 36-page <em>StackCalc RPN Math Labs Student Workbook</em>.
           </div>
           <div class="flex gap-2">
-            <a href="/downloads/stackcalc-curriculum-sample-v0.2.0.pdf" class="ec-btn-secondary text-xs">
-              &darr; Download Free Lab 02 Worksheet (PDF)
-            </a>
+            <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold text-xs">Print Books on Amazon ↗</a>
             <a href="/products/curriculum-and-decks/" class="ec-btn-primary text-xs">
               Order Complete 36-Page Workbook ($24.00) &rarr;
             </a>

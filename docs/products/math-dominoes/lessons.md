@@ -199,10 +199,7 @@ hide:
         <div class="text-slate-400 text-[11px]">
           Perpetual Reproduction License &bull; Free Classroom Photocopy Rights
         </div>
-        <a href="../../../downloads/stackcalc-curriculum-sample-v0.2.0.pdf" download class="px-4 py-2 rounded bg-white/10 hover:bg-white/20 text-white font-bold transition flex items-center gap-1.5">
-          <span>Download 36-Page Curriculum Sample (.PDF)</span>
-          <span>&darr;</span>
-        </a>
+        <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold text-xs">Print Books on Amazon ↗</a>
       </div>
     </div>
   </section>

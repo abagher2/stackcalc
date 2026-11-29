@@ -225,18 +225,14 @@ hide:
 
       <!-- Quick Subpage & Curriculum Links -->
       <div class="flex flex-wrap gap-2 my-4">
-        <a href="../../downloads/worksheets/sc6_quest_token_scoring_guide.pdf" class="text-xs font-semibold px-3 py-1.5 rounded bg-slate-800 text-emerald-400 border border-emerald-500/30 hover:bg-slate-700">
-          &bull; Free 1-Page Token Scoring Guide (PDF) &darr;
-        </a>
+        <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold text-xs">Print Books on Amazon ↗</a>
         <a href="https://link.amazon/B07bxzYKq" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold px-3 py-1.5 rounded bg-slate-800 text-cyan-400 border border-cyan-500/30 hover:bg-slate-700">
           &bull; Student Workbook on Amazon ($16) ↗
         </a>
         <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold px-3 py-1.5 rounded bg-slate-800 text-amber-400 border border-amber-500/30 hover:bg-slate-700">
           &bull; Master Teacher Guide on Amazon ($16) ↗
         </a>
-        <a href="../../downloads/StackCalc-Book-3-Middle-School-Math-Lab.pdf" download class="text-xs font-semibold px-3 py-1.5 rounded bg-slate-800 text-emerald-400 border border-emerald-500/30 hover:bg-slate-700">
-          &bull; Student Workbook PDF (128 pp.) &darr;
-        </a>
+        <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold text-xs">Print Books on Amazon ↗</a>
       </div>
 
       <!-- Trust Strip -->

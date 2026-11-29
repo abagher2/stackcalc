@@ -107,10 +107,10 @@ Full 70-problem, 7-page tournament examinations covering multi-stage rational ar
 
 | Exam Edition | Organization / Division | Scope & Content | Student Exam Booklet | Official Scoring Key |
 | :--- | :--- | :--- | :---: | :---: |
-| **2026 UIL Invitational A** (`26A`) | Texas UIL High School | 70 Problems &bull; 7 Pages &bull; Sprint &amp; Word Geometry | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_26a.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_26a.pdf) |
-| **2026 UIL Invitational B** (`26B`) | Texas UIL High School | 70 Problems &bull; 7 Pages &bull; Rigorous Rational &amp; Cones | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_26b.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_26b.pdf) |
-| **2026 District Championship C** (`26C`) | Texas UIL High School | 70 Problems &bull; 7 Pages &bull; Advanced Trig &amp; Frustums | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_26c.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_26c.pdf) |
-| **2026 TAPPS State Championship** (`TAPPS-HS`) | TAPPS High School (1A–6A) | 70 Problems &bull; 7 Pages &bull; Private School Varsity Final | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_tapps-hs.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_tapps-hs.pdf) |
+| **2026 UIL Invitational A** (`26A`) | Texas UIL High School | 70 Problems &bull; 7 Pages &bull; Sprint &amp; Word Geometry | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
+| **2026 UIL Invitational B** (`26B`) | Texas UIL High School | 70 Problems &bull; 7 Pages &bull; Rigorous Rational &amp; Cones | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
+| **2026 District Championship C** (`26C`) | Texas UIL High School | 70 Problems &bull; 7 Pages &bull; Advanced Trig &amp; Frustums | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
+| **2026 TAPPS State Championship** (`TAPPS-HS`) | TAPPS High School (1A–6A) | 70 Problems &bull; 7 Pages &bull; Private School Varsity Final | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
 
 ---
 
@@ -120,10 +120,10 @@ Authentic 50-problem, 5-page examinations strictly timed to 30 minutes. Includes
 
 | Exam Edition | Level / Division | Structure | Core Curriculum Focus | Student Exam Booklet | Official Scoring Key |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **2026 TMSCA Middle School** (`26MS`) | Junior High (Grades 6–8) | 50 Problems &bull; 5 Pages | Statewide Championship &bull; Rational, Roots &amp; Cones | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_26ms.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_26ms.pdf) |
-| **2026 PSIA Middle School** (`PSIA-MS`) | Private School (Grades 6–8) | 50 Problems &bull; 5 Pages | PSIA State Championship &bull; Geometry Diagrams &amp; Rates | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_psia-ms.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_psia-ms.pdf) |
-| **Grade 7 Championship** (`SC6-G7`) | Junior High (Grade 7) | 50 Problems &bull; 5 Pages &bull; Sections | Signed Rationals, Proportions, Simple Interest $I=Prt$, Circles | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_sc6-g7.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_sc6-g7.pdf) |
-| **Grade 8 Championship** (`SC6-G8`) | Junior High (Grade 8) | 50 Problems &bull; 5 Pages &bull; Sections | Exponents, Scientific Notation, Square Roots, Pythagoras, Cylinders | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_sc6-g8.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_sc6-g8.pdf) |
+| **2026 TMSCA Middle School** (`26MS`) | Junior High (Grades 6–8) | 50 Problems &bull; 5 Pages | Statewide Championship &bull; Rational, Roots &amp; Cones | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
+| **2026 PSIA Middle School** (`PSIA-MS`) | Private School (Grades 6–8) | 50 Problems &bull; 5 Pages | PSIA State Championship &bull; Geometry Diagrams &amp; Rates | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
+| **Grade 7 Championship** (`SC6-G7`) | Junior High (Grade 7) | 50 Problems &bull; 5 Pages &bull; Sections | Signed Rationals, Proportions, Simple Interest $I=Prt$, Circles | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
+| **Grade 8 Championship** (`SC6-G8`) | Junior High (Grade 8) | 50 Problems &bull; 5 Pages &bull; Sections | Exponents, Scientific Notation, Square Roots, Pythagoras, Cylinders | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
 
 ---
 
@@ -136,10 +136,10 @@ Designed specifically for elementary classroom leagues, TMSCA Elementary meets, 
 
 | Grade Level | Exam Edition | Structure | Targeted Skills & Dedicated Hardware Modes | Student Exam Booklet | Official Scoring Key |
 | :--- | :--- | :--- | :--- | :---: | :---: |
-| **Grade 3** | **SC6-G3: Novice Sprint** | 30 Problems &bull; 3 Pages | **P1:** `{{keycap:123}}` Whole Numbers &bull; **P2:** `{{keycap:FDISP}}` Like Fractions &bull; **P3:** `{{keycap:CLK}}` Elapsed Time | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_sc6-g3.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_sc6-g3.pdf) |
-| **Grade 4** | **SC6-G4: Elementary A+** | 40 Problems &bull; 4 Pages | **P1:** `{{keycap:123}}` Multi-Digit &bull; **P2:** `{{keycap:FDISP}}` Mixed Numbers &bull; **P3:** `{{keycap:123}}` Decimals &bull; **P4:** `{{keycap:CLK}}` Time &amp; Area | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_sc6-g4.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_sc6-g4.pdf) |
-| **Grade 5** | **SC6-G5: Championship** | 50 Problems &bull; 5 Pages | **P1:** `{{keycap:123}}` Decimals &bull; **P2:** `{{keycap:FDISP}}` Unlike Fractions &bull; **P3:** `{{keycap:FDISP}}` Scaling &bull; **P4:** `{{keycap:123}}` Prisms &bull; **P5:** `{{keycap:123}}` Rates | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_sc6-g5.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_sc6-g5.pdf) |
-| **Grade 6** | **SC6-G6: Intermediate** | 50 Problems &bull; 5 Pages | **P1:** `{{keycap:123}}` Rationals &bull; **P2:** `{{keycap:FDISP}}` Fraction Division &bull; **P3:** `{{keycap:%}}` Percent &amp; Tax &bull; **P4:** `{{keycap:123}}` Circles &bull; **P5:** `{{keycap:123}}` Rates | [Download Exam Booklet &darr;](../downloads/uil/uil_exam_sc6-g6.pdf) | [Download Scoring Key &darr;](../downloads/uil/uil_solutions_sc6-g6.pdf) |
+| **Grade 3** | **SC6-G3: Novice Sprint** | 30 Problems &bull; 3 Pages | **P1:** `{{keycap:123}}` Whole Numbers &bull; **P2:** `{{keycap:FDISP}}` Like Fractions &bull; **P3:** `{{keycap:CLK}}` Elapsed Time | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
+| **Grade 4** | **SC6-G4: Elementary A+** | 40 Problems &bull; 4 Pages | **P1:** `{{keycap:123}}` Multi-Digit &bull; **P2:** `{{keycap:FDISP}}` Mixed Numbers &bull; **P3:** `{{keycap:123}}` Decimals &bull; **P4:** `{{keycap:CLK}}` Time &amp; Area | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
+| **Grade 5** | **SC6-G5: Championship** | 50 Problems &bull; 5 Pages | **P1:** `{{keycap:123}}` Decimals &bull; **P2:** `{{keycap:FDISP}}` Unlike Fractions &bull; **P3:** `{{keycap:FDISP}}` Scaling &bull; **P4:** `{{keycap:123}}` Prisms &bull; **P5:** `{{keycap:123}}` Rates | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
+| **Grade 6** | **SC6-G6: Intermediate** | 50 Problems &bull; 5 Pages | **P1:** `{{keycap:123}}` Rationals &bull; **P2:** `{{keycap:FDISP}}` Fraction Division &bull; **P3:** `{{keycap:%}}` Percent &amp; Tax &bull; **P4:** `{{keycap:123}}` Circles &bull; **P5:** `{{keycap:123}}` Rates | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) | [Print Books on Amazon ↗](https://link.amazon/B05RFHqeu) |
 
 ---
 

@@ -15,7 +15,8 @@ Welcome to the **StackCalc Help & Support Center**. Whether you are exploring Re
 
 If you need direct assistance, encountered a bug, or have a question:
 
-- **Direct Email Support:** [support@stackcalc.io](mailto:support@stackcalc.io) *(Fastest response for App Store customers and reviewers)*
+- **Contact Form (Fastest Response):** [Submit an Inquiry / Support Request ↗](https://airtable.com/appYhkU9LnDyADu9c/pagTxOCtTljtUY6x2/form) *(For educators, creators, App Store customers, and hardware questions)*
+- **Direct Email Support:** [support@stackcalc.io](mailto:support@stackcalc.io)
 - **GitHub Issue Tracker:** [https://github.com/abagher2/stackcalc/issues](https://github.com/abagher2/stackcalc/issues) *(Best for bug reports, troubleshooting, and feature requests)*
 - **Official Storefronts & Fulfillment:**
   - **Etsy Storefront:** [Handcrafted Complete Kits (Fraction Studio, Prime Factor Studio, Place Value Studio) ↗](https://stackcalcmath.etsy.com)

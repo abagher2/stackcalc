@@ -329,7 +329,7 @@ On the SC-6, students never type a parenthesis. Every sub-calculation is evaluat
   <strong>Published Block Studios:</strong> <code>PLACE-01</code>, <code>FRAC-01</code>, <code>PRIME-01</code> &bull; <strong>Tutorial Keycap:</strong> <code>[↰] [C]</code> (Question Mark in a Circle <code>?</code>)
 </div>
 
-Many upper-elementary and middle-school learners resist solving the same problem in multiple ways because traditional worksheets punish extra strategies with twice the handwriting. The **[114-Page Big Ideas Math Daily Supplement (.PDF)](../downloads/StackCalc-Book-3-Middle-School-Math-Lab.pdf)** turns multi-method verification into a structured two-step habit:
+Many upper-elementary and middle-school learners resist solving the same problem in multiple ways because traditional worksheets punish extra strategies with twice the handwriting. The **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu)** turns multi-method verification into a structured two-step habit:
 
 * **1st Way (`+10 pts`):** Solve Question $N$ using your primary method (Big Ideas textbook method, physical block kit—`PLACE-01`, `FRAC-01`, or `PRIME-01`—or SC-6 RPN) and record `+10 pts` in the worksheet scoring box.
 * **2nd Way (`+20 pts` Double Points):** Verify the exact same question using a second method (checking your block/paper work on the SC-6 stack or in `SC-6 Tutorial Mode` `[↰] [C]`) to earn `+20 pts`.

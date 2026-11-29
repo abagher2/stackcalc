@@ -11,9 +11,7 @@ Rather than treating mobile math as another flat, soulless grid of glass—or hi
   <a href="https://apps.apple.com/us/app/stackcalc-calculator/id6801788040?ppid=adb09508-b8f0-4e64-9913-15c8eabb57a8" target="_blank" class="brutalist-button-primary px-6 py-3 font-mono text-sm font-bold inline-flex items-center gap-2 text-decoration-none">
     Custom Product Page (Visual Mode — StackCalc 6)
   </a>
-  <a href="/downloads/teacher-curriculum-guide-letter.pdf" target="_blank" class="brutalist-button-primary px-6 py-3 font-mono text-sm font-bold inline-flex items-center gap-2 text-decoration-none">
-    43-Page K–12 Teacher Curriculum Guide (PDF)
-  </a>
+  <a href="https://link.amazon/B05RFHqeu" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold text-xs">Print Books on Amazon ↗</a>
 </div>
 
 ---
@@ -97,7 +95,7 @@ In Version 1.1, switching into **Visual Learning Mode (`StackCalc 6`)** transfor
 
 #### Paired with Open-Source 3D-Printable Classroom Blocks & 43-Page Curriculum
 
-To bridge the screen with hands-on classroom learning, we designed the **[StackCalc Learning Lab](learning-lab.md)**—a modular ecosystem of **open-source 3D-printable Gridfinity manipulatives** and a **[43-page Teacher Curriculum Guide (PDF)](downloads/teacher-curriculum-guide-letter.pdf)** mapped lesson-by-lesson to **Singapore Dimensions Math**, **Bridges in Mathematics**, and **Big Ideas Math**:
+To bridge the screen with hands-on classroom learning, we designed the **[StackCalc Learning Lab](learning-lab.md)**—a modular ecosystem of **open-source 3D-printable Gridfinity manipulatives** and a **[Print Books on Amazon ↗](https://link.amazon/B05RFHqeu)** mapped lesson-by-lesson to **Singapore Dimensions Math**, **Bridges in Mathematics**, and **Big Ideas Math**:
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; margin: 1.5rem 0;">
   <div>
@@ -145,14 +143,14 @@ Every theme in StackCalc is modeled after either a landmark historical instrumen
 * **21:9 Ultra-Wide Hero Banner — Visual Mode (3840×1646 PNG):** [Download `sc6_product_page_header.png`](assets/press/sc6_product_page_header.png)
 * **3:2 Search Card — Scientific Mode (1920×1280 PNG):** [Download `sc32_search_card.png`](assets/press/sc32_search_card.png)
 * **3:2 Search Card — Visual Mode (1920×1280 PNG):** [Download `sc6_search_card.png`](assets/press/sc6_search_card.png)
-* **43-Page Teacher Curriculum Guide (Letter PDF):** [Download `teacher-curriculum-guide-letter.pdf`](downloads/teacher-curriculum-guide-letter.pdf)
-* **Student Quick Reference Cards (Letter PDF):** [Download `reference-cards-letter.pdf`](downloads/reference-cards-letter.pdf)
-* **3D-Printable Learning Lab STL Bundle (ZIP):** [Download `stackcalc-learning-lab-0.3.0-prototype.zip`](downloads/stackcalc-learning-lab-0.3.0-prototype.zip)
+* **3D-Printable Learning Lab Files (Printables):** [StackCalc on Printables ↗](https://www.printables.com/@StackCalc_5593834)
+* **Print Books &amp; Teacher Guides (Amazon):** [Teacher's Curriculum Guide ↗](https://link.amazon/B05RFHqeu) &bull; [Middle School Workbook ↗](https://link.amazon/B07bxzYKq)
 
 ---
 
 ## 6. Editorial Contact, Promo Codes & App Store Verification
 
+* **Educator, Creator & Press Contact Form:** [Submit an Inquiry ↗](https://airtable.com/appYhkU9LnDyADu9c/pagTxOCtTljtUY6x2/form)
 * **Media & Editorial Inquiries:** [press@stackcalc.io](mailto:press@stackcalc.io)
 * **Direct Customer & App Support:** [support@stackcalc.io](mailto:support@stackcalc.io)
 * **App Store Review Promo Codes:** Review promo codes and TestFlight evaluation builds are readily provided for App Store review staff, tech journalists, and STEM educators upon request to [press@stackcalc.io](mailto:press@stackcalc.io).
