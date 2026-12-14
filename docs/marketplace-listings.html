@@ -1,0 +1,409 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StackCalc — Amazon &amp; eBay Copy-Paste Listings</title>
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --border:#334155; --ink:#f8fafc; --muted:#94a3b8; --accent:#22d3ee; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; padding:24px; }
+  .wrap { max-width:1100px; margin:0 auto; }
+  h1 { margin:0 0 6px; font-size:1.75rem; }
+  h2 { margin:28px 0 10px; font-size:1.25rem; border-bottom:1px solid var(--border); padding-bottom:6px; color:var(--accent); }
+  p.lead { color:var(--muted); margin-top:0; }
+  .note { background:#0b2533; border:1px solid #164e63; padding:12px 14px; border-radius:8px; margin:14px 0 22px; font-size:0.92rem; }
+  .tabs { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0; }
+  .tab { background:var(--card); border:1px solid var(--border); color:var(--ink); padding:8px 14px; border-radius:6px; cursor:pointer; font-weight:600; }
+  .tab.active { background:var(--accent); color:#082f49; border-color:var(--accent); }
+  .panel { display:none; }
+  .panel.active { display:block; }
+  .field { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:12px; margin-bottom:12px; }
+  .field-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:6px; gap:12px; }
+  .field-label { font-weight:700; font-size:0.95rem; }
+  .field-hint { font-size:0.8rem; color:var(--muted); margin-left:8px; }
+  .copy-btn { background:#334155; color:var(--ink); border:0; border-radius:5px; padding:5px 12px; cursor:pointer; font-size:0.82rem; font-weight:600; }
+  .copy-btn:hover { background:#475569; }
+  .copy-btn.ok { background:#10b981; color:#022c22; }
+  textarea { width:100%; background:#0f172a; color:var(--ink); border:1px solid #334155; border-radius:6px; padding:8px 10px; font-family:ui-monospace, SFMono-Regular, monospace; font-size:0.84rem; resize:vertical; }
+  table { width:100%; border-collapse:collapse; margin-top:10px; font-size:0.86rem; background:var(--card); border-radius:8px; overflow:hidden; }
+  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--border); }
+  th { background:#0b1220; color:var(--accent); font-size:0.78rem; text-transform:uppercase; letter-spacing:0.04em; }
+  a { color:var(--accent); }
+  .imgs { display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:12px; margin-top:10px; }
+  .imgcard { background:var(--card); border:1px solid var(--border); border-radius:8px; padding:8px; text-align:center; font-size:0.8rem; }
+  .imgcard img { width:100%; border-radius:4px; background:#fff; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>StackCalc — Amazon &amp; eBay Copy-Paste Listings</h1>
+  <p class="lead">Click <strong>Copy</strong> on any field to paste directly into Amazon Seller Central or eBay Seller Hub.</p>
+
+  <div class="note">
+    <strong>Variation Strategy (PM Recommendation):</strong> List <strong>SC-32</strong> as your parent Scientific listing with the <strong>9 domain-specific models</strong> (SC-14..SC-95) as <em>Model</em> variations, and list <strong>SC-6 Elementary</strong> separately (different keywords, Grades 3–8 audience, different exam rules). Every listing explicitly states <strong>CR2032 3V coin cell NOT included</strong>.
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" onclick="showTab('amz32', this)">Amazon — SC-32 (+ Specialist Variations)</button>
+    <button class="tab" onclick="showTab('ebay32', this)">eBay — SC-32 (+ Variations)</button>
+    <button class="tab" onclick="showTab('sc6', this)">SC-6 Elementary (Amazon &amp; eBay)</button>
+    <button class="tab" onclick="showTab('vars', this)">All 11 Model SKUs &amp; Variations</button>
+    <button class="tab" onclick="showTab('photos', this)">Listing Photos</button>
+  </div>
+
+  <div id="amz32" class="panel active">
+    <h2>Amazon Seller Central — SC-32 Scientific RPN Calculator</h2>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Product Name / Title</span>
+          <span class="field-hint">Max 200 chars · <strong id="cnt-amz32-title">162</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-title', this)">Copy</button>
+      </div>
+      <textarea id="amz32-title" rows="2" readonly>StackCalc SC-32 Tactile RPN Scientific Calculator — 4-Level Stack, 43 Microswitch Keys, Reflective LCD, Zero-Radio Exam Safe (ACT/SAT/AP/FE/PE), Snap-Together Kit</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Brand Name</span>
+          <span class="field-hint">Exact registered brand · <strong id="cnt-amz32-brand">9</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-brand', this)">Copy</button>
+      </div>
+      <textarea id="amz32-brand" rows="1" readonly>StackCalc</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Seller SKU</span>
+          <span class="field-hint">Parent or SC-32 SKU · <strong id="cnt-amz32-sku">12</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-sku', this)">Copy</button>
+      </div>
+      <textarea id="amz32-sku" rows="1" readonly>SC32-KIT-BLK</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Manufacturer / Part Number</span>
+          <span class="field-hint">MPN · <strong id="cnt-amz32-mfg">11</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-mfg', this)">Copy</button>
+      </div>
+      <textarea id="amz32-mfg" rows="1" readonly>SC32-RP2350</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Bullet Point 1</span>
+          <span class="field-hint">Max 500 chars · <strong id="cnt-amz32-b1">183</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-b1', this)">Copy</button>
+      </div>
+      <textarea id="amz32-b1" rows="2" readonly>TRUE REVERSE POLISH NOTATION (RPN): Visible 4-level stack (T, Z, Y, X) eliminates nested parentheses and &#x27;=&#x27; ambiguity—solve multi-step STEM, finance, and engineering problems faster.</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Bullet Point 2</span>
+          <span class="field-hint">Max 500 chars · <strong id="cnt-amz32-b2">195</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-b2', this)">Copy</button>
+      </div>
+      <textarea id="amz32-b2" rows="2" readonly>CRISP TACTILE KEYS &amp; REFLECTIVE LCD: 43 mechanical microswitch keys with laser-engraved legends, high-contrast monochrome LCD, plus built-in Button Help (? once) &amp; Guided Tutorial Mode (? twice).</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Bullet Point 3</span>
+          <span class="field-hint">Max 500 chars · <strong id="cnt-amz32-b3">146</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-b3', this)">Copy</button>
+      </div>
+      <textarea id="amz32-b3" rows="2" readonly>ZERO-RADIO EXAM COMPLIANT: 100% offline with zero Wi-Fi, Bluetooth, or camera. Non-CAS numeric solver approved for FE, PE, SAT, ACT, and AP exams.</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Bullet Point 4</span>
+          <span class="field-hint">Max 500 chars · <strong id="cnt-amz32-b4">200</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-b4', this)">Copy</button>
+      </div>
+      <textarea id="amz32-b4" rows="2" readonly>5-MINUTE TOOL-FREE ASSEMBLY + DESK STAND: Ships pre-soldered in a 7x5x2&quot; kit—keep the 4 packaging corners! They interlock into a 78° shelf stand with TPU pouch bay, pencil holder &amp; 11.6° typing strut.</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Bullet Point 5</span>
+          <span class="field-hint">Max 500 chars · <strong id="cnt-amz32-b5">209</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-b5', this)">Copy</button>
+      </div>
+      <textarea id="amz32-b5" rows="2" readonly>COMPANION APP &amp; QUICK-START INSERT: Includes quarter-folded box insert with model QR code to assembly videos, iOS/Apple Watch companion app, and worked examples. Requires 1x CR2032 3V coin cell (NOT included).</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Product Description</span>
+          <span class="field-hint">Plain text · <strong id="cnt-amz32-desc">933</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-desc', this)">Copy</button>
+      </div>
+      <textarea id="amz32-desc" rows="12" readonly>Meet the StackCalc SC-32—an affordable, distraction-free physical RPN scientific calculator built for high school, college, and working engineers.
+
+WHY RPN?
+No equals key, no nested parentheses. Type your numbers, then press the operation, and watch intermediate values live on the 4-level stack (T, Z, Y, X).
+
+BUILT-IN LEARNING
+New to RPN? Press [shift] + [C] (?) once to tap any button for an instant on-screen help card, or press it twice to launch step-by-step interactive tutorials.
+
+WHAT&#x27;S IN THE BOX
+• Pre-soldered &amp; tested RP2350 PCB (ESD-bagged)
+• Matte black chassis, print-in-place 43-key faceplate (or Wood + TPU), upper screen bezel, and closed top cap
+• Protective TPU slipcover pouch &amp; 11.6° desk typing elevator strut
+• 4 transforming corner brackets (interlock into your 78° desk stand)
+• Folded Quick-Start Reference Card with QR link to stackcalc.io/sc32/
+
+Note: Uses 1x CR2032 3V lithium coin cell (NOT included).</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Generic Keywords / Search Terms</span>
+          <span class="field-hint">Max 250 bytes · <strong id="cnt-amz32-kw">220</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-kw', this)">Copy</button>
+      </div>
+      <textarea id="amz32-kw" rows="2" readonly>rpn calculator reverse polish notation scientific calculator hp32sii alternative engineering calculator fe pe exam sat act ap calculator tactile mechanical keys stack calculator rp2350 stem chemistry finance surveying rf</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Item Specs (Weight, Box, Battery, Compliance)</span>
+          <span class="field-hint">Seller Central Vital Info / Safety · <strong id="cnt-amz32-specs">210</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz32-specs', this)">Copy</button>
+      </div>
+      <textarea id="amz32-specs" rows="2" readonly>Box Dimensions: 7 x 5 x 2 in | Package Weight: ~6.0 oz (170 g) | Power Source: Battery Powered (1x CR2032 3V) | Batteries Included?: No | Batteries Required?: Yes | Age Range: 12+ Years | Country of Origin: USA</textarea>
+    </div>
+  </div>
+
+  <div id="ebay32" class="panel">
+    <h2>eBay Seller Hub — SC-32 Scientific RPN Calculator</h2>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">eBay Title</span>
+          <span class="field-hint">Strict max 80 chars · <strong id="cnt-eb32-title">77</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('eb32-title', this)">Copy</button>
+      </div>
+      <textarea id="eb32-title" rows="1" readonly>StackCalc SC-32 Tactile RPN Scientific Calculator Kit Exam Safe SAT/ACT/FE/PE</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Subtitle (optional)</span>
+          <span class="field-hint">Max 55 chars · <strong id="cnt-eb32-sub">73</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('eb32-sub', this)">Copy</button>
+      </div>
+      <textarea id="eb32-sub" rows="1" readonly>4-Level Stack • 43 Tactile Keys • Transforming Desk Stand • App Companion</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Recommended eBay Category</span>
+          <span class="field-hint">Business &amp; Industrial &gt; Office &gt; Office Equipment · <strong id="cnt-eb32-cat">24</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('eb32-cat', this)">Copy</button>
+      </div>
+      <textarea id="eb32-cat" rows="1" readonly>Calculators (Scientific)</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Item Specifics (Copy-Paste Values)</span>
+          <span class="field-hint">eBay Specifics · <strong id="cnt-eb32-specs">293</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('eb32-specs', this)">Copy</button>
+      </div>
+      <textarea id="eb32-specs" rows="3" readonly>Brand: StackCalc | Model: SC-32 | Type: Scientific | Power Source: Battery (1x CR2032, Not Included) | Key Size: Regular | Display Size: Regular (128x64 Monochrome LCD) | Features: RPN 4-Level Stack, Backlit/Reflective LCD, Interactive Tutorials, Desk Stand | MPN: SC32-RP2350 | Condition: New</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">eBay Description (HTML)</span>
+          <span class="field-hint">Paste into eBay HTML tab · <strong id="cnt-eb32-html">1153</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('eb32-html', this)">Copy</button>
+      </div>
+      <textarea id="eb32-html" rows="8" readonly>&lt;h2&gt;StackCalc SC-32 — Tactile RPN Scientific Calculator&lt;/h2&gt;&lt;p&gt;&lt;strong&gt;Fast. Distraction-Free. Exam-Ready.&lt;/strong&gt; Engineered for students and professionals who want physical tactile precision without fragile vintage prices or confusing graphing menus.&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;strong&gt;4-Level Visual RPN Stack (T, Z, Y, X):&lt;/strong&gt; No parentheses or &#x27;=&#x27; confusion.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;43 Mechanical Microswitch Keys:&lt;/strong&gt; Crisp laser-engraved primary and shifted legends.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Built-In Button Help &amp;amp; Tutorials:&lt;/strong&gt; Press &lt;code&gt;?&lt;/code&gt; once to inspect any key; press twice for guided lessons.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Exam Compliant:&lt;/strong&gt; Zero Wi-Fi, Bluetooth, or CAS—safe for FE, PE, SAT, ACT, and AP exams.&lt;/li&gt;&lt;li&gt;&lt;strong&gt;Zero-Waste Transforming Stand:&lt;/strong&gt; The 4 packaging corners interlock into a 78° desk stand with rear TPU pouch bay, pen holder, and 11.6° typing elevator strut.&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;&lt;strong&gt;Power:&lt;/strong&gt; Requires 1&amp;times; CR2032 3V lithium coin cell (&lt;strong&gt;NOT included&lt;/strong&gt;).&lt;/p&gt;&lt;p&gt;&lt;strong&gt;Videos, Manuals &amp;amp; Companion App (iOS / Apple Watch):&lt;/strong&gt; &lt;a href=&quot;https://stackcalc.io/sc32/&quot;&gt;stackcalc.io/sc32&lt;/a&gt;&lt;/p&gt;</textarea>
+    </div>
+  </div>
+
+  <div id="sc6" class="panel">
+    <h2>SC-6 Elementary &amp; Middle School RPN Calculator (Standalone Listing)</h2>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Amazon Title (SC-6)</span>
+          <span class="field-hint">Max 200 chars · <strong id="cnt-amz6-title">160</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz6-title', this)">Copy</button>
+      </div>
+      <textarea id="amz6-title" rows="2" readonly>StackCalc SC-6 Elementary &amp; Middle School RPN Calculator — Fractions, Factors, GCF/LCM, Ten-Frames &amp; Visual Math Modes, Tactile Kit with Transforming Desk Stand</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Amazon Bullet 1</span>
+          <span class="field-hint">Fractions &amp; Number Theory · <strong id="cnt-amz6-b1">173</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz6-b1', this)">Copy</button>
+      </div>
+      <textarea id="amz6-b1" rows="2" readonly>BUILT FOR GRADES 3–8 MATH: Dedicated keys for mixed &amp; improper fractions (a b/c, d/c), step-by-step simplification (SIMP), GCF/LCM, prime checks, remainders (÷R), and stats.</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Amazon Bullet 2</span>
+          <span class="field-hint">Visual Learning Modes · <strong id="cnt-amz6-b2">146</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz6-b2', this)">Copy</button>
+      </div>
+      <textarea id="amz6-b2" rows="2" readonly>VISUAL LEARNING MODES: Built-in Ten-Frame, Number Line, Clock, Counters, and Dice modes connect hands-on classroom manipulatives to symbolic math.</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Amazon Bullet 3</span>
+          <span class="field-hint">No Parentheses · <strong id="cnt-amz6-b3">138</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz6-b3', this)">Copy</button>
+      </div>
+      <textarea id="amz6-b3" rows="2" readonly>NO PARENTHESES CONFUSION: 4-level RPN stack shows every step cleanly; includes built-in Button Help (? once) and guided lessons (? twice).</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Amazon Bullet 4</span>
+          <span class="field-hint">Snap Kit + Stand · <strong id="cnt-amz6-b4">172</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz6-b4', this)">Copy</button>
+      </div>
+      <textarea id="amz6-b4" rows="2" readonly>5-MINUTE SNAP KIT + DESK STAND: Pre-soldered PCB (no soldering) + 4 packaging corners that lock into a 78° desk stand with pencil holder, TPU pouch, and 11.6° typing wedge.</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">Amazon Bullet 5</span>
+          <span class="field-hint">App + CR2032 Not Included · <strong id="cnt-amz6-b5">160</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('amz6-b5', this)">Copy</button>
+      </div>
+      <textarea id="amz6-b5" rows="2" readonly>COMPANION APP &amp; QR GUIDE: Includes folded Quick-Start Insert linking to stackcalc.io/sc6/ and the iOS/Watch app. Requires 1x CR2032 3V coin cell (NOT included).</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">eBay Title (SC-6)</span>
+          <span class="field-hint">Strict max 80 chars · <strong id="cnt-eb6-title">77</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('eb6-title', this)">Copy</button>
+      </div>
+      <textarea id="eb6-title" rows="1" readonly>StackCalc SC-6 Elementary/Middle School RPN Math Calculator Fractions GCF/LCM</textarea>
+    </div>
+    
+    <div class="field">
+      <div class="field-head">
+        <div>
+          <span class="field-label">SC-6 Item Specifics</span>
+          <span class="field-hint">eBay / Amazon Specs · <strong id="cnt-eb6-specs">148</strong> chars</span>
+        </div>
+        <button class="copy-btn" onclick="copyField('eb6-specs', this)">Copy</button>
+      </div>
+      <textarea id="eb6-specs" rows="2" readonly>Brand: StackCalc | Model: SC-6 | SKU: SC6-KIT-BLK | Age: Grades 3-8 (8+ Years) | Power: 1x CR2032 (Not Included) | QR URL: https://stackcalc.io/sc6/</textarea>
+    </div>
+  </div>
+
+  <div id="vars" class="panel">
+    <h2>All 11 Model SKUs &amp; Variation Matrix</h2>
+    <p class="lead">Use these exact SKUs, titles, and exam/compliance strings when adding Model variations in Amazon or eBay.</p>
+    <table>
+      <thead>
+        <tr><th>SKU</th><th>Model</th><th>Variation Name</th><th>Discipline</th><th>Compliance</th><th>Target Price</th><th>QR Guide</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>SC-32-KIT-BLK</code></td><td><strong>SC-32</strong></td><td>Scientific RPN Calculator</td><td>General Scientific &amp; Engineering</td><td>FE / PE / SAT / ACT / AP Non-CAS Compliant</td><td>$59.00</td><td><a href='https://stackcalc.io/sc32/' target='_blank'>stackcalc.io/sc32/</a></td></tr>
+<tr><td><code>SC-6-KIT-BLK</code></td><td><strong>SC-6</strong></td><td>Elementary &amp; Middle-Grade RPN</td><td>K–6 Visual Math &amp; Manipulative Companion</td><td>K–6 Standards &amp; Classroom STEM Lab</td><td>$59.00</td><td><a href='https://stackcalc.io/sc6/' target='_blank'>stackcalc.io/sc6/</a></td></tr>
+<tr><td><code>SC-35-KIT-BLK</code></td><td><strong>SC-35</strong></td><td>Geomatics &amp; Navigation RPN</td><td>Land Surveying, Civil &amp; Aviation Nav</td><td>NCEES FS / PS / FAA Nav Compliant</td><td>$69.00</td><td><a href='https://stackcalc.io/sc35/' target='_blank'>stackcalc.io/sc35/</a></td></tr>
+<tr><td><code>SC-60-KIT-BLK</code></td><td><strong>SC-60</strong></td><td>Chemistry &amp; Wet-Lab RPN</td><td>Analytical Chemistry &amp; Biochemistry</td><td>ACS Chemistry / AP Chem / MCAT Compliant</td><td>$69.00</td><td><a href='https://stackcalc.io/sc60/' target='_blank'>stackcalc.io/sc60/</a></td></tr>
+<tr><td><code>SC-95-KIT-BLK</code></td><td><strong>SC-95</strong></td><td>Finance, Risk &amp; Six Sigma RPN</td><td>Capital Budgeting, Bonds &amp; SPC Quality</td><td>CFA / CFP / ASQ Six Sigma Compliant</td><td>$69.00</td><td><a href='https://stackcalc.io/sc95/' target='_blank'>stackcalc.io/sc95/</a></td></tr>
+<tr><td><code>SC-14-KIT-BLK</code></td><td><strong>SC-14</strong></td><td>Electrical, HVAC &amp; Pipefitting RPN</td><td>Industrial Trades &amp; NEC Field Math</td><td>NEC Journeyman / Master / Pipefitter</td><td>$69.00</td><td><a href='https://stackcalc.io/sc14/' target='_blank'>stackcalc.io/sc14/</a></td></tr>
+<tr><td><code>SC-24-KIT-BLK</code></td><td><strong>SC-24</strong></td><td>Cinema, Broadcast &amp; Audio RPN</td><td>Cinematography, Post &amp; Acoustic SPL</td><td>SMPTE / EBU / AES Standard Timings</td><td>$69.00</td><td><a href='https://stackcalc.io/sc24/' target='_blank'>stackcalc.io/sc24/</a></td></tr>
+<tr><td><code>SC-78-KIT-BLK</code></td><td><strong>SC-78</strong></td><td>Culinary, Baking &amp; Brewing RPN</td><td>Commercial Baking &amp; Craft Brewing</td><td>Commercial Kitchen &amp; Brewing Formulae</td><td>$69.00</td><td><a href='https://stackcalc.io/sc78/' target='_blank'>stackcalc.io/sc78/</a></td></tr>
+<tr><td><code>SC-80-KIT-BLK</code></td><td><strong>SC-80</strong></td><td>Clinical Nursing &amp; Pharmacy RPN</td><td>Bedside Dosing, IV Rate &amp; Renal CrCl</td><td>NCLEX / NAPLEX Validated Formulae</td><td>$69.00</td><td><a href='https://stackcalc.io/sc80/' target='_blank'>stackcalc.io/sc80/</a></td></tr>
+<tr><td><code>SC-16-KIT-BLK</code></td><td><strong>SC-16</strong></td><td>Systems &amp; Cybersecurity RPN</td><td>Embedded, Forensics &amp; Bitwise Logic</td><td>SCIF Clean-Room Hardware Standard</td><td>$69.00</td><td><a href='https://stackcalc.io/sc16/' target='_blank'>stackcalc.io/sc16/</a></td></tr>
+<tr><td><code>SC-50-KIT-BLK</code></td><td><strong>SC-50</strong></td><td>RF, Microwave &amp; Antenna RPN</td><td>RF Link Budget, Smith Chart &amp; VSWR</td><td>IEEE Microwave / FCC GROL Formulae</td><td>$69.00</td><td><a href='https://stackcalc.io/sc50/' target='_blank'>stackcalc.io/sc50/</a></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <div id="photos" class="panel">
+    <h2>Studio Product Photos (Ready for Upload)</h2>
+    <p class="lead">2000×2000 pure #FFFFFF main/gallery shots (Amazon &amp; eBay compliant) + 1600×900 hero.</p>
+    <div class="imgs">
+      <div class="imgcard"><img src="assets/renders/real/sc32_amazon_main_2000.jpg" alt="Main"><br><strong>Main (2000×2000)</strong><br>Reflective LCD (π)</div>
+      <div class="imgcard"><img src="assets/renders/real/sc32_amazon_backlit_2000.jpg" alt="Backlit"><br><strong>Backlit (2000×2000)</strong><br>Cyan LCD Glow</div>
+      <div class="imgcard"><img src="assets/renders/real/sc32_amazon_angle_2000.jpg" alt="Angle"><br><strong>Angle (2000×2000)</strong><br>Grip &amp; Cowl</div>
+      <div class="imgcard"><img src="assets/renders/real/sc32_website_hero_1600x900.jpg" alt="Hero"><br><strong>Web/Blog (1600×900)</strong><br>Studio Backdrop</div>
+    </div>
+  </div>
+</div>
+
+<script>
+function showTab(id, btn) {
+  document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
+  document.getElementById(id).classList.add('active');
+  btn.classList.add('active');
+}
+function copyField(id, btn) {
+  const el = document.getElementById(id);
+  navigator.clipboard.writeText(el.value).then(() => {
+    btn.textContent = 'Copied!';
+    btn.classList.add('ok');
+    setTimeout(() => { btn.textContent = 'Copy'; btn.classList.remove('ok'); }, 1400);
+  });
+}
+</script>
+</body>
+</html>
