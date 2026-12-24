@@ -164,10 +164,9 @@
     },
     {
       "alphaLabel" : "C",
-      "blueAction" : "chemPKa",
-      "blueBitmapIdentifier" : "operation.288",
-      "blueLabel" : "pKₐ",
-      "blueLatex" : "\\mathrm{p}K_a",
+      "blueAction" : "lr",
+      "blueBitmapIdentifier" : "operation.69",
+      "blueLabel" : "L.R.",
       "col" : 2,
       "cx" : 30.25,
       "cy" : 67.325,
@@ -209,10 +208,10 @@
     },
     {
       "alphaLabel" : "E",
-      "blueAction" : "statStdDev",
-      "blueBitmapIdentifier" : "operation.107",
-      "blueLabel" : "s,σ",
-      "blueLatex" : "s,\\sigma",
+      "blueAction" : "statMean",
+      "blueBitmapIdentifier" : "operation.108",
+      "blueLabel" : "𝑥̄,𝑦̄",
+      "blueLatex" : "\\bar{x},\\bar{y}",
       "col" : 4,
       "cx" : 53.25,
       "cy" : 67.325,
@@ -232,10 +231,10 @@
     },
     {
       "alphaLabel" : "F",
-      "blueAction" : "chemBeerLambert",
-      "blueBitmapIdentifier" : "operation.299",
-      "blueLabel" : "εbc",
-      "blueLatex" : "\\varepsilon bc",
+      "blueAction" : "statStdDev",
+      "blueBitmapIdentifier" : "operation.107",
+      "blueLabel" : "s,σ",
+      "blueLatex" : "s,\\sigma",
       "col" : 5,
       "cx" : 64.75,
       "cy" : 67.325,
@@ -273,9 +272,10 @@
       "primaryLabel" : "STO",
       "row" : 2,
       "w" : 7,
-      "yellowAction" : "chemHendersonHasselbalch",
-      "yellowBitmapIdentifier" : "operation.705",
-      "yellowLabel" : "HH"
+      "yellowAction" : "constAvogadro",
+      "yellowBitmapIdentifier" : "operation.310",
+      "yellowLabel" : "Nₐ",
+      "yellowLatex" : "N_A"
     },
     {
       "alphaLabel" : "H",
@@ -296,16 +296,14 @@
       "primaryLabel" : "RCL",
       "row" : 2,
       "w" : 7,
-      "yellowAction" : "chemPolyatomic",
-      "yellowBitmapIdentifier" : "operation.304",
-      "yellowLabel" : "ION",
-      "yellowLatex" : "\\mathrm{ION}"
+      "yellowAction" : "rnd",
+      "yellowBitmapIdentifier" : "operation.92",
+      "yellowLabel" : "RND"
     },
     {
       "alphaLabel" : "I",
-      "blueAction" : "chemWeightVolumePct",
-      "blueBitmapIdentifier" : "operation.296",
-      "blueLabel" : "w\/v",
+      "blueAction" : "chemEquilibriumICE",
+      "blueLabel" : "ICE",
       "col" : 2,
       "cx" : 30.25,
       "cy" : 78.625,
@@ -320,9 +318,10 @@
       "primaryLatex" : "C_1V_1",
       "row" : 2,
       "w" : 7,
-      "yellowAction" : "chemStoichiometry",
-      "yellowBitmapIdentifier" : "operation.295",
-      "yellowLabel" : "RXN"
+      "yellowAction" : "chemHalfLife",
+      "yellowBitmapIdentifier" : "operation.307",
+      "yellowLabel" : "t½",
+      "yellowLatex" : "t_{1\/2}"
     },
     {
       "alphaLabel" : "J",
@@ -548,9 +547,9 @@
     },
     {
       "alphaLabel" : "R",
-      "blueAction" : "toJoulesFromEV",
-      "blueLabel" : "▸J",
-      "blueSuffix" : "J",
+      "blueAction" : "toKJMolFromEV",
+      "blueLabel" : "▸kJ",
+      "blueSuffix" : "kJ",
       "col" : 2,
       "cx" : 37.369,
       "cy" : 101.22500000000001,
@@ -564,7 +563,7 @@
       "primaryLabel" : "8",
       "row" : 4,
       "w" : 8.6,
-      "yellowAction" : "toElectronVolts",
+      "yellowAction" : "toEVFromKJMol",
       "yellowLabel" : "▸eV",
       "yellowSuffix" : "eV"
     },
@@ -608,9 +607,10 @@
       "primaryLabel" : "÷",
       "row" : 4,
       "w" : 8.6,
-      "yellowAction" : "chemTitration",
-      "yellowBitmapIdentifier" : "operation.298",
-      "yellowLabel" : "EQV"
+      "yellowAction" : "chemBeerLambert",
+      "yellowBitmapIdentifier" : "operation.299",
+      "yellowLabel" : "εbc",
+      "yellowLatex" : "\\varepsilon bc"
     },
     {
       "alphaLabel" : "",
@@ -625,7 +625,7 @@
       "isShiftYellow" : true,
       "primaryAction" : "shiftYellow",
       "primaryBitmapIdentifier" : "operation.129",
-      "primaryLabel" : "f",
+      "primaryLabel" : "↰",
       "row" : 5,
       "w" : 8.6,
       "yellowLabel" : ""
@@ -692,9 +692,11 @@
       "primaryLabel" : "6",
       "row" : 5,
       "w" : 8.6,
-      "yellowAction" : "toNanometers",
-      "yellowLabel" : "▸nm",
-      "yellowSuffix" : "nm"
+      "yellowAction" : "toPhotonEnergyKJMol",
+      "yellowBitmapIdentifier" : "operation.727",
+      "yellowLabel" : "▸hν",
+      "yellowLatex" : "\\to",
+      "yellowSuffix" : "hν"
     },
     {
       "alphaLabel" : "",
@@ -732,18 +734,16 @@
       "isShiftYellow" : false,
       "primaryAction" : "shiftBlue",
       "primaryBitmapIdentifier" : "operation.130",
-      "primaryLabel" : "g",
+      "primaryLabel" : "↱",
       "row" : 6,
       "w" : 8.6,
       "yellowLabel" : ""
     },
     {
       "alphaLabel" : "W",
-      "blueAction" : "toLb",
-      "blueBitmapIdentifier" : "operation.7",
-      "blueLabel" : "▸lb",
-      "blueLatex" : "\\to",
-      "blueSuffix" : "lb",
+      "blueAction" : "chemCentrifuge",
+      "blueBitmapIdentifier" : "operation.325",
+      "blueLabel" : "RCF",
       "col" : 1,
       "cx" : 23.679,
       "cy" : 123.82500000000002,
@@ -757,19 +757,14 @@
       "primaryLabel" : "1",
       "row" : 6,
       "w" : 8.6,
-      "yellowAction" : "toKg",
-      "yellowBitmapIdentifier" : "operation.4",
-      "yellowLabel" : "▸kg",
-      "yellowLatex" : "\\to",
-      "yellowSuffix" : "kg"
+      "yellowAction" : "chemMichaelisMenten",
+      "yellowLabel" : "MM"
     },
     {
       "alphaLabel" : "X",
-      "blueAction" : "toFahrenheit",
-      "blueBitmapIdentifier" : "operation.10",
-      "blueLabel" : "▸°F",
-      "blueLatex" : "\\to",
-      "blueSuffix" : "°F",
+      "blueAction" : "toKelvin",
+      "blueLabel" : "▸K",
+      "blueSuffix" : "K",
       "col" : 2,
       "cx" : 37.369,
       "cy" : 123.82500000000002,
@@ -783,8 +778,8 @@
       "primaryLabel" : "2",
       "row" : 6,
       "w" : 8.6,
-      "yellowAction" : "toCelsius",
-      "yellowBitmapIdentifier" : "operation.9",
+      "yellowAction" : "toCelsiusFromKelvin",
+      "yellowBitmapIdentifier" : "operation.728",
       "yellowLabel" : "▸°C",
       "yellowLatex" : "\\to",
       "yellowSuffix" : "°C"
@@ -815,11 +810,10 @@
     },
     {
       "alphaLabel" : "",
-      "blueAction" : "toLiters",
-      "blueBitmapIdentifier" : "operation.6",
-      "blueLabel" : "▸l",
-      "blueLatex" : "\\to",
-      "blueSuffix" : "l",
+      "blueAction" : "statChiSquareF",
+      "blueBitmapIdentifier" : "operation.341",
+      "blueLabel" : "pχ²",
+      "blueLatex" : "p_{\\chi^2}",
       "col" : 4,
       "cx" : 64.75,
       "cy" : 123.82500000000002,
@@ -860,9 +854,10 @@
     },
     {
       "alphaLabel" : "Z",
-      "blueAction" : "chemPercentYield",
-      "blueBitmapIdentifier" : "operation.302",
-      "blueLabel" : "%Y",
+      "blueAction" : "constFaraday",
+      "blueBitmapIdentifier" : "operation.306",
+      "blueLabel" : "F",
+      "blueLatex" : "F",
       "col" : 1,
       "cx" : 23.679,
       "cy" : 135.125,
@@ -904,9 +899,8 @@
     },
     {
       "alphaLabel" : "(i)",
-      "blueAction" : "chemCalorimetry",
-      "blueBitmapIdentifier" : "operation.324",
-      "blueLabel" : "CAL",
+      "blueAction" : "chemVanTHoff",
+      "blueLabel" : "VHF",
       "col" : 3,
       "cx" : 51.06,
       "cy" : 135.125,
@@ -972,11 +966,10 @@
       "D",
       "U"
     ],
-    "CAL" : [
-      "Q",
-      "M",
-      "C",
-      "T"
+    "CHISQ" : [
+      "P",
+      "X",
+      "V"
     ],
     "CLEAR" : [
       "CLEQN",
@@ -1010,12 +1003,6 @@
       "B",
       "C"
     ],
-    "EQV" : [
-      "A",
-      "V",
-      "B",
-      "U"
-    ],
     "FLAGS" : [
       "STACK ▸",
       "MODEL ▸",
@@ -1026,10 +1013,16 @@
       "FS?",
       "FC?"
     ],
-    "FML" : [
-      "ALP",
-      "NUM",
-      "FML"
+    "HL" : [
+      "N",
+      "A",
+      "K",
+      "T"
+    ],
+    "ICE" : [
+      "X",
+      "K",
+      "C"
     ],
     "L.R." : [
       "ŷ",
@@ -1043,6 +1036,12 @@
       "EQN",
       "REGS"
     ],
+    "MM" : [
+      "V",
+      "M",
+      "S",
+      "K"
+    ],
     "MODES" : [
       "DEG",
       "RAD",
@@ -1054,8 +1053,7 @@
     "MW" : [
       "W",
       "N",
-      "M",
-      "FML"
+      "M"
     ],
     "PARTS" : [
       "IP",
@@ -1086,10 +1084,10 @@
       "N",
       "T"
     ],
-    "RXN" : [
-      "N",
-      "C",
-      "V"
+    "RCF" : [
+      "G",
+      "R",
+      "N"
     ],
     "STACK" : [
       "2-LVL",
@@ -1122,6 +1120,13 @@
       "END",
       "BEG",
       "BGN\/END"
+    ],
+    "VHF" : [
+      "K",
+      "A",
+      "H",
+      "T",
+      "S"
     ],
     "s,σ" : [
       "sx",

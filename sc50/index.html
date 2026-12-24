@@ -1,0 +1,3125 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="StackCalc: Handheld Reverse Polish Notation (RPN) calculators, precision physical math manipulatives (Ten-Frames, Fraction Towers, Math Dominoes, Algebra Tiles), and open-source STEM learning systems.">
+      
+      
+        <meta name="author" content="StackCalc Engineering">
+      
+      
+        <link rel="canonical" href="https://stackcalc.io/sc50/">
+      
+      
+        <link rel="prev" href="../sc35/">
+      
+      
+        <link rel="next" href="../sc60/">
+      
+      
+      <link rel="icon" href="../assets/stackcalc-logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.34">
+    
+    
+      
+        <title>SC-50 RF & Spectrum - StackCalc32</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.35f28582.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CSpace+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"Space Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/brutalist.css">
+    
+      <link rel="stylesheet" href="../stylesheets/ecommerce.css">
+    
+      <link rel="stylesheet" href="../stylesheets/manipulatives-lab.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  
+  <!-- Google Tag Manager & Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P6F5SN5V"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GFG71P8TL4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GFG71P8TL4');
+  </script>
+  <!-- End Google Tag Manager & Google Analytics 4 -->
+  
+  
+  
+  
+  
+  <meta property="og:site_name" content="StackCalc32">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="StackCalc32">
+  <meta property="og:description" content="StackCalc: Handheld Reverse Polish Notation (RPN) calculators, precision physical math manipulatives (Ten-Frames, Fraction Towers, Math Dominoes, Algebra Tiles), and open-source STEM learning systems.">
+  <meta property="og:url" content="https://stackcalc.io/sc50/">
+  <meta property="og:image" content="https://stackcalc.io/assets/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="StackCalc32">
+  <meta name="twitter:description" content="StackCalc: Handheld Reverse Polish Notation (RPN) calculators, precision physical math manipulatives (Ten-Frames, Fraction Towers, Math Dominoes, Algebra Tiles), and open-source STEM learning systems.">
+  <meta name="twitter:image" content="https://stackcalc.io/assets/hero.jpg">
+  <link rel="alternate" type="application/rss+xml" title="StackCalc32 Engineering Blog" href="https://stackcalc.io/blog/feed.xml">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+      tailwind.config = {
+          theme: {
+              extend: {
+                  colors: {
+                      charcoal: '#0D1117',
+                      pitch: '#080B10',
+                      icyblue: '#E2E6EE',
+                      mask: '#CBD1DC',
+                      accentCyan: '#38BDF8',
+                      accentOrange: '#FF4400',
+                      accentGreen: '#10B981',
+                      accentAmber: '#FFBF00'
+                  },
+                  fontFamily: {
+                      sans: ['Inter', 'sans-serif'],
+                      mono: ['Space Mono', 'monospace'],
+                      terminus: ['Terminus', 'Space Mono', 'monospace'],
+                      tiny5: ['Tiny5', 'Terminus', 'monospace'],
+                  }
+              }
+          }
+      }
+  </script>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#stackcalc-sc-50-rf-microwave-antenna-rpn" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="StackCalc32" class="md-header__button md-logo" aria-label="StackCalc32" data-md-component="logo">
+      <span style="display: inline-flex; align-items: center; gap: 8px;">
+    <svg width="24" height="30" viewBox="0 0 32 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-container">
+        <rect class="stack-rect" x="4" y="2" width="24" height="8" rx="2" fill="#E2E6EE"/>
+        <rect class="stack-rect" x="2" y="12" width="28" height="7" rx="2" stroke="#E2E6EE" stroke-width="2"/>
+        <rect class="stack-rect" x="2" y="21" width="28" height="7" rx="2" stroke="#94A3B8" stroke-width="2"/>
+        <rect class="stack-rect" x="2" y="30" width="28" height="7" rx="2" stroke="#FF4400" stroke-width="2"/>
+    </svg>
+    <span style="font-family: 'Space Mono', monospace; font-weight: 700; font-size: 1.05rem; letter-spacing: 0.06em; color: #FFFFFF;">STACKCALC<span style="color: #FF4400;">_</span></span>
+</span>
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+
+    <!-- Desktop Navigation Links: Harmonized 1:1 with Main Home Site -->
+    <div class="header-nav-links">
+      <a href="../products/">PRODUCTS</a>
+      <a href="../learning-lab/">LEARNING LAB</a>
+      <a href="../printables/">FREE 3MFs</a>
+      <a href="../downloads/">DOWNLOADS</a>
+      <a href="https://hackaday.io/project/206743-stackcalc32-a-tactile-rpn-calculator" target="_blank" rel="noopener noreferrer">HACKADAY ↗</a>
+    </div>
+
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic md-header__topic--subpage" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              SC-50 RF & Spectrum
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    <!-- Unified Call to Action matching Home Site -->
+    <a href="https://stackcalcmath.etsy.com" target="_blank" rel="noopener noreferrer" class="header-shop-button">SHOP ON ETSY ↗</a>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../products/sc32-calculator/" class="md-tabs__link">
+          
+  
+  Calculators & App
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../learning-lab/" class="md-tabs__link">
+          
+  
+  2D Learning Lab
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../products/" class="md-tabs__link">
+          
+  
+  Tactile Manipulatives
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../printables/" class="md-tabs__link">
+        
+  
+    
+  
+  Free 3D Printables (3MF)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../downloads/" class="md-tabs__link">
+        
+  
+    
+  
+  Free PDF Downloads
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://hackaday.io/project/206743-stackcalc32-a-tactile-rpn-calculator" class="md-tabs__link">
+        
+  
+    
+  
+  Engineering Blog & Build Logs ↗
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../support/" class="md-tabs__link">
+          
+  
+  Support & Legal
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="StackCalc32" class="md-nav__button md-logo" aria-label="StackCalc32" data-md-component="logo">
+      <span style="display: inline-flex; align-items: center; gap: 8px;">
+    <svg width="24" height="30" viewBox="0 0 32 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-container">
+        <rect class="stack-rect" x="4" y="2" width="24" height="8" rx="2" fill="#E2E6EE"/>
+        <rect class="stack-rect" x="2" y="12" width="28" height="7" rx="2" stroke="#E2E6EE" stroke-width="2"/>
+        <rect class="stack-rect" x="2" y="21" width="28" height="7" rx="2" stroke="#94A3B8" stroke-width="2"/>
+        <rect class="stack-rect" x="2" y="30" width="28" height="7" rx="2" stroke="#FF4400" stroke-width="2"/>
+    </svg>
+    <span style="font-family: 'Space Mono', monospace; font-weight: 700; font-size: 1.05rem; letter-spacing: 0.06em; color: #FFFFFF;">STACKCALC<span style="color: #FF4400;">_</span></span>
+</span>
+    </a>
+    StackCalc32
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Calculators & App
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Calculators & App
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/sc32-calculator/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-32 & Specialist Series (9+2 Models)
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/sc6-elementary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-6 Elementary Calculator
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Quick-Start Guides (QR)
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            Quick-Start Guides (QR)
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc32/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-32 Scientific
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc6/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-6 Elementary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc14/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-14 Electrical & Trades
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc16/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-16 Systems & Cyber
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc24/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-24 Cinema & Broadcast
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc35/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-35 Geomatics & Navigation
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    SC-50 RF & Spectrum
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    SC-50 RF & Spectrum
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#start-here-first-3-minutes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Start Here (First 3 Minutes)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assembly-videos" class="md-nav__link">
+    <span class="md-ellipsis">
+      Assembly Videos
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Assembly Videos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#option-a-print-in-place-pla-petg-faceplate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option A: Print-in-Place (PLA / PETG) Faceplate
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#option-b-wood-faceplate-tpu-membrane" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option B: Wood Faceplate + TPU Membrane
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#never-used-rpn-it-takes-30-seconds" class="md-nav__link">
+    <span class="md-ellipsis">
+      Never Used RPN? It Takes 30 Seconds
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#built-in-guided-tutorials" class="md-nav__link">
+    <span class="md-ellipsis">
+      Built-in Guided Tutorials
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#worked-examples-engine-verified" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Examples (Engine-Verified)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Worked Examples (Engine-Verified)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#free-space-path-loss-1-km-at-2400-mhz" class="md-nav__link">
+    <span class="md-ellipsis">
+      Free-space path loss, 1 km at 2400 MHz
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-ghz-microstrip-patch-l-w" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.4 GHz microstrip patch (L, W)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vswr-from-reflection-coefficient-05" class="md-nav__link">
+    <span class="md-ellipsis">
+      VSWR from reflection coefficient 0.5
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#100-mw-transmitter-in-dbm" class="md-nav__link">
+    <span class="md-ellipsis">
+      100 mW transmitter in dBm
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#30-dbm-back-to-milliwatts" class="md-nav__link">
+    <span class="md-ellipsis">
+      30 dBm back to milliwatts
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#receiver-mds-thermal-noise-floor" class="md-nav__link">
+    <span class="md-ellipsis">
+      Receiver MDS &amp; thermal noise floor
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quarter-wave-matching-section-50-to-200" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quarter-wave matching section, 50 to 200 Ω
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wavelength-at-146-mhz" class="md-nav__link">
+    <span class="md-ellipsis">
+      Wavelength at 146 MHz
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complex-impedance-75-j25-vswr" class="md-nav__link">
+    <span class="md-ellipsis">
+      Complex impedance 75 + j25 Ω → VSWR
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#complete-function-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      Complete Function Reference
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Complete Function Reference">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#arithmetic" class="md-nav__link">
+    <span class="md-ellipsis">
+      Arithmetic
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rf" class="md-nav__link">
+    <span class="md-ellipsis">
+      RF
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rf-db" class="md-nav__link">
+    <span class="md-ellipsis">
+      RF / dB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#memory" class="md-nav__link">
+    <span class="md-ellipsis">
+      Memory
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#solver" class="md-nav__link">
+    <span class="md-ellipsis">
+      Solver
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#display" class="md-nav__link">
+    <span class="md-ellipsis">
+      Display
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trig" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trig
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#constants" class="md-nav__link">
+    <span class="md-ellipsis">
+      Constants
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stack" class="md-nav__link">
+    <span class="md-ellipsis">
+      Stack
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modes
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      Reference
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit" class="md-nav__link">
+    <span class="md-ellipsis">
+      Edit
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#program" class="md-nav__link">
+    <span class="md-ellipsis">
+      Program
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conversion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conversion
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#help" class="md-nav__link">
+    <span class="md-ellipsis">
+      Help
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Power
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#companion-app-firmware-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      Companion App, Firmware &amp; Support
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc60/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-60 Chemistry & Wet-Lab
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc78/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-78 Culinary & Brewing
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc80/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-80 Clinical & Pharmacy
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc95/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-95 Finance & Statistics
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../firmware/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Firmware & UF2 Updates
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://apps.apple.com/app/id6801788040" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    App Store (Scientific Mode) ↗
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://apps.apple.com/us/app/stackcalc-calculator/id6801788040?ppid=adb09508-b8f0-4e64-9913-15c8eabb57a8" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    App Store (Visual Learning Mode) ↗
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    2D Learning Lab
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            2D Learning Lab
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../learning-lab/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Virtual Manipulatives Suite
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lab/fraction-studio/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Fraction Towers Simulator
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lab/prime-factor-studio/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Prime Factor Simulator
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Tactile Manipulatives
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Tactile Manipulatives
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    All Launched Kits & Stores
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/fraction-studio/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Fraction Studio
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/prime-factor-studio/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Prime Factor Studio
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/place-value/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Place Value Studio
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../printables/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Free 3D Printables (3MF)
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../downloads/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Free PDF Downloads
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://hackaday.io/project/206743-stackcalc32-a-tactile-rpn-calculator" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Engineering Blog & Build Logs ↗
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Support & Legal
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            Support & Legal
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../support/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Support & Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../privacy/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Privacy Policy
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#start-here-first-3-minutes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Start Here (First 3 Minutes)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assembly-videos" class="md-nav__link">
+    <span class="md-ellipsis">
+      Assembly Videos
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Assembly Videos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#option-a-print-in-place-pla-petg-faceplate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option A: Print-in-Place (PLA / PETG) Faceplate
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#option-b-wood-faceplate-tpu-membrane" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option B: Wood Faceplate + TPU Membrane
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#never-used-rpn-it-takes-30-seconds" class="md-nav__link">
+    <span class="md-ellipsis">
+      Never Used RPN? It Takes 30 Seconds
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#built-in-guided-tutorials" class="md-nav__link">
+    <span class="md-ellipsis">
+      Built-in Guided Tutorials
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#worked-examples-engine-verified" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Examples (Engine-Verified)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Worked Examples (Engine-Verified)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#free-space-path-loss-1-km-at-2400-mhz" class="md-nav__link">
+    <span class="md-ellipsis">
+      Free-space path loss, 1 km at 2400 MHz
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#24-ghz-microstrip-patch-l-w" class="md-nav__link">
+    <span class="md-ellipsis">
+      2.4 GHz microstrip patch (L, W)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vswr-from-reflection-coefficient-05" class="md-nav__link">
+    <span class="md-ellipsis">
+      VSWR from reflection coefficient 0.5
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#100-mw-transmitter-in-dbm" class="md-nav__link">
+    <span class="md-ellipsis">
+      100 mW transmitter in dBm
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#30-dbm-back-to-milliwatts" class="md-nav__link">
+    <span class="md-ellipsis">
+      30 dBm back to milliwatts
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#receiver-mds-thermal-noise-floor" class="md-nav__link">
+    <span class="md-ellipsis">
+      Receiver MDS &amp; thermal noise floor
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#quarter-wave-matching-section-50-to-200" class="md-nav__link">
+    <span class="md-ellipsis">
+      Quarter-wave matching section, 50 to 200 Ω
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wavelength-at-146-mhz" class="md-nav__link">
+    <span class="md-ellipsis">
+      Wavelength at 146 MHz
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#complex-impedance-75-j25-vswr" class="md-nav__link">
+    <span class="md-ellipsis">
+      Complex impedance 75 + j25 Ω → VSWR
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#complete-function-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      Complete Function Reference
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Complete Function Reference">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#arithmetic" class="md-nav__link">
+    <span class="md-ellipsis">
+      Arithmetic
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rf" class="md-nav__link">
+    <span class="md-ellipsis">
+      RF
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#rf-db" class="md-nav__link">
+    <span class="md-ellipsis">
+      RF / dB
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#memory" class="md-nav__link">
+    <span class="md-ellipsis">
+      Memory
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#solver" class="md-nav__link">
+    <span class="md-ellipsis">
+      Solver
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#display" class="md-nav__link">
+    <span class="md-ellipsis">
+      Display
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trig" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trig
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#constants" class="md-nav__link">
+    <span class="md-ellipsis">
+      Constants
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stack" class="md-nav__link">
+    <span class="md-ellipsis">
+      Stack
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modes
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      Reference
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#edit" class="md-nav__link">
+    <span class="md-ellipsis">
+      Edit
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#program" class="md-nav__link">
+    <span class="md-ellipsis">
+      Program
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conversion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conversion
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#help" class="md-nav__link">
+    <span class="md-ellipsis">
+      Help
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#power" class="md-nav__link">
+    <span class="md-ellipsis">
+      Power
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#companion-app-firmware-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      Companion App, Firmware &amp; Support
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+<h1 id="stackcalc-sc-50-rf-microwave-antenna-rpn">StackCalc SC-50 — RF, Microwave &amp; Antenna RPN</h1>
+<p><strong>RF Link Budget, Smith Chart &amp; VSWR</strong> · <em>IEEE Microwave / FCC GROL Formulae</em></p>
+<p>Welcome to the quick-start hub for your <strong>StackCalc SC-50</strong>. Every worked example and display value on this page is verified directly on the real <code>RPNCore</code> calculator engine.</p>
+<p><a class="md-button md-button--primary" href="https://apps.apple.com/app/id6801788040">Try the Interactive App (iOS &amp; Watch)</a> <a class="md-button" href="../downloads/sc50_reference_sheet_letter.pdf">Download Printable One-Sheet (PDF)</a></p>
+<h2 id="start-here-first-3-minutes">Start Here (First 3 Minutes)</h2>
+<ol>
+<li><strong>Assemble face down</strong> on a soft cloth — every part slides lengthwise through the open top end <em>(never mash or press down on the front keys to pull or seat the PCB)</em>:</li>
+<li>Chassis face down</li>
+<li><strong>Keypad print-in-place faceplate</strong> <em>(install BEFORE the screen faceplate)</em></li>
+<li>Upper screen faceplate</li>
+<li>TPU membrane</li>
+<li>Insert a <strong>CR2032 coin cell (not included, flat <code>+</code> side up)</strong> into the PCB holder, then slide in the PCB face down</li>
+<li>Closed top cap (no battery holder)</li>
+<li><strong>Modular stand + removable columns</strong> — twist columns/caps to assemble; strut props an <strong>11.6°</strong> desk incline</li>
+<li>Dock your calculator at <strong>78°</strong></li>
+<li><strong>Press <code>C</code> to wake</strong> the display.</li>
+<li><strong>Press </strong>[↰]<strong> + </strong>[C]<strong> (<code>?</code>):</strong></li>
+<li><strong>Once (<code>HELP: TAP KEY</code>):</strong> tap <em>any</em> key (or shift + key) to open its built-in help card on screen.</li>
+<li><strong>Twice:</strong> launch <strong>Interactive Tutorial Mode</strong>, which walks you step-by-step and checks every keypress. Press <code>C</code> anytime to exit.</li>
+</ol>
+<blockquote>
+<p><strong>Battery Note &amp; Safety:</strong> Requires 1× CR2032 3V lithium coin cell (<strong>not included</strong>). Keep coin cells out of reach of children; swallowing can cause severe injury. Dispose of used cells according to local regulations.</p>
+</blockquote>
+<h2 id="assembly-videos">Assembly Videos</h2>
+<p>Choose the video matching your faceplate kit. Both include sliding on the <strong>TPU protective pouch</strong>, <strong>lifting the calculator out of the desktop stand for handheld use</strong>, and <strong>turning it on with <code>C</code></strong>:</p>
+<h3 id="option-a-print-in-place-pla-petg-faceplate">Option A: Print-in-Place (PLA / PETG) Faceplate</h3>
+<video controls playsinline preload="metadata" poster="../assets/videos/stackcalc_assembly_pip_poster.jpg" style="width:100%;max-width:860px;border-radius:8px;border:1px solid #334155;">
+  <source src="../assets/videos/stackcalc_assembly_pip.mp4" type="video/mp4">
+  Your browser does not support HTML5 video. <a href="../assets/videos/stackcalc_assembly_pip.mp4">Download the SC-50 Print-in-Place assembly video (MP4)</a>.
+</video>
+
+<h3 id="option-b-wood-faceplate-tpu-membrane">Option B: Wood Faceplate + TPU Membrane</h3>
+<p><em>(Insert the TPU membrane straight into the wood faceplate </em><em>first</em><em>, then slide the combined unit into the chassis.)</em></p>
+<video controls playsinline preload="metadata" poster="../assets/videos/stackcalc_assembly_wood_poster.jpg" style="width:100%;max-width:860px;border-radius:8px;border:1px solid #334155;">
+  <source src="../assets/videos/stackcalc_assembly_wood.mp4" type="video/mp4">
+  Your browser does not support HTML5 video. <a href="../assets/videos/stackcalc_assembly_wood.mp4">Download the SC-50 Wood + TPU assembly video (MP4)</a>.
+</video>
+
+<h2 id="never-used-rpn-it-takes-30-seconds">Never Used RPN? It Takes 30 Seconds</h2>
+<p>There is no <strong><code>=</code></strong> button and no parentheses. Type the numbers first, then the operation.</p>
+<table>
+<thead>
+<tr>
+<th>Calculator</th>
+<th>Keystrokes</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standard</td>
+<td><code>( 2 + 3 ) × 4 =</code></td>
+<td><code>20</code></td>
+</tr>
+<tr>
+<td><strong>StackCalc (RPN)</strong></td>
+<td><code>2</code> <code>ENTER</code> <code>3</code> <code>+</code> <code>4</code> <code>×</code></td>
+<td><strong><code>20</code></strong></td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>4-level stack</strong> (<code>T</code>, <code>Z</code>, <code>Y</code>, <code>X</code>) holds your intermediate results on screen so you can see your work as you go.</p>
+<h2 id="built-in-guided-tutorials">Built-in Guided Tutorials</h2>
+<p>Press <strong>[↰]</strong> + <strong>[C]</strong> (<code>?</code>) <strong>twice</strong> on your SC-50 to choose from <strong>3 interactive lesson(s)</strong>:</p>
+<ul>
+<li>RF LINK GAIN (RPN)</li>
+<li>RF LINK BUDGET</li>
+<li>FREE-SPACE LOSS (FSL)</li>
+</ul>
+<h2 id="worked-examples-engine-verified">Worked Examples (Engine-Verified)</h2>
+<p>Try these common SC-50 workflows right out of the box. Every <strong>Display</strong> value is captured from the real calculator engine.</p>
+<h3 id="free-space-path-loss-1-km-at-2400-mhz">Free-space path loss, 1 km at 2400 MHz</h3>
+<p>A link budget starts with how much a Wi-Fi/ISM hop loses in free space before antenna gains.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>FSL</code></td>
+<td><code>0</code></td>
+<td>Open the FSL workspace. Softkeys: L = loss (dB), D = km, F = MHz.</td>
+</tr>
+<tr>
+<td><code>1</code> <strong>[D]</strong> <code>2400</code> <strong>[F]</strong></td>
+<td><code>2,400</code></td>
+<td>Store D = 1 km and F = 2400 MHz.</td>
+</tr>
+<tr>
+<td><code>XEQ</code></td>
+<td><code>100.04422483</code></td>
+<td>XEQ solves for L: about 100.04 dB of path loss.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="24-ghz-microstrip-patch-l-w">2.4 GHz microstrip patch (L, W)</h3>
+<p>Size a 2.4 GHz rectangular patch on 1.6 mm FR-4 (εr = 4.4).</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>1.6</code> <code>ENTER</code> <code>4.4</code> <code>ENTER</code> <code>2400</code></td>
+<td><code>2,400</code></td>
+<td>Push h=1.6 mm, εr=4.4, f=2400 MHz.</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>PTCH</code></td>
+<td><code>29.421593084</code></td>
+<td>← PTCH gives L ≈ 29.4 mm in X (W ≈ 38.0 mm in Y).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="vswr-from-reflection-coefficient-05">VSWR from reflection coefficient 0.5</h3>
+<p>Judge how badly an antenna is mismatched: a reflection of 0.5 means a high standing-wave ratio.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0.5</code> <strong>[↰]</strong> <code>SWR</code></td>
+<td><code>3</code></td>
+<td>SWR = (1+|Γ|)/(1-|Γ|) = 3.0 (3:1).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="100-mw-transmitter-in-dbm">100 mW transmitter in dBm</h3>
+<p>Datasheets and link budgets use dBm, so convert a transmitter's milliwatts first.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>100</code> <strong>[↰]</strong> <code>▸dBm</code></td>
+<td><code>20</code></td>
+<td>10 log10(100 mW) = 20 dBm.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="30-dbm-back-to-milliwatts">30 dBm back to milliwatts</h3>
+<p>Turn a dBm figure from a spec sheet into real power to size a PA or attenuator.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>30</code> <strong>[↱]</strong> <code>▸mW</code></td>
+<td><code>1,000</code></td>
+<td>10^(30/10) = 1000 mW (1 W).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="receiver-mds-thermal-noise-floor">Receiver MDS &amp; thermal noise floor</h3>
+<p>Find minimum detectable signal for a 1 MHz receiver with 4 dB noise figure.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>1000000</code> <code>ENTER</code> <code>4</code></td>
+<td><code>4</code></td>
+<td>Push 1,000,000 Hz BW in Y, 4 dB NF in X.</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>MDS</code></td>
+<td><code>-110</code></td>
+<td>← MDS = -174 + 10·log(BW) + NF = -110 dBm.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="quarter-wave-matching-section-50-to-200">Quarter-wave matching section, 50 to 200 Ω</h3>
+<p>A λ/4 line of the right impedance matches two different resistive impedances.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>50</code> <code>ENTER</code> <code>200</code></td>
+<td><code>200</code></td>
+<td>Source 50 Ω in Y, load 200 Ω in X.</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>Zqtr</code></td>
+<td><code>100</code></td>
+<td>Z0 = √(50 × 200) = 100 Ω for the λ/4 section.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="wavelength-at-146-mhz">Wavelength at 146 MHz</h3>
+<p>Cut a quarter-wave whip or dipole by first finding the free-space wavelength.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>146</code> <strong>[↰]</strong> <code>λ/L</code></td>
+<td><code>2.053373</code></td>
+<td>299.792458 / 146 MHz = 2.053 m.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="complex-impedance-75-j25-vswr">Complex impedance 75 + j25 Ω → VSWR</h3>
+<p>In Native Complex Stack mode (CMPLX), every stack level holds R + jX and top softkeys give Γ, SWR, and RL.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>CMPLX</code> <code>75</code> <code>ENTER</code> <code>25</code> <strong>[jX]</strong> <code>+</code></td>
+<td><code>75 + 25i</code></td>
+<td>CMPLX opens [Γ] [Z←Γ] [jX] [SWR] [RL] [Z0]. 75 ENTER 25 jX + puts 75 + j25 in X.</td>
+</tr>
+<tr>
+<td><strong>[SWR]</strong></td>
+<td><code>1.7675918792</code></td>
+<td>SWR softkey computes VSWR = 1.766 directly from complex Z (Z0 = 50 Ω).</td>
+</tr>
+</tbody>
+</table>
+<h2 id="complete-function-reference">Complete Function Reference</h2>
+<p>Every reachable operation on the SC-50 keypad (95 functions), grouped by category.</p>
+<h3 id="arithmetic">Arithmetic</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>√𝑥</code></td>
+<td><strong>Square root</strong></td>
+<td>Square root of X; replaces X.</td>
+<td><code>144 √ → 12</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>𝑥²</code></td>
+<td><strong>Square</strong></td>
+<td>X squared; replaces X.</td>
+<td><code>12 x² → 144</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>10ˣ</code></td>
+<td><strong>10 to the x</strong></td>
+<td>10ˣ of X; replaces X.</td>
+<td><code>3 10ˣ → 1000</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>𝑒ˣ</code></td>
+<td><strong>e to the x</strong></td>
+<td>eˣ of X; replaces X.</td>
+<td><code>1 eˣ → 2.71828</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>𝑦ˣ</code></td>
+<td><strong>Power</strong></td>
+<td>Y raised to the power X; result in X, stack drops.</td>
+<td><code>2 ENTER 10 yˣ → 1024</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>𝑥⁻¹</code></td>
+<td><strong>Reciprocal</strong></td>
+<td>1÷X; replaces X.</td>
+<td><code>8 1/x → 0.125</code></td>
+</tr>
+<tr>
+<td><code>LN</code></td>
+<td><strong>Natural log</strong></td>
+<td>Natural logarithm of X (X&gt;0); replaces X.</td>
+<td><code>100 LN → 4.60517</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>LOG</code></td>
+<td><strong>Base-10 log</strong></td>
+<td>Base-10 logarithm of X (X&gt;0); replaces X.</td>
+<td><code>1000 LOG → 3</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>𝑥∥𝑦</code></td>
+<td><strong>Parallel</strong></td>
+<td>Y·X÷(Y+X), parallel combination; result in X, stack drops.</td>
+<td><code>100 ENTER 100 x∥y → 50</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>%</code></td>
+<td><strong>Percent</strong></td>
+<td>X% of Y; result in X, Y kept.</td>
+<td><code>200 ENTER 15 % → 30</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>Δ%</code></td>
+<td><strong>Percent change</strong></td>
+<td>Percent change from Y to X; result in X.</td>
+<td><code>80 ENTER 100 Δ% → 25</code></td>
+</tr>
+<tr>
+<td><code>+/-</code></td>
+<td><strong>Change sign</strong></td>
+<td>Negates X.</td>
+<td><code>5 +/- → -5</code></td>
+</tr>
+<tr>
+<td><code>÷</code></td>
+<td><strong>Divide</strong></td>
+<td>Y÷X; result in X, stack drops.</td>
+<td><code>1 ENTER 8 ÷ → 0.125</code></td>
+</tr>
+<tr>
+<td><code>×</code></td>
+<td><strong>Multiply</strong></td>
+<td>Y×X; result in X, stack drops.</td>
+<td><code>6 ENTER 7 × → 42</code></td>
+</tr>
+<tr>
+<td><code>-</code></td>
+<td><strong>Subtract</strong></td>
+<td>Y−X; result in X, stack drops.</td>
+<td><code>7 ENTER 3 − → 4</code></td>
+</tr>
+<tr>
+<td><code>+</code></td>
+<td><strong>Add</strong></td>
+<td>Y+X; result in X, stack drops.</td>
+<td><code>5 ENTER 3 + → 8</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="rf">RF</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>TLN</code></td>
+<td><strong>Line impedance</strong></td>
+<td>Z₀=√(Y·X); Y,X impedances (or L′,C′). Result in X, stack drops.</td>
+<td><code>50 ENTER 112.5 TLN → 75</code></td>
+</tr>
+<tr>
+<td><code>SWR</code></td>
+<td><strong>VSWR</strong></td>
+<td>VSWR=(1+|Γ|)/(1−|Γ|) from reflection coefficient in X (0…1). Replaces X.</td>
+<td><code>0.5 SWR → 3</code></td>
+</tr>
+<tr>
+<td><code>FSL</code></td>
+<td><strong>Free-space path loss</strong></td>
+<td>20log(Y)+20log(X)+32.44 dB; Y=km, X=MHz. Result in X, stack drops.</td>
+<td><code>1 ENTER 2400 FSL → 100.04 dB</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>LNK</code></td>
+<td><strong>Link budget</strong></td>
+<td>Z+Y−X (Tx dBm + gain dB − loss dB) = received dBm; stack drops 2.</td>
+<td><code>10 ENTER 12 ENTER 80 LNK → -58</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>dBc</code></td>
+<td><strong>Phase noise dBc</strong></td>
+<td>Y − 10·log10(X); level less noise-bandwidth term. Result in X, stack drops.</td>
+<td><code>-80 ENTER 100 dBc → -100</code></td>
+</tr>
+<tr>
+<td><code>Γ</code></td>
+<td><strong>L-match Q / Smith</strong></td>
+<td>Q=√(Rhigh/Rlow−1) for Y,X real; result in X, stack drops. Complex mode: matching of load.</td>
+<td><code>50 ENTER 20 Γ → 1.2247</code></td>
+</tr>
+<tr>
+<td><code>NF</code></td>
+<td><strong>Cascaded noise figure</strong></td>
+<td>Friis: Z+(Y−1)/X (Z=F1,Y=F2 ratios,X=G1). Result in X, stack drops 2.</td>
+<td><code>2 ENTER 3 ENTER 10 NF → 2.2</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>XLC</code></td>
+<td><strong>Reactance 2π·f·L</strong></td>
+<td>2π·Y·X (X_L=2πfL); result in X, stack drops.</td>
+<td><code>100 ENTER 2 XLC → 1256.64</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>EIA</code></td>
+<td><strong>EIA code value</strong></td>
+<td>3/4-digit EIA code (e.g. 472) to value mantissa×10^digit; else Y×10^X.</td>
+<td><code>472 EIA → 4700</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>COX</code></td>
+<td><strong>Coax loss scaling</strong></td>
+<td>Y×√X (loss scales with √frequency); result in X, stack drops.</td>
+<td><code>0.5 ENTER 100 COX → 5</code></td>
+</tr>
+<tr>
+<td><code>dBm</code></td>
+<td><strong>Power to dBm</strong></td>
+<td>10·log10(X); mW to dBm. Replaces X.</td>
+<td><code>100 dBm → 20</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>IP3</code></td>
+<td><strong>Cascaded IIP3</strong></td>
+<td>Y·X÷(Y+X); result in X, stack drops.</td>
+<td><code>100 ENTER 100 IP3 → 50</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>SFDR</code></td>
+<td><strong>SFDR</strong></td>
+<td>⅔·(Y−X) (Y=IIP3, X=noise floor, dBm); stack drops.</td>
+<td><code>10 ENTER -80 SFDR → 60</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>Z₀</code></td>
+<td><strong>Reference Z₀</strong></td>
+<td>Pushes the reference impedance Z₀ (50 Ω).</td>
+<td><code>Z₀ → 50</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>C/B</code></td>
+<td><strong>Shannon capacity</strong></td>
+<td>Y·log2(1+X); Y=bandwidth, X=linear SNR. Result in X, stack drops.</td>
+<td><code>3000 ENTER 255 C/B → 24000</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>f₀</code></td>
+<td><strong>LC resonance</strong></td>
+<td>1÷(2π√(Y·X)) with Y=L (H), X=C (F). Result in X, stack drops.</td>
+<td><code>0.000001 ENTER 0.000000001 f₀ → 5.033 MHz</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>PAD</code></td>
+<td><strong>Attenuator pad</strong></td>
+<td>50·(k−1)/(k+1), k=10^(X/20), for X dB. Replaces X.</td>
+<td><code>6 PAD → 16.614 Ω</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>fc</code></td>
+<td><strong>RC cutoff</strong></td>
+<td>1÷(2π·Y·X), fc of an RC filter; result in X, stack drops.</td>
+<td><code>1000 ENTER 0.000001 fc → 159.15 Hz</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>RCS</code></td>
+<td><strong>Radar range falloff</strong></td>
+<td>Y÷X⁴ (return falls with range⁴); result in X, stack drops.</td>
+<td><code>81 ENTER 3 RCS → 1</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>Δf</code></td>
+<td><strong>Doppler shift</strong></td>
+<td>Y=freq (MHz), X=speed m/s: X=one-way shift Hz, Y=two-way (radar).</td>
+<td><code>2400 ENTER 30 Δf → 240.17 Hz (Y: 480.33)</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>Zqtr</code></td>
+<td><strong>Quarter-wave Z₀</strong></td>
+<td>√(Y·X) for a λ/4 matching section; result in X, stack drops.</td>
+<td><code>50 ENTER 200 Zqtr → 100</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>Pₙ</code></td>
+<td><strong>Thermal noise floor</strong></td>
+<td>−174+10·log10(X) dBm; X = bandwidth in Hz. Replaces X.</td>
+<td><code>3000 Pn → -139.23</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>λ/L</code></td>
+<td><strong>Wavelength</strong></td>
+<td>299.792458÷X (X in MHz) = λ in metres. Replaces X.</td>
+<td><code>146 λ/L → 2.0534 m</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>F₁</code></td>
+<td><strong>Fresnel radius</strong></td>
+<td>17.32·√(Y/(4X)) m; Y=distance km, X=GHz. Result in X, stack drops.</td>
+<td><code>16 ENTER 2 F₁ → 24.49 m</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="rf-db">RF / dB</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>dB</code></td>
+<td><strong>dB prefix</strong></td>
+<td>Press before + − ÷ to combine dB levels as powers: + sums, − subtracts, ÷ averages.</td>
+<td><code>10 ENTER 10 dB + → 13.01</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>▸dB</code></td>
+<td><strong>Ratio to dB (20 log)</strong></td>
+<td>20·log10(X); amplitude (voltage) ratio to dB. Replaces X.</td>
+<td><code>10 ▸dB → 20</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸Lin</code></td>
+<td><strong>dB to ratio (20 log)</strong></td>
+<td>10^(X/20); dB to amplitude (voltage) ratio. Replaces X.</td>
+<td><code>20 ▸Lin → 10</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>▸dBm</code></td>
+<td><strong>mW to dBm</strong></td>
+<td>10·log10(X); milliwatts to dBm. Replaces X.</td>
+<td><code>100 ▸dBm → 20</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸mW</code></td>
+<td><strong>dBm to mW</strong></td>
+<td>10^(X/10); dBm to milliwatts. Replaces X.</td>
+<td><code>20 ▸mW → 100</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>▸dBW</code></td>
+<td><strong>W to dBW</strong></td>
+<td>10·log10(X); watts to dBW. Replaces X.</td>
+<td><code>100 ▸dBW → 20</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸W</code></td>
+<td><strong>dBW to W</strong></td>
+<td>10^(X/10); dBW to watts. Replaces X.</td>
+<td><code>30 ▸W → 1000</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="memory">Memory</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>STO</code></td>
+<td><strong>Store</strong></td>
+<td>Stores X in the register/variable named next (letter or number).</td>
+<td><code>42 STO H … RCL H → 42</code></td>
+</tr>
+<tr>
+<td><code>RCL</code></td>
+<td><strong>Recall</strong></td>
+<td>Pushes the named register/variable onto the stack.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>REGS</code></td>
+<td><strong>Registers</strong></td>
+<td>Opens the register view to browse stored values.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="solver">Solver</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>EQN</code></td>
+<td><strong>Equation list</strong></td>
+<td>Opens the equation list/workspace.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>FN=</code></td>
+<td><strong>Function/equation</strong></td>
+<td>Opens the function-equation menu.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>SOLVE</code></td>
+<td><strong>Solve</strong></td>
+<td>Solves the open equation for the chosen variable.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="display">Display</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>DISP</code></td>
+<td><strong>Display menu</strong></td>
+<td>Sets display precision &amp; format: FIX (n decimals), SCI (scientific), ENG (×10³ⁿ), or ALL (full precision). FIX/SCI/ENG prompt for 0–9 digits.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>RND</code></td>
+<td><strong>Round</strong></td>
+<td>Rounds the stored value in X to the precision set by DISP (e.g. in FIX 2, π becomes 3.14).</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>SHOW</code></td>
+<td><strong>Show</strong></td>
+<td>Shows full-precision value of X while held.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>↑</code></td>
+<td><strong>Scroll up</strong></td>
+<td>Scrolls the display/menu up.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>FDISP</code></td>
+<td><strong>Format display</strong></td>
+<td>Opens the number-format display menu.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>/c</code></td>
+<td><strong>Fraction mode</strong></td>
+<td>Toggles fraction display.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>↓</code></td>
+<td><strong>Scroll down</strong></td>
+<td>Scrolls the display/menu down.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="trig">Trig</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SIN</code></td>
+<td><strong>Sine</strong></td>
+<td>Sine of X (angle mode); replaces X.</td>
+<td><code>30 SIN → 0.5</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>ASIN</code></td>
+<td><strong>Arcsine</strong></td>
+<td>Inverse sine of X (−1…1), in angle mode; replaces X.</td>
+<td><code>0.5 ASIN → 30</code></td>
+</tr>
+<tr>
+<td><code>COS</code></td>
+<td><strong>Cosine</strong></td>
+<td>Cosine of X (angle mode); replaces X.</td>
+<td><code>60 COS → 0.5</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>ACOS</code></td>
+<td><strong>Arccosine</strong></td>
+<td>Inverse cosine of X (−1…1), in angle mode; replaces X.</td>
+<td><code>0.5 ACOS → 60</code></td>
+</tr>
+<tr>
+<td><code>TAN</code></td>
+<td><strong>Tangent</strong></td>
+<td>Tangent of X (angle mode); replaces X.</td>
+<td><code>45 TAN → 1</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>ATAN</code></td>
+<td><strong>Arctangent</strong></td>
+<td>Inverse tangent of X, in angle mode; replaces X.</td>
+<td><code>1 ATAN → 45</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="constants">Constants</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>π</code></td>
+<td><strong>Pi</strong></td>
+<td>Pushes π (3.14159…) onto the stack.</td>
+<td><code>π → 3.14159</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>T₀</code></td>
+<td><strong>T₀ (290 K)</strong></td>
+<td>Pushes the IEEE reference noise temperature 290 K.</td>
+<td><code>T₀ → 290</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>kB</code></td>
+<td><strong>Boltzmann k</strong></td>
+<td>Pushes Boltzmann constant 1.380649×10⁻²³ J/K.</td>
+<td><code>kB → 1.380649E-23</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>c</code></td>
+<td><strong>Speed of light</strong></td>
+<td>Pushes c = 299 792 458 m/s.</td>
+<td><code>c → 299792458</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="stack">Stack</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ENTER</code></td>
+<td><strong>Enter</strong></td>
+<td>Copies X up, separating numbers; next entry replaces X.</td>
+<td><code>5 ENTER 3 + → 8</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>LAST𝑥</code></td>
+<td><strong>Last X</strong></td>
+<td>Recalls X as it was before the last operation.</td>
+<td><code>6 ENTER 3 ÷ LASTx → 3</code></td>
+</tr>
+<tr>
+<td><code>𝑥⇄𝑦</code></td>
+<td><strong>Swap X↔Y</strong></td>
+<td>Exchanges X and Y.</td>
+<td><code>2 ENTER 5 x⇄y → 2</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>R↓</code></td>
+<td><strong>Roll down</strong></td>
+<td>Rotates stack down: Y→X, X goes to top.</td>
+<td><code>1 ENTER 2 ENTER 3 R↓ → 2</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>R↑</code></td>
+<td><strong>Roll up</strong></td>
+<td>Rotates stack up: X→Y, top goes to X.</td>
+<td><code>1 E 2 E 3 E 4 R↑ → 1</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="modes">Modes</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>MODES</code></td>
+<td><strong>Modes menu</strong></td>
+<td>Opens the MODES menu (angle mode and system options).</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>FLAGS</code></td>
+<td><strong>Flags</strong></td>
+<td>Opens the flags menu.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>CMPLX</code></td>
+<td><strong>Complex mode</strong></td>
+<td>Toggles native complex RF mode (R+jX); activates its Γ/Z←Γ/jX/SWR/RL/Z₀ softkeys.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="reference">Reference</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>▦</code></td>
+<td><strong>Reference ledger</strong></td>
+<td>Toggles the domain reference ledger (▦): Smith/Friis cascade data.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="edit">Edit</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>E</code></td>
+<td><strong>Enter exponent</strong></td>
+<td>Starts exponent entry: digits after E are power of ten.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>&lt;-</code></td>
+<td><strong>Backspace</strong></td>
+<td>Deletes last typed digit; if not typing, clears X.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>CLEAR</code></td>
+<td><strong>Clear menu</strong></td>
+<td>Opens the CLEAR menu (stack, registers, statistics, etc.).</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>C</code></td>
+<td><strong>Clear / C</strong></td>
+<td>Clears X or an error; clears the entry in progress.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>.</code></td>
+<td><strong>Decimal point</strong></td>
+<td>Decimal point in number entry.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="program">Program</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>XEQ</code></td>
+<td><strong>Execute</strong></td>
+<td>Executes a named program/equation or solves open RF workspace for its target variable.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="conversion">Conversion</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>▸km</code></td>
+<td><strong>Miles to km</strong></td>
+<td>Converts X from miles to kilometres (×1.609344).</td>
+<td><code>10 ▸km → 16.0934</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸mi</code></td>
+<td><strong>Km to miles</strong></td>
+<td>Converts X from kilometres to miles (÷1.609344).</td>
+<td><code>10 ▸mi → 6.2137</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>▸θ,r</code></td>
+<td><strong>Rectangular to polar</strong></td>
+<td>Rectangular (Y,X) to polar: X=magnitude r, Y=angle θ.</td>
+<td><code>3 ENTER 4 ▸θ,r → 5 (Y = 36.87°)</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸y,x</code></td>
+<td><strong>Polar to rectangular</strong></td>
+<td>Polar (Y=θ, X=r) to rectangular: X=x, Y=y.</td>
+<td><code>30 ENTER 10 ▸y,x → 8.660</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>▸DEG</code></td>
+<td><strong>Radians to degrees</strong></td>
+<td>Converts X from radians to degrees (×180/π).</td>
+<td><code>π ▸DEG → 180</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸RAD</code></td>
+<td><strong>Degrees to radians</strong></td>
+<td>Converts X from degrees to radians (×π/180).</td>
+<td><code>180 ▸RAD → 3.14159</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>▸cm</code></td>
+<td><strong>Inches to cm</strong></td>
+<td>Converts X from inches to centimetres (×2.54).</td>
+<td><code>10 ▸cm → 25.4</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸in</code></td>
+<td><strong>Cm to inches</strong></td>
+<td>Converts X from centimetres to inches (÷2.54).</td>
+<td><code>25.4 ▸in → 10</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="help">Help</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>?</code></td>
+<td><strong>Quiz</strong></td>
+<td>Starts the built-in quiz/help.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="power">Power</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>OFF</code></td>
+<td><strong>Off</strong></td>
+<td>Powers the calculator off.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="companion-app-firmware-support">Companion App, Firmware &amp; Support</h2>
+<ul>
+<li><strong>iOS &amp; Apple Watch App:</strong> <a href="https://apps.apple.com/app/id6801788040">Download StackCalc on the App Store ↗</a> — same RPN engine, softkeys, and tutorials in your pocket.</li>
+<li><strong>Printable Reference Insert:</strong> <a href="../downloads/sc50_reference_sheet_letter.pdf">Download SC-50 One-Sheet Insert (PDF)</a></li>
+<li><strong>Firmware Updates (<code>.uf2</code>):</strong> <a href="../firmware/">How to Flash New V2 Firmware</a> · <a href="https://github.com/abagher2/stackcalc/tree/main/firmware">Firmware Directory on GitHub ↗</a></li>
+<li><strong>More Manuals &amp; Downloads:</strong> <a href="../downloads/">Free PDF Downloads</a></li>
+<li><strong>Need help or replacement parts?</strong> <a href="../support/">Support &amp; Contact</a></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top"], "search": "../assets/javascripts/workers/search.07f07601.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.56dfad97.min.js"></script>
+      
+        <script src="../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+        <script src="../javascripts/ecommerce.js"></script>
+      
+        <script src="../javascripts/manipulatives-lab.js"></script>
+      
+    
+  </body>
+</html>

@@ -2,58 +2,106 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://stackcalc.io/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/downloads/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/firmware/</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/learning-lab/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/printables/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/privacy/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/products/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/support/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/lab/fraction-studio/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/lab/prime-factor-studio/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/products/sc6-elementary/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/products/fraction-studio/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/products/place-value/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/products/prime-factor-studio/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
     </url>
     <url>
          <loc>https://stackcalc.io/products/sc32-calculator/</loc>
-         <lastmod>2026-11-29</lastmod>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/sc14/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/sc16/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/sc24/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/sc32/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/sc35/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/sc50/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/sc6/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/sc60/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/sc78/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/sc80/</loc>
+         <lastmod>2026-12-24</lastmod>
+    </url>
+    <url>
+         <loc>https://stackcalc.io/sc95/</loc>
+         <lastmod>2026-12-24</lastmod>
     </url>
 </urlset>

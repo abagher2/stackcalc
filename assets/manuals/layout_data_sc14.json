@@ -114,10 +114,9 @@
     },
     {
       "alphaLabel" : "A",
-      "blueAction" : "mechValveCv",
-      "blueBitmapIdentifier" : "operation.367",
-      "blueLabel" : "Cᵥ",
-      "blueLatex" : "C_v",
+      "blueAction" : "constCopperResistivity",
+      "blueBitmapIdentifier" : "operation.628",
+      "blueLabel" : "ρCu",
       "col" : 0,
       "cx" : 7.25,
       "cy" : 67.325,
@@ -161,9 +160,9 @@
     },
     {
       "alphaLabel" : "C",
-      "blueAction" : "mechPipeFitting",
-      "blueBitmapIdentifier" : "operation.379",
-      "blueLabel" : "FIT",
+      "blueAction" : "mechBoltCircle",
+      "blueBitmapIdentifier" : "operation.391",
+      "blueLabel" : "BC",
       "col" : 2,
       "cx" : 30.25,
       "cy" : 67.325,
@@ -208,8 +207,7 @@
     {
       "alphaLabel" : "E",
       "blueAction" : "elecApparentPowerS",
-      "blueBitmapIdentifier" : "operation.675",
-      "blueLabel" : "S",
+      "blueLabel" : "kVAR",
       "col" : 4,
       "cx" : 53.25,
       "cy" : 67.325,
@@ -229,10 +227,10 @@
     },
     {
       "alphaLabel" : "F",
-      "blueAction" : "constGravity",
-      "blueBitmapIdentifier" : "operation.270",
-      "blueLabel" : "g₀",
-      "blueLatex" : "g_0",
+      "blueAction" : "mechValveCv",
+      "blueBitmapIdentifier" : "operation.367",
+      "blueLabel" : "Cᵥ",
+      "blueLatex" : "C_v",
       "col" : 5,
       "cx" : 64.75,
       "cy" : 67.325,
@@ -241,14 +239,13 @@
       "isEnter" : false,
       "isShiftBlue" : false,
       "isShiftYellow" : false,
-      "primaryAction" : "constSqrt3",
-      "primaryBitmapIdentifier" : "operation.627",
-      "primaryLabel" : "√3",
+      "primaryAction" : "mechPipeFitting",
+      "primaryLabel" : "HEAD",
       "row" : 1,
       "w" : 7,
-      "yellowAction" : "constCopperResistivity",
-      "yellowBitmapIdentifier" : "operation.628",
-      "yellowLabel" : "ρCu"
+      "yellowAction" : "mechNPSH",
+      "yellowBitmapIdentifier" : "operation.389",
+      "yellowLabel" : "NPH"
     },
     {
       "alphaLabel" : "G",
@@ -275,8 +272,7 @@
     {
       "alphaLabel" : "H",
       "blueAction" : "mechGearBelt",
-      "blueBitmapIdentifier" : "operation.381",
-      "blueLabel" : "RPM",
+      "blueLabel" : "BELT",
       "col" : 1,
       "cx" : 18.75,
       "cy" : 78.625,
@@ -307,14 +303,13 @@
       "isEnter" : false,
       "isShiftBlue" : false,
       "isShiftYellow" : false,
-      "primaryAction" : "elecLoop4_20mA",
-      "primaryBitmapIdentifier" : "operation.382",
-      "primaryLabel" : "mA",
+      "primaryAction" : "elecRTDThermocouple",
+      "primaryBitmapIdentifier" : "operation.383",
+      "primaryLabel" : "RTD",
       "row" : 2,
       "w" : 7,
-      "yellowAction" : "elecRTDThermocouple",
-      "yellowBitmapIdentifier" : "operation.383",
-      "yellowLabel" : "RTD"
+      "yellowAction" : "elecDPFlowExtract",
+      "yellowLabel" : "DP%"
     },
     {
       "alphaLabel" : "J",
@@ -451,10 +446,9 @@
     },
     {
       "alphaLabel" : "P",
-      "blueAction" : "constWaterDensity",
-      "blueBitmapIdentifier" : "operation.385",
-      "blueLabel" : "ρw",
-      "blueLatex" : "\\rho_w",
+      "blueAction" : "mechPumpPower",
+      "blueBitmapIdentifier" : "operation.371",
+      "blueLabel" : "PMP",
       "col" : 4,
       "cx" : 53.25,
       "cy" : 89.92500000000001,
@@ -474,9 +468,10 @@
     },
     {
       "alphaLabel" : "",
-      "blueAction" : "elecTransformerKVA",
-      "blueBitmapIdentifier" : "operation.401",
-      "blueLabel" : "kVA",
+      "blueAction" : "constGravity",
+      "blueBitmapIdentifier" : "operation.270",
+      "blueLabel" : "g₀",
+      "blueLatex" : "g_0",
       "col" : 5,
       "cx" : 64.75,
       "cy" : 89.92500000000001,
@@ -496,9 +491,9 @@
     },
     {
       "alphaLabel" : "",
-      "blueAction" : "mechHVACAirflow",
-      "blueBitmapIdentifier" : "operation.387",
-      "blueLabel" : "CFM",
+      "blueAction" : "mechRiggingTension",
+      "blueBitmapIdentifier" : "operation.718",
+      "blueLabel" : "SLNG",
       "col" : 0,
       "cx" : 7.25,
       "cy" : 101.22500000000001,
@@ -512,15 +507,15 @@
       "primaryLabel" : "XEQ",
       "row" : 4,
       "w" : 8.6,
-      "yellowAction" : "mechRiggingTension",
-      "yellowBitmapIdentifier" : "operation.718",
-      "yellowLabel" : "SLNG"
+      "yellowAction" : "fnEq",
+      "yellowBitmapIdentifier" : "operation.62",
+      "yellowLabel" : "FN="
     },
     {
       "alphaLabel" : "Q",
-      "blueAction" : "mechNPSH",
-      "blueBitmapIdentifier" : "operation.389",
-      "blueLabel" : "NPH",
+      "blueAction" : "solve",
+      "blueBitmapIdentifier" : "operation.100",
+      "blueLabel" : "SOLVE",
       "col" : 1,
       "cx" : 23.679,
       "cy" : 101.22500000000001,
@@ -540,9 +535,8 @@
     },
     {
       "alphaLabel" : "R",
-      "blueAction" : "mechBoltCircle",
-      "blueBitmapIdentifier" : "operation.391",
-      "blueLabel" : "BC",
+      "blueAction" : "mechMotorSlip",
+      "blueLabel" : "SLIP",
       "col" : 2,
       "cx" : 37.369,
       "cy" : 101.22500000000001,
@@ -556,9 +550,8 @@
       "primaryLabel" : "8",
       "row" : 4,
       "w" : 8.6,
-      "yellowAction" : "mechFlangeClass",
-      "yellowBitmapIdentifier" : "operation.390",
-      "yellowLabel" : "FLG"
+      "yellowAction" : "mechAutomotive",
+      "yellowLabel" : "TRQ"
     },
     {
       "alphaLabel" : "S",
@@ -617,7 +610,7 @@
       "isShiftYellow" : true,
       "primaryAction" : "shiftYellow",
       "primaryBitmapIdentifier" : "operation.129",
-      "primaryLabel" : "f",
+      "primaryLabel" : "↰",
       "row" : 5,
       "w" : 8.6,
       "yellowLabel" : ""
@@ -706,10 +699,8 @@
       "primaryLabel" : "×",
       "row" : 5,
       "w" : 8.6,
-      "yellowAction" : "elecOhmsLaw",
-      "yellowBitmapIdentifier" : "operation.400",
-      "yellowLabel" : "Ω",
-      "yellowLatex" : "\\Omega"
+      "yellowAction" : "mechHVACAirflow",
+      "yellowLabel" : "DEW"
     },
     {
       "alphaLabel" : "",
@@ -724,7 +715,7 @@
       "isShiftYellow" : false,
       "primaryAction" : "shiftBlue",
       "primaryBitmapIdentifier" : "operation.130",
-      "primaryLabel" : "g",
+      "primaryLabel" : "↱",
       "row" : 6,
       "w" : 8.6,
       "yellowLabel" : ""
@@ -854,9 +845,8 @@
     },
     {
       "alphaLabel" : "Z",
-      "blueAction" : "mechAutomotive",
-      "blueBitmapIdentifier" : "operation.402",
-      "blueLabel" : "SAE",
+      "blueAction" : "mechFlangeClass",
+      "blueLabel" : "BARL",
       "col" : 1,
       "cx" : 23.679,
       "cy" : 135.125,
@@ -898,9 +888,8 @@
     },
     {
       "alphaLabel" : "(i)",
-      "blueAction" : "mechWelding",
-      "blueBitmapIdentifier" : "operation.404",
-      "blueLabel" : "WLD",
+      "blueAction" : "mechCarbonEquiv",
+      "blueLabel" : "CEq",
       "col" : 3,
       "cx" : 51.06,
       "cy" : 135.125,
@@ -1009,11 +998,6 @@
       "FS?",
       "FC?"
     ],
-    "KVA" : [
-      "S",
-      "V",
-      "I"
-    ],
     "L.R." : [
       "ŷ",
       "x̂",
@@ -1034,11 +1018,6 @@
       ",",
       "FLGS"
     ],
-    "OHM" : [
-      "P",
-      "V",
-      "I"
-    ],
     "PARTS" : [
       "IP",
       "FP",
@@ -1052,6 +1031,11 @@
       "V",
       "I",
       "F"
+    ],
+    "PMP" : [
+      "P",
+      "Q",
+      "H"
     ],
     "POLY" : [
       "A",
@@ -1104,12 +1088,6 @@
       "END",
       "BEG",
       "BGN\/END"
-    ],
-    "WLD" : [
-      "H",
-      "V",
-      "I",
-      "S"
     ],
     "s,σ" : [
       "sx",

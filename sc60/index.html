@@ -1,0 +1,3545 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="StackCalc: Handheld Reverse Polish Notation (RPN) calculators, precision physical math manipulatives (Ten-Frames, Fraction Towers, Math Dominoes, Algebra Tiles), and open-source STEM learning systems.">
+      
+      
+        <meta name="author" content="StackCalc Engineering">
+      
+      
+        <link rel="canonical" href="https://stackcalc.io/sc60/">
+      
+      
+        <link rel="prev" href="../sc50/">
+      
+      
+        <link rel="next" href="../sc78/">
+      
+      
+      <link rel="icon" href="../assets/stackcalc-logo.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.34">
+    
+    
+      
+        <title>SC-60 Chemistry & Wet-Lab - StackCalc32</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.35f28582.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Inter:300,300i,400,400i,700,700i%7CSpace+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Inter";--md-code-font:"Space Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/brutalist.css">
+    
+      <link rel="stylesheet" href="../stylesheets/ecommerce.css">
+    
+      <link rel="stylesheet" href="../stylesheets/manipulatives-lab.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  
+  <!-- Google Tag Manager & Google Analytics 4 -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-P6F5SN5V"></script>
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-GFG71P8TL4"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-GFG71P8TL4');
+  </script>
+  <!-- End Google Tag Manager & Google Analytics 4 -->
+  
+  
+  
+  
+  
+  <meta property="og:site_name" content="StackCalc32">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="StackCalc32">
+  <meta property="og:description" content="StackCalc: Handheld Reverse Polish Notation (RPN) calculators, precision physical math manipulatives (Ten-Frames, Fraction Towers, Math Dominoes, Algebra Tiles), and open-source STEM learning systems.">
+  <meta property="og:url" content="https://stackcalc.io/sc60/">
+  <meta property="og:image" content="https://stackcalc.io/assets/hero.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="StackCalc32">
+  <meta name="twitter:description" content="StackCalc: Handheld Reverse Polish Notation (RPN) calculators, precision physical math manipulatives (Ten-Frames, Fraction Towers, Math Dominoes, Algebra Tiles), and open-source STEM learning systems.">
+  <meta name="twitter:image" content="https://stackcalc.io/assets/hero.jpg">
+  <link rel="alternate" type="application/rss+xml" title="StackCalc32 Engineering Blog" href="https://stackcalc.io/blog/feed.xml">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+      tailwind.config = {
+          theme: {
+              extend: {
+                  colors: {
+                      charcoal: '#0D1117',
+                      pitch: '#080B10',
+                      icyblue: '#E2E6EE',
+                      mask: '#CBD1DC',
+                      accentCyan: '#38BDF8',
+                      accentOrange: '#FF4400',
+                      accentGreen: '#10B981',
+                      accentAmber: '#FFBF00'
+                  },
+                  fontFamily: {
+                      sans: ['Inter', 'sans-serif'],
+                      mono: ['Space Mono', 'monospace'],
+                      terminus: ['Terminus', 'Space Mono', 'monospace'],
+                      tiny5: ['Tiny5', 'Terminus', 'monospace'],
+                  }
+              }
+          }
+      }
+  </script>
+
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="black" data-md-color-accent="cyan">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#stackcalc-sc-60-chemistry-wet-lab-rpn" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow md-header--lifted" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href=".." title="StackCalc32" class="md-header__button md-logo" aria-label="StackCalc32" data-md-component="logo">
+      <span style="display: inline-flex; align-items: center; gap: 8px;">
+    <svg width="24" height="30" viewBox="0 0 32 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-container">
+        <rect class="stack-rect" x="4" y="2" width="24" height="8" rx="2" fill="#E2E6EE"/>
+        <rect class="stack-rect" x="2" y="12" width="28" height="7" rx="2" stroke="#E2E6EE" stroke-width="2"/>
+        <rect class="stack-rect" x="2" y="21" width="28" height="7" rx="2" stroke="#94A3B8" stroke-width="2"/>
+        <rect class="stack-rect" x="2" y="30" width="28" height="7" rx="2" stroke="#FF4400" stroke-width="2"/>
+    </svg>
+    <span style="font-family: 'Space Mono', monospace; font-weight: 700; font-size: 1.05rem; letter-spacing: 0.06em; color: #FFFFFF;">STACKCALC<span style="color: #FF4400;">_</span></span>
+</span>
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+
+    <!-- Desktop Navigation Links: Harmonized 1:1 with Main Home Site -->
+    <div class="header-nav-links">
+      <a href="../products/">PRODUCTS</a>
+      <a href="../learning-lab/">LEARNING LAB</a>
+      <a href="../printables/">FREE 3MFs</a>
+      <a href="../downloads/">DOWNLOADS</a>
+      <a href="https://hackaday.io/project/206743-stackcalc32-a-tactile-rpn-calculator" target="_blank" rel="noopener noreferrer">HACKADAY ↗</a>
+    </div>
+
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic md-header__topic--subpage" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              SC-60 Chemistry & Wet-Lab
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    <!-- Unified Call to Action matching Home Site -->
+    <a href="https://stackcalcmath.etsy.com" target="_blank" rel="noopener noreferrer" class="header-shop-button">SHOP ON ETSY ↗</a>
+    
+  </nav>
+  
+    
+      
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href=".." class="md-tabs__link">
+        
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../products/sc32-calculator/" class="md-tabs__link">
+          
+  
+  Calculators & App
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../learning-lab/" class="md-tabs__link">
+          
+  
+  2D Learning Lab
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../products/" class="md-tabs__link">
+          
+  
+  Tactile Manipulatives
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../printables/" class="md-tabs__link">
+        
+  
+    
+  
+  Free 3D Printables (3MF)
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../downloads/" class="md-tabs__link">
+        
+  
+    
+  
+  Free PDF Downloads
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="https://hackaday.io/project/206743-stackcalc32-a-tactile-rpn-calculator" class="md-tabs__link">
+        
+  
+    
+  
+  Engineering Blog & Build Logs ↗
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../support/" class="md-tabs__link">
+          
+  
+  Support & Legal
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+    
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href=".." title="StackCalc32" class="md-nav__button md-logo" aria-label="StackCalc32" data-md-component="logo">
+      <span style="display: inline-flex; align-items: center; gap: 8px;">
+    <svg width="24" height="30" viewBox="0 0 32 40" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-container">
+        <rect class="stack-rect" x="4" y="2" width="24" height="8" rx="2" fill="#E2E6EE"/>
+        <rect class="stack-rect" x="2" y="12" width="28" height="7" rx="2" stroke="#E2E6EE" stroke-width="2"/>
+        <rect class="stack-rect" x="2" y="21" width="28" height="7" rx="2" stroke="#94A3B8" stroke-width="2"/>
+        <rect class="stack-rect" x="2" y="30" width="28" height="7" rx="2" stroke="#FF4400" stroke-width="2"/>
+    </svg>
+    <span style="font-family: 'Space Mono', monospace; font-weight: 700; font-size: 1.05rem; letter-spacing: 0.06em; color: #FFFFFF;">STACKCALC<span style="color: #FF4400;">_</span></span>
+</span>
+    </a>
+    StackCalc32
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href=".." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Calculators & App
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Calculators & App
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/sc32-calculator/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-32 & Specialist Series (9+2 Models)
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/sc6-elementary/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-6 Elementary Calculator
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    
+    
+    
+      
+      
+        
+          
+          
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Quick-Start Guides (QR)
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            Quick-Start Guides (QR)
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc32/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-32 Scientific
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc6/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-6 Elementary
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc14/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-14 Electrical & Trades
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc16/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-16 Systems & Cyber
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc24/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-24 Cinema & Broadcast
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc35/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-35 Geomatics & Navigation
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc50/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-50 RF & Spectrum
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  <span class="md-ellipsis">
+    SC-60 Chemistry & Wet-Lab
+  </span>
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  <span class="md-ellipsis">
+    SC-60 Chemistry & Wet-Lab
+  </span>
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#start-here-first-3-minutes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Start Here (First 3 Minutes)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assembly-videos" class="md-nav__link">
+    <span class="md-ellipsis">
+      Assembly Videos
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Assembly Videos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#option-a-print-in-place-pla-petg-faceplate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option A: Print-in-Place (PLA / PETG) Faceplate
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#option-b-wood-faceplate-tpu-membrane" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option B: Wood Faceplate + TPU Membrane
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#never-used-rpn-it-takes-30-seconds" class="md-nav__link">
+    <span class="md-ellipsis">
+      Never Used RPN? It Takes 30 Seconds
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#built-in-guided-tutorials" class="md-nav__link">
+    <span class="md-ellipsis">
+      Built-in Guided Tutorials
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#worked-examples-engine-verified" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Examples (Engine-Verified)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Worked Examples (Engine-Verified)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#molar-mass-of-water-h2o" class="md-nav__link">
+    <span class="md-ellipsis">
+      Molar mass of water, H₂O
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moles-in-36-g-of-water" class="md-nav__link">
+    <span class="md-ellipsis">
+      Moles in 36 g of water
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#molar-mass-of-sulfuric-acid-h2so4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Molar mass of sulfuric acid, H₂SO₄
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weigh-out-nacl-for-250-ml-of-050-m" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weigh out NaCl for 250 mL of 0.50 M
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dilute-20-m-stock-to-100-ml-of-010-m" class="md-nav__link">
+    <span class="md-ellipsis">
+      Dilute 2.0 M stock to 100 mL of 0.10 M
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ph-of-an-acetate-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      pH of an acetate buffer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#identify-an-unknown-acid-from-its-pka" class="md-nav__link">
+    <span class="md-ellipsis">
+      Identify an unknown acid from its pKa
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ph-of-0001-m-hydrochloric-acid" class="md-nav__link">
+    <span class="md-ellipsis">
+      pH of 0.001 M hydrochloric acid
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#atomic-mass-from-the-atomic-number" class="md-nav__link">
+    <span class="md-ellipsis">
+      Atomic mass from the atomic number
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#concentration-from-absorbance-beerlambert" class="md-nav__link">
+    <span class="md-ellipsis">
+      Concentration from absorbance (Beer–Lambert)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pressure-of-1-mol-of-gas-at-stp-volume" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pressure of 1 mol of gas at STP volume
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#formula-aware-grams-to-moles-mol" class="md-nav__link">
+    <span class="md-ellipsis">
+      Formula-aware grams to moles (▸mol)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weak-acid-ice-equilibrium-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weak-acid ICE equilibrium [H+]
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#complete-function-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      Complete Function Reference
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Complete Function Reference">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#arithmetic" class="md-nav__link">
+    <span class="md-ellipsis">
+      Arithmetic
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chemistry" class="md-nav__link">
+    <span class="md-ellipsis">
+      Chemistry
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#statistics" class="md-nav__link">
+    <span class="md-ellipsis">
+      Statistics
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stats" class="md-nav__link">
+    <span class="md-ellipsis">
+      Stats
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#memory" class="md-nav__link">
+    <span class="md-ellipsis">
+      Memory
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#constants" class="md-nav__link">
+    <span class="md-ellipsis">
+      Constants
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#programming" class="md-nav__link">
+    <span class="md-ellipsis">
+      Programming
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trig" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trig
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stack" class="md-nav__link">
+    <span class="md-ellipsis">
+      Stack
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#display" class="md-nav__link">
+    <span class="md-ellipsis">
+      Display
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modes
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      Reference
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#editing" class="md-nav__link">
+    <span class="md-ellipsis">
+      Editing
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Energy
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pressure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pressure
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conversion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conversion
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#spectroscopy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Spectroscopy
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#biochemistry" class="md-nav__link">
+    <span class="md-ellipsis">
+      Biochemistry
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wet-lab" class="md-nav__link">
+    <span class="md-ellipsis">
+      Wet Lab
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#temperature" class="md-nav__link">
+    <span class="md-ellipsis">
+      Temperature
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#help" class="md-nav__link">
+    <span class="md-ellipsis">
+      Help
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#system" class="md-nav__link">
+    <span class="md-ellipsis">
+      System
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#companion-app-firmware-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      Companion App, Firmware &amp; Support
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc78/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-78 Culinary & Brewing
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc80/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-80 Clinical & Pharmacy
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sc95/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    SC-95 Finance & Statistics
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../firmware/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Firmware & UF2 Updates
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://apps.apple.com/app/id6801788040" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    App Store (Scientific Mode) ↗
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://apps.apple.com/us/app/stackcalc-calculator/id6801788040?ppid=adb09508-b8f0-4e64-9913-15c8eabb57a8" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    App Store (Visual Learning Mode) ↗
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    2D Learning Lab
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            2D Learning Lab
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../learning-lab/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Virtual Manipulatives Suite
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lab/fraction-studio/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Fraction Towers Simulator
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lab/prime-factor-studio/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Prime Factor Simulator
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Tactile Manipulatives
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            Tactile Manipulatives
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    All Launched Kits & Stores
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/fraction-studio/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Fraction Studio
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/prime-factor-studio/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Prime Factor Studio
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../products/place-value/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Place Value Studio
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../printables/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Free 3D Printables (3MF)
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../downloads/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Free PDF Downloads
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="https://hackaday.io/project/206743-stackcalc32-a-tactile-rpn-calculator" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Engineering Blog & Build Logs ↗
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Support & Legal
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            Support & Legal
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../support/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Support & Contact
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../privacy/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Privacy Policy
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#start-here-first-3-minutes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Start Here (First 3 Minutes)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#assembly-videos" class="md-nav__link">
+    <span class="md-ellipsis">
+      Assembly Videos
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Assembly Videos">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#option-a-print-in-place-pla-petg-faceplate" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option A: Print-in-Place (PLA / PETG) Faceplate
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#option-b-wood-faceplate-tpu-membrane" class="md-nav__link">
+    <span class="md-ellipsis">
+      Option B: Wood Faceplate + TPU Membrane
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#never-used-rpn-it-takes-30-seconds" class="md-nav__link">
+    <span class="md-ellipsis">
+      Never Used RPN? It Takes 30 Seconds
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#built-in-guided-tutorials" class="md-nav__link">
+    <span class="md-ellipsis">
+      Built-in Guided Tutorials
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#worked-examples-engine-verified" class="md-nav__link">
+    <span class="md-ellipsis">
+      Worked Examples (Engine-Verified)
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Worked Examples (Engine-Verified)">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#molar-mass-of-water-h2o" class="md-nav__link">
+    <span class="md-ellipsis">
+      Molar mass of water, H₂O
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#moles-in-36-g-of-water" class="md-nav__link">
+    <span class="md-ellipsis">
+      Moles in 36 g of water
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#molar-mass-of-sulfuric-acid-h2so4" class="md-nav__link">
+    <span class="md-ellipsis">
+      Molar mass of sulfuric acid, H₂SO₄
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weigh-out-nacl-for-250-ml-of-050-m" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weigh out NaCl for 250 mL of 0.50 M
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#dilute-20-m-stock-to-100-ml-of-010-m" class="md-nav__link">
+    <span class="md-ellipsis">
+      Dilute 2.0 M stock to 100 mL of 0.10 M
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ph-of-an-acetate-buffer" class="md-nav__link">
+    <span class="md-ellipsis">
+      pH of an acetate buffer
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#identify-an-unknown-acid-from-its-pka" class="md-nav__link">
+    <span class="md-ellipsis">
+      Identify an unknown acid from its pKa
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#ph-of-0001-m-hydrochloric-acid" class="md-nav__link">
+    <span class="md-ellipsis">
+      pH of 0.001 M hydrochloric acid
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#atomic-mass-from-the-atomic-number" class="md-nav__link">
+    <span class="md-ellipsis">
+      Atomic mass from the atomic number
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#concentration-from-absorbance-beerlambert" class="md-nav__link">
+    <span class="md-ellipsis">
+      Concentration from absorbance (Beer–Lambert)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pressure-of-1-mol-of-gas-at-stp-volume" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pressure of 1 mol of gas at STP volume
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#formula-aware-grams-to-moles-mol" class="md-nav__link">
+    <span class="md-ellipsis">
+      Formula-aware grams to moles (▸mol)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#weak-acid-ice-equilibrium-h" class="md-nav__link">
+    <span class="md-ellipsis">
+      Weak-acid ICE equilibrium [H+]
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#complete-function-reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      Complete Function Reference
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Complete Function Reference">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#arithmetic" class="md-nav__link">
+    <span class="md-ellipsis">
+      Arithmetic
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#chemistry" class="md-nav__link">
+    <span class="md-ellipsis">
+      Chemistry
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#statistics" class="md-nav__link">
+    <span class="md-ellipsis">
+      Statistics
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stats" class="md-nav__link">
+    <span class="md-ellipsis">
+      Stats
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#memory" class="md-nav__link">
+    <span class="md-ellipsis">
+      Memory
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#constants" class="md-nav__link">
+    <span class="md-ellipsis">
+      Constants
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#programming" class="md-nav__link">
+    <span class="md-ellipsis">
+      Programming
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#trig" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trig
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stack" class="md-nav__link">
+    <span class="md-ellipsis">
+      Stack
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#display" class="md-nav__link">
+    <span class="md-ellipsis">
+      Display
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#modes" class="md-nav__link">
+    <span class="md-ellipsis">
+      Modes
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#reference" class="md-nav__link">
+    <span class="md-ellipsis">
+      Reference
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#editing" class="md-nav__link">
+    <span class="md-ellipsis">
+      Editing
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#energy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Energy
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#pressure" class="md-nav__link">
+    <span class="md-ellipsis">
+      Pressure
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#conversion" class="md-nav__link">
+    <span class="md-ellipsis">
+      Conversion
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#spectroscopy" class="md-nav__link">
+    <span class="md-ellipsis">
+      Spectroscopy
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#biochemistry" class="md-nav__link">
+    <span class="md-ellipsis">
+      Biochemistry
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#wet-lab" class="md-nav__link">
+    <span class="md-ellipsis">
+      Wet Lab
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#temperature" class="md-nav__link">
+    <span class="md-ellipsis">
+      Temperature
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#help" class="md-nav__link">
+    <span class="md-ellipsis">
+      Help
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#system" class="md-nav__link">
+    <span class="md-ellipsis">
+      System
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#companion-app-firmware-support" class="md-nav__link">
+    <span class="md-ellipsis">
+      Companion App, Firmware &amp; Support
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+<h1 id="stackcalc-sc-60-chemistry-wet-lab-rpn">StackCalc SC-60 — Chemistry &amp; Wet-Lab RPN</h1>
+<p><strong>Analytical Chemistry &amp; Biochemistry</strong> · <em>ACS Chemistry / AP Chem / MCAT Compliant</em></p>
+<p>Welcome to the quick-start hub for your <strong>StackCalc SC-60</strong>. Every worked example and display value on this page is verified directly on the real <code>RPNCore</code> calculator engine.</p>
+<p><a class="md-button md-button--primary" href="https://apps.apple.com/app/id6801788040">Try the Interactive App (iOS &amp; Watch)</a> <a class="md-button" href="../downloads/sc60_reference_sheet_letter.pdf">Download Printable One-Sheet (PDF)</a></p>
+<h2 id="start-here-first-3-minutes">Start Here (First 3 Minutes)</h2>
+<ol>
+<li><strong>Assemble face down</strong> on a soft cloth — every part slides lengthwise through the open top end <em>(never mash or press down on the front keys to pull or seat the PCB)</em>:</li>
+<li>Chassis face down</li>
+<li><strong>Keypad print-in-place faceplate</strong> <em>(install BEFORE the screen faceplate)</em></li>
+<li>Upper screen faceplate</li>
+<li>TPU membrane</li>
+<li>Insert a <strong>CR2032 coin cell (not included, flat <code>+</code> side up)</strong> into the PCB holder, then slide in the PCB face down</li>
+<li>Closed top cap (no battery holder)</li>
+<li><strong>Modular stand + removable columns</strong> — twist columns/caps to assemble; strut props an <strong>11.6°</strong> desk incline</li>
+<li>Dock your calculator at <strong>78°</strong></li>
+<li><strong>Press <code>C</code> to wake</strong> the display.</li>
+<li><strong>Press </strong>[↰]<strong> + </strong>[C]<strong> (<code>?</code>):</strong></li>
+<li><strong>Once (<code>HELP: TAP KEY</code>):</strong> tap <em>any</em> key (or shift + key) to open its built-in help card on screen.</li>
+<li><strong>Twice:</strong> launch <strong>Interactive Tutorial Mode</strong>, which walks you step-by-step and checks every keypress. Press <code>C</code> anytime to exit.</li>
+</ol>
+<blockquote>
+<p><strong>Battery Note &amp; Safety:</strong> Requires 1× CR2032 3V lithium coin cell (<strong>not included</strong>). Keep coin cells out of reach of children; swallowing can cause severe injury. Dispose of used cells according to local regulations.</p>
+</blockquote>
+<h2 id="assembly-videos">Assembly Videos</h2>
+<p>Choose the video matching your faceplate kit. Both include sliding on the <strong>TPU protective pouch</strong>, <strong>lifting the calculator out of the desktop stand for handheld use</strong>, and <strong>turning it on with <code>C</code></strong>:</p>
+<h3 id="option-a-print-in-place-pla-petg-faceplate">Option A: Print-in-Place (PLA / PETG) Faceplate</h3>
+<video controls playsinline preload="metadata" poster="../assets/videos/stackcalc_assembly_pip_poster.jpg" style="width:100%;max-width:860px;border-radius:8px;border:1px solid #334155;">
+  <source src="../assets/videos/stackcalc_assembly_pip.mp4" type="video/mp4">
+  Your browser does not support HTML5 video. <a href="../assets/videos/stackcalc_assembly_pip.mp4">Download the SC-60 Print-in-Place assembly video (MP4)</a>.
+</video>
+
+<h3 id="option-b-wood-faceplate-tpu-membrane">Option B: Wood Faceplate + TPU Membrane</h3>
+<p><em>(Insert the TPU membrane straight into the wood faceplate </em><em>first</em><em>, then slide the combined unit into the chassis.)</em></p>
+<video controls playsinline preload="metadata" poster="../assets/videos/stackcalc_assembly_wood_poster.jpg" style="width:100%;max-width:860px;border-radius:8px;border:1px solid #334155;">
+  <source src="../assets/videos/stackcalc_assembly_wood.mp4" type="video/mp4">
+  Your browser does not support HTML5 video. <a href="../assets/videos/stackcalc_assembly_wood.mp4">Download the SC-60 Wood + TPU assembly video (MP4)</a>.
+</video>
+
+<h2 id="never-used-rpn-it-takes-30-seconds">Never Used RPN? It Takes 30 Seconds</h2>
+<p>There is no <strong><code>=</code></strong> button and no parentheses. Type the numbers first, then the operation.</p>
+<table>
+<thead>
+<tr>
+<th>Calculator</th>
+<th>Keystrokes</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standard</td>
+<td><code>( 2 + 3 ) × 4 =</code></td>
+<td><code>20</code></td>
+</tr>
+<tr>
+<td><strong>StackCalc (RPN)</strong></td>
+<td><code>2</code> <code>ENTER</code> <code>3</code> <code>+</code> <code>4</code> <code>×</code></td>
+<td><strong><code>20</code></strong></td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>4-level stack</strong> (<code>T</code>, <code>Z</code>, <code>Y</code>, <code>X</code>) holds your intermediate results on screen so you can see your work as you go.</p>
+<h2 id="built-in-guided-tutorials">Built-in Guided Tutorials</h2>
+<p>Press <strong>[↰]</strong> + <strong>[C]</strong> (<code>?</code>) <strong>twice</strong> on your SC-60 to choose from <strong>3 interactive lesson(s)</strong>:</p>
+<ul>
+<li>REAGENT MASS (RPN)</li>
+<li>LAB STOICHIOMETRY</li>
+<li>BUFFER PH (BUF)</li>
+</ul>
+<h2 id="worked-examples-engine-verified">Worked Examples (Engine-Verified)</h2>
+<p>Try these common SC-60 workflows right out of the box. Every <strong>Display</strong> value is captured from the real calculator engine.</p>
+<h3 id="molar-mass-of-water-h2o">Molar mass of water, H₂O</h3>
+<p>Every grams-to-moles conversion starts with a molar mass. Let the SC-60 add up the atoms for you.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MW</code> <code>H</code> <strong>[NUM]</strong> <code>2</code> <code>×</code></td>
+<td><code>2.016</code></td>
+<td>MW H, NUM 2, × builds H₂ on the stack.</td>
+</tr>
+<tr>
+<td><code>MW</code> <code>O</code> <code>+</code></td>
+<td><code>18.015</code></td>
+<td>MW O, + commits O and adds: H₂O = 18.015 g/mol.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="moles-in-36-g-of-water">Moles in 36 g of water</h3>
+<p>A student weighs 36 g of water and needs the number of moles (n = mass ÷ molar mass).</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>36</code> <code>ENTER</code></td>
+<td><code>36</code></td>
+<td>Put the mass in the stack first (it waits in Y).</td>
+</tr>
+<tr>
+<td><code>MW</code> <code>H</code> <strong>[NUM]</strong> <code>2</code> <code>×</code> <code>MW</code> <code>O</code> <code>+</code></td>
+<td><code>18.015</code></td>
+<td>MW H NUM 2 × MW O + puts H₂O molar mass in X, the mass in Y.</td>
+</tr>
+<tr>
+<td><code>÷</code></td>
+<td><code>1.9983347211</code></td>
+<td>mass ÷ molar mass = 1.998 mol of water.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="molar-mass-of-sulfuric-acid-h2so4">Molar mass of sulfuric acid, H₂SO₄</h3>
+<p>Compose formulas directly on the main RPN stack using MW, +, and ×. Unique matches auto-commit.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MW</code> <code>H</code> <strong>[NUM]</strong> <code>2</code> <code>×</code></td>
+<td><code>2.016</code></td>
+<td>MW H, NUM 2, ×: H₂ on stack.</td>
+</tr>
+<tr>
+<td><code>MW</code> <code>S</code> <strong>[MW]</strong> <code>O</code> <strong>[NUM]</strong> <code>4</code> <code>×</code></td>
+<td><code>63.996</code></td>
+<td>MW S, MW softkey, O, NUM 4, ×: S and O₄ on stack.</td>
+</tr>
+<tr>
+<td><code>+</code> <code>+</code></td>
+<td><code>98.072</code></td>
+<td>+ combines SO₄, + combines H₂SO₄ = 98.072 g/mol.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="weigh-out-nacl-for-250-ml-of-050-m">Weigh out NaCl for 250 mL of 0.50 M</h3>
+<p>Moles needed = molarity × volume. Mass to weigh = moles × molar mass.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0.5</code> <code>ENTER</code> <code>0.25</code> <code>×</code></td>
+<td><code>0.125</code></td>
+<td>Moles: 0.50 M × 0.250 L = 0.125 mol of NaCl.</td>
+</tr>
+<tr>
+<td><code>MW</code> <code>N</code> <code>A</code> <code>MW</code> <code>C</code> <code>L</code> <code>+</code></td>
+<td><code>58.44</code></td>
+<td>MW N a MW C l +: NaCl molar mass 58.44 g/mol in X, moles in Y.</td>
+</tr>
+<tr>
+<td><code>×</code></td>
+<td><code>7.305</code></td>
+<td>moles × molar mass = about 7.31 g of NaCl to weigh out.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="dilute-20-m-stock-to-100-ml-of-010-m">Dilute 2.0 M stock to 100 mL of 0.10 M</h3>
+<p>C₁V₁ = C₂V₂. Enter what you know, then solve for what you need.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>C₁V₁</code></td>
+<td><code>0</code></td>
+<td>Open the dilution workspace. Softkeys: C=C₁, V=V₁, D=C₂, U=V₂.</td>
+</tr>
+<tr>
+<td><code>2</code> <strong>[C]</strong></td>
+<td><code>2</code></td>
+<td>Stock concentration C₁ = 2 M.</td>
+</tr>
+<tr>
+<td><code>0.1</code> <strong>[D]</strong></td>
+<td><code>0.1</code></td>
+<td>Target concentration C₂ = 0.10 M.</td>
+</tr>
+<tr>
+<td><code>100</code> <strong>[U]</strong></td>
+<td><code>100</code></td>
+<td>Final volume V₂ = 100 mL.</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>SOLVE</code> <strong>[V]</strong></td>
+<td><code>5</code></td>
+<td>SOLVE then V: you need 5 mL of stock, topped up to 100 mL.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ph-of-an-acetate-buffer">pH of an acetate buffer</h3>
+<p>Henderson–Hasselbalch: pH = pKa + log([A⁻]/[HA]). Acetic acid pKa = 4.76, [A⁻] = 0.10 M, [HA] = 0.050 M.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>BUF</code></td>
+<td><code>0</code></td>
+<td>Open the buffer workspace. Softkeys: P=pH, K=pKa, A=[A⁻], H=[HA].</td>
+</tr>
+<tr>
+<td><code>4.76</code> <strong>[K]</strong></td>
+<td><code>4.76</code></td>
+<td>pKa = 4.76.</td>
+</tr>
+<tr>
+<td><code>0.1</code> <strong>[A]</strong> <code>0.05</code> <strong>[H]</strong></td>
+<td><code>0.05</code></td>
+<td>[A⁻] = 0.10 and [HA] = 0.050.</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>SOLVE</code> <strong>[P]</strong></td>
+<td><code>5.0610299957</code></td>
+<td>SOLVE then P: pH = 5.061.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="identify-an-unknown-acid-from-its-pka">Identify an unknown acid from its pKa</h3>
+<p>A buffer has [A⁻] = 45 mM, [HA] = 15 mM and reads pH 4.25 on the meter. What is the pKa?</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>BUF</code> <code>4.25</code> <strong>[P]</strong></td>
+<td><code>4.25</code></td>
+<td>Open BUF, store pH = 4.25.</td>
+</tr>
+<tr>
+<td><code>45</code> <strong>[A]</strong> <code>15</code> <strong>[H]</strong></td>
+<td><code>15</code></td>
+<td>[A⁻] = 45 and [HA] = 15 (same units).</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>SOLVE</code> <strong>[K]</strong></td>
+<td><code>3.7728787453</code></td>
+<td>SOLVE then K: pKa = 3.773, close to glycolic acid (3.83).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="ph-of-0001-m-hydrochloric-acid">pH of 0.001 M hydrochloric acid</h3>
+<p>pH = −log[H⁺]. HCl is a strong acid, so [H⁺] = 0.001 M.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0.001</code></td>
+<td><code>0.001</code></td>
+<td>Type the hydrogen-ion concentration.</td>
+</tr>
+<tr>
+<td><code>pH</code></td>
+<td><code>3</code></td>
+<td>pH key: the display shows 3.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="atomic-mass-from-the-atomic-number">Atomic mass from the atomic number</h3>
+<p>Look up an element by Z. Iron is element 26.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>26</code> <code>Z</code></td>
+<td><code>55.845</code></td>
+<td>Z returns the atomic mass of iron (Fe): 55.845 g/mol.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="concentration-from-absorbance-beerlambert">Concentration from absorbance (Beer–Lambert)</h3>
+<p>A = εbc. A = 0.680, ε = 42,500 M⁻¹cm⁻¹, path length b = 1 cm. Find c.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>εbc</code></td>
+<td><code>0</code></td>
+<td>Open the workspace. Softkeys: A, E (ε), B (path), C (concentration).</td>
+</tr>
+<tr>
+<td><code>0.68</code> <strong>[A]</strong> <code>42500</code> <strong>[E]</strong> <code>1</code> <strong>[B]</strong></td>
+<td><code>1</code></td>
+<td>Store A = 0.68, ε = 42500, b = 1.</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>SOLVE</code> <strong>[C]</strong></td>
+<td><code>1.6E-5</code></td>
+<td>SOLVE then C: c = 1.6×10⁻⁵ M (16 µM).</td>
+</tr>
+</tbody>
+</table>
+<h3 id="pressure-of-1-mol-of-gas-at-stp-volume">Pressure of 1 mol of gas at STP volume</h3>
+<p>PV = nRT in L·atm/(mol·K): P in atm, V in L, T in K. 1 mol at 273.15 K occupies 22.414 L.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>PVT</code></td>
+<td><code>0</code></td>
+<td>Open the gas-law workspace. Softkeys: P, V, N, T.</td>
+</tr>
+<tr>
+<td><code>22.414</code> <strong>[V]</strong> <code>1</code> <strong>[N]</strong> <code>273.15</code> <strong>[T]</strong></td>
+<td><code>273.15</code></td>
+<td>V = 22.414 L, n = 1 mol, T = 273.15 K.</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>SOLVE</code> <strong>[P]</strong></td>
+<td><code>0.9999986403</code></td>
+<td>SOLVE then P: about 1.000 atm.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="formula-aware-grams-to-moles-mol">Formula-aware grams to moles (▸mol)</h3>
+<p>Leave a formula in Y and any unit converter (▸mol, ▸g, ▸M, ▸g/L) uses its molar mass automatically.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>MW</code> <code>H</code> <strong>[NUM]</strong> <code>2</code> <code>×</code></td>
+<td><code>2.016</code></td>
+<td>MW H, tap NUM, 2 × builds H₂ on the stack.</td>
+</tr>
+<tr>
+<td><code>MW</code> <code>O</code> <code>+</code></td>
+<td><code>18.015</code></td>
+<td>MW O + merges O into H₂ -&gt; H₂O (18.015 g/mol).</td>
+</tr>
+<tr>
+<td><code>36</code> <strong>[↱]</strong> <code>▸mol</code></td>
+<td><code>1.9983347211</code></td>
+<td>36 then g ▸mol converts 36 g of H₂O -&gt; 1.998 mol.</td>
+</tr>
+</tbody>
+</table>
+<h3 id="weak-acid-ice-equilibrium-h">Weak-acid ICE equilibrium [H+]</h3>
+<p>Find [H+] for 0.10 M acetic acid (Ka = 1.8×10⁻⁵) without small-x approximation.</p>
+<table>
+<thead>
+<tr>
+<th>Keys</th>
+<th>Display</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>0.1</code> <code>ENTER</code> <code>0.000018</code></td>
+<td><code>0.000018</code></td>
+<td>Push C = 0.10 M in Y, Ka = 1.8e-5 in X.</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>ICE</code></td>
+<td><code>0.001332671</code></td>
+<td>← ICE solves x² + Ka·x - Ka·C = 0 → 0.001333 M.</td>
+</tr>
+</tbody>
+</table>
+<h2 id="complete-function-reference">Complete Function Reference</h2>
+<p>Every reachable operation on the SC-60 keypad (95 functions), grouped by category.</p>
+<h3 id="arithmetic">Arithmetic</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>√x</code></td>
+<td><strong>Square root</strong></td>
+<td>Replaces X with its square root; error if X is negative.</td>
+<td><code>144 √x → 12</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>x2</code></td>
+<td><strong>Square</strong></td>
+<td>Replaces X with X².</td>
+<td><code>12 f x² → 144</code></td>
+</tr>
+<tr>
+<td><code>ex</code></td>
+<td><strong>e to the x</strong></td>
+<td>Replaces X with eˣ (natural exponential).</td>
+<td><code>1 eˣ → 2.71828</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>10x</code></td>
+<td><strong>10 to the x</strong></td>
+<td>Replaces X with 10ˣ.</td>
+<td><code>3 f 10ˣ → 1000</code></td>
+</tr>
+<tr>
+<td><code>LOG</code></td>
+<td><strong>Common log</strong></td>
+<td>Replaces X with log₁₀(X); X must be positive.</td>
+<td><code>1000 LOG → 3</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>LN</code></td>
+<td><strong>Natural log</strong></td>
+<td>Replaces X with ln(X); X must be positive.</td>
+<td><code>100 f LN → 4.60517</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>yx</code></td>
+<td><strong>Y to the x</strong></td>
+<td>Y raised to the power X; result in X, stack drops.</td>
+<td><code>2 ENTER 10 f yˣ → 1024</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>%</code></td>
+<td><strong>Percent</strong></td>
+<td>X% of Y; result in X, Y is kept (not dropped).</td>
+<td><code>200 ENTER 15 g % → 30</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>Δ%</code></td>
+<td><strong>Percent change</strong></td>
+<td>Percent change from Y to X: (X−Y)/Y×100; Y is kept.</td>
+<td><code>80 ENTER 100 g Δ% → 25</code></td>
+</tr>
+<tr>
+<td><code>+/-</code></td>
+<td><strong>Change sign</strong></td>
+<td>Negates X (or the exponent while typing).</td>
+<td><code>5 +/− ENTER → −5</code></td>
+</tr>
+<tr>
+<td><code>÷</code></td>
+<td><strong>Divide</strong></td>
+<td>Y÷X; result in X, stack drops; error if X = 0.</td>
+<td><code>5 ENTER 3 ÷ → 1.6667</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>x−1</code></td>
+<td><strong>Reciprocal</strong></td>
+<td>Replaces X with 1/X; error if X = 0.</td>
+<td><code>8 f x⁻¹ → 0.125</code></td>
+</tr>
+<tr>
+<td><code>×</code></td>
+<td><strong>Multiply</strong></td>
+<td>Y×X; result in X, stack drops.</td>
+<td><code>0.5 ENTER 40 × → 20</code></td>
+</tr>
+<tr>
+<td><code>-</code></td>
+<td><strong>Subtract</strong></td>
+<td>Y−X; result in X, stack drops.</td>
+<td><code>20 ENTER 7.5 − → 12.5</code></td>
+</tr>
+<tr>
+<td><code>+</code></td>
+<td><strong>Add</strong></td>
+<td>Y+X; result in X, stack drops.</td>
+<td><code>12.5 ENTER 7.5 + → 20</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="chemistry">Chemistry</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>Keq</code></td>
+<td><strong>Equilibrium ΔG°</strong></td>
+<td>ΔG°=−R·T·ln K: Y=T, X=K; result in X, stack drops.</td>
+<td><code>298.15 ENTER 100 g Keq → −11416</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>Ea</code></td>
+<td><strong>Arrhenius factor</strong></td>
+<td>exp(−Ea/(R·T)): Y=Ea (J/mol), X=T (K); stack drops.</td>
+<td><code>50000 ENTER 300 g Ea → 1.96E-9</code></td>
+</tr>
+<tr>
+<td><code>Z</code></td>
+<td><strong>Element by Z</strong></td>
+<td>Z (1-118) → element atomic mass in X; on a formula gives its Z; at X=0 starts formula entry.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>MW</code></td>
+<td><strong>Molar mass</strong></td>
+<td>Opens the IUPAC element picker (A..Z: _) to push a single element's molar mass onto the main RPN stack. Auto-commits unique matches (Na, Cl, Ca, ...); softkeys NUM and MW, XEQ, or + commit ambiguous 1-letter elements (H, C, N, O, S, ...). The W = N × M solver remains in g EQN.</td>
+<td><code>MW N a MW C l + → 58.44</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>w/w</code></td>
+<td><strong>Mass percent (w/w)</strong></td>
+<td>X÷Y×100 as percent; with a formula and element it gives that element's mass percent.</td>
+<td><code>20 ENTER 5 f w/w → 25</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>εbc</code></td>
+<td><strong>Beer–Lambert (εbc)</strong></td>
+<td>A=ε·b·c: on the stack Z×Y×X; with empty stack opens EBC workspace.</td>
+<td><code>42500 ENTER 1 ENTER 0.00002 g εbc → 0.85</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>E°</code></td>
+<td><strong>Nernst (E°)</strong></td>
+<td>E=E°−(0.05916/n)·log Q: 3-arg Z=E°, Y=n, X=Q (2-arg Y=E°, X=Q assumes n=1).</td>
+<td><code>1.1 ENTER 2 ENTER 10 g E° → 1.07042</code></td>
+</tr>
+<tr>
+<td><code>C1V1</code></td>
+<td><strong>Dilution C₁V₁</strong></td>
+<td>C₁V₁=C₂V₂ workspace; on the stack Z×Y÷X, e.g. C₂, V₂, C₁ → V₁.</td>
+<td><code>0.1 ENTER 100 ENTER 2 C₁V₁ → 5</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>t½</code></td>
+<td><strong>1st-order half-life / decay</strong></td>
+<td>1-arg: t½ = ln(2)/k; empty stack opens HL workspace N = N₀·exp(-k·t).</td>
+<td><code>0.02 f t½ → 34.657</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>ICE</code></td>
+<td><strong>Equilibrium ICE quadratic</strong></td>
+<td>Exact K = x²/(C₀-x): Y=C₀, X=K → x; empty stack opens ICE workspace.</td>
+<td><code>0.1 ENTER 1.8E-5 g ICE → 1.3326E-3</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>CLAU</code></td>
+<td><strong>Clausius–Clapeyron</strong></td>
+<td>P₂=P₁·exp(−ΔH/R·(1/T₂−1/T₁)), ΔH default 40650 J/mol: Z=P₁,Y=T₁,X=T₂.</td>
+<td><code>101.325 ENTER 373.15 ENTER 353.15 g CLAU → 47.3</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>ΔG</code></td>
+<td><strong>Gibbs free energy</strong></td>
+<td>ΔG=ΔH−T·ΔS: Z=ΔH, Y=T, X=ΔS; with Y,X only uses T=298.15.</td>
+<td><code>92000 +/− ENTER 298.15 ENTER 198.7 +/− f ΔG → −32757.6</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>PVT</code></td>
+<td><strong>Ideal gas (PVT)</strong></td>
+<td>PV=nRT in L·atm/(mol·K) (R=0.082057366): 3-arg Z=n, Y=T, X=P → V (L); 2-arg Y=n, X=P at 298.15 K → V (L); empty stack opens PVT workspace.</td>
+<td><code>1 ENTER 273.15 ENTER 1 g PVT → 22.414</code></td>
+</tr>
+<tr>
+<td><code>pH</code></td>
+<td><strong>pH</strong></td>
+<td>Replaces X (H⁺ molarity) with −log₁₀(X).</td>
+<td><code>0.001 pH → 3</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>BUF</code></td>
+<td><strong>Buffer workspace</strong></td>
+<td>Opens BUF workspace: P = K + LOG(A/H); with Z,Y,X on the stack computes pH directly.</td>
+<td><code>7.21 ENTER 0.3 ENTER 0.1 g BUF → 7.6871</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>CAL</code></td>
+<td><strong>Calorimetry (CAL)</strong></td>
+<td>q=m·c·ΔT: Z=c, Y=m, X=ΔT; with Y,X only uses water c=4.184; empty opens CAL workspace.</td>
+<td><code>4.184 ENTER 50 ENTER 10 g CAL → 2092</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="statistics">Statistics</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>L.R.</code></td>
+<td><strong>Linear regression</strong></td>
+<td>Opens the linear regression menu (slope, intercept, r, estimates) from Σ+ data.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>x̄,ȳ</code></td>
+<td><strong>Sample means</strong></td>
+<td>Computes mean x̄ (and ȳ in Y) from accumulated Σ+ data.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>pχ²</code></td>
+<td><strong>Chi-square CDF</strong></td>
+<td>Computes χ² CDF P(X ≤ χ²) for Y=χ², X=df.</td>
+<td><code>3.8415 ENTER 1 g pχ² → 0.95</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="stats">Stats</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>s,σ</code></td>
+<td><strong>Std deviation menu</strong></td>
+<td>Opens a menu to pick sample or population standard deviation (s, σ).</td>
+<td><code>2 Σ+ 4 Σ+ 6 Σ+ g s,σ F1 → 2</code></td>
+</tr>
+<tr>
+<td><code>Σ+</code></td>
+<td><strong>Sum add</strong></td>
+<td>Adds X (and Y) to the statistics sums; X shows n.</td>
+<td><code>5 Σ+ → 1</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>Σ-</code></td>
+<td><strong>Sum subtract</strong></td>
+<td>Removes X (and Y) from the statistics sums; X shows n.</td>
+<td><code>5 Σ+ 9 Σ+ 9 Σ− → 1</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="memory">Memory</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>STO</code></td>
+<td><strong>Store</strong></td>
+<td>Stores X in a register: STO then register number or letter.</td>
+<td><code>42 STO 1 … RCL 1 → 42</code></td>
+</tr>
+<tr>
+<td><code>RCL</code></td>
+<td><strong>Recall</strong></td>
+<td>Recalls a register into X: RCL then register number or letter.</td>
+<td><code>42 STO 1, 5, RCL 1 → 42</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>REGS</code></td>
+<td><strong>Register view</strong></td>
+<td>Opens the register viewer to browse stored values.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>VIEW</code></td>
+<td><strong>View register</strong></td>
+<td>Displays a register's value (or formula name and molar mass) without lifting the stack.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="constants">Constants</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>Nₐ</code></td>
+<td><strong>Avogadro Nₐ</strong></td>
+<td>Pushes Nₐ = 6.02214076×10²³ mol⁻¹ into X.</td>
+<td><code>f Nₐ → 6.02214E23</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>F</code></td>
+<td><strong>Faraday F</strong></td>
+<td>Pushes F = 96,485.33212 C/mol into X.</td>
+<td><code>f F → 96485.3</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>π</code></td>
+<td><strong>Pi</strong></td>
+<td>Pushes π (3.14159…) into X.</td>
+<td><code>g π → 3.14159</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>R</code></td>
+<td><strong>Gas constant R</strong></td>
+<td>Pushes R = 8.314462618 J/(mol·K) into X.</td>
+<td><code>g R → 8.31446</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>h</code></td>
+<td><strong>Planck h</strong></td>
+<td>Pushes h = 6.62607015×10⁻³⁴ J·s into X.</td>
+<td><code>g h → 6.62607E-34</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>kB</code></td>
+<td><strong>Boltzmann kB</strong></td>
+<td>Pushes kB = 1.380649×10⁻²³ J/K into X.</td>
+<td><code>f kB → 1.38065E-23</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>c</code></td>
+<td><strong>Speed of light c</strong></td>
+<td>Pushes c = 299 792 458 m/s into X.</td>
+<td><code>g c → 299792458</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="programming">Programming</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>EQN</code></td>
+<td><strong>Equation editor</strong></td>
+<td>Opens the equation editor to enter, save or list user equations.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>XEQ</code></td>
+<td><strong>Execute</strong></td>
+<td>Opens the execute menu to run a saved equation/program by label.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>FN=</code></td>
+<td><strong>Function = equation</strong></td>
+<td>Opens the saved-equation menu to pick an equation.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>SOLVE</code></td>
+<td><strong>Solve</strong></td>
+<td>Solves the open equation workspace for the selected (unknown) variable softkey.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="trig">Trig</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>SIN</code></td>
+<td><strong>Sine</strong></td>
+<td>Sine of X (angle in current mode, degrees by default).</td>
+<td><code>30 SIN → 0.5</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>ASIN</code></td>
+<td><strong>Arc sine</strong></td>
+<td>Inverse sine of X, in current angle mode.</td>
+<td><code>0.5 f ASIN → 30</code></td>
+</tr>
+<tr>
+<td><code>COS</code></td>
+<td><strong>Cosine</strong></td>
+<td>Cosine of X (current angle mode).</td>
+<td><code>60 COS → 0.5</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>ACOS</code></td>
+<td><strong>Arc cosine</strong></td>
+<td>Inverse cosine of X, in current angle mode.</td>
+<td><code>0.5 f ACOS → 60</code></td>
+</tr>
+<tr>
+<td><code>TAN</code></td>
+<td><strong>Tangent</strong></td>
+<td>Tangent of X (current angle mode).</td>
+<td><code>45 TAN → 1</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>ATAN</code></td>
+<td><strong>Arc tangent</strong></td>
+<td>Inverse tangent of X, in current angle mode.</td>
+<td><code>1 f ATAN → 45</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="stack">Stack</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>ENTER</code></td>
+<td><strong>Enter</strong></td>
+<td>Copies X into Y (stack lifts); terminates number entry.</td>
+<td><code>7 ENTER + → 14</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>LASTx</code></td>
+<td><strong>Last X</strong></td>
+<td>Recalls the X value used before the last operation, pushing it.</td>
+<td><code>5 ENTER 3 + f LASTx → 3</code></td>
+</tr>
+<tr>
+<td><code>x⇄y</code></td>
+<td><strong>Swap X and Y</strong></td>
+<td>Exchanges X and Y.</td>
+<td><code>2 ENTER 10 x⇄y ÷ → 5</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>R↓</code></td>
+<td><strong>Roll down</strong></td>
+<td>Rotates the stack down: X gets Y; old X goes to the top.</td>
+<td><code>1 ENTER 2 ENTER 3 f R↓ → 2</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>R↑</code></td>
+<td><strong>Roll up</strong></td>
+<td>Rotates the stack up: old top goes to X, X goes to Y.</td>
+<td><code>1 ENTER 2 ENTER 3 ENTER 4 g R↑ → 1</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="display">Display</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>SHOW</code></td>
+<td><strong>Show</strong></td>
+<td>Shows X at full precision while the key is held; stack is unchanged.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>DISP</code></td>
+<td><strong>Display menu</strong></td>
+<td>Sets display precision &amp; format: FIX (n decimals), SCI (scientific), ENG (×10³ⁿ), or ALL (full precision). FIX/SCI/ENG prompt for 0–9 digits.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>↑</code></td>
+<td><strong>Scroll up</strong></td>
+<td>Scrolls the open table/list up one line.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>FDISP</code></td>
+<td><strong>Fraction display</strong></td>
+<td>Opens the FDISP (fraction display) selector.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>/c</code></td>
+<td><strong>Fraction mode</strong></td>
+<td>Switches the display to fraction (a b/c) mode.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>↓</code></td>
+<td><strong>Scroll down</strong></td>
+<td>Scrolls the open table/list down one line.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="modes">Modes</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>MODES</code></td>
+<td><strong>Modes menu</strong></td>
+<td>Opens the MODES menu (angle mode etc.) with softkeys.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>FLAGS</code></td>
+<td><strong>Flags menu</strong></td>
+<td>Opens the FLAGS menu to view/set user flags.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="reference">Reference</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>▦</code></td>
+<td><strong>Lookup table</strong></td>
+<td>Toggles the on-screen SC-60 reference table (scroll with ↑/↓).</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="editing">Editing</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>E</code></td>
+<td><strong>Enter exponent</strong></td>
+<td>Starts exponent (EEX) entry: following digits are the power of ten.</td>
+<td><code>1.5 E 3 ENTER → 1500</code></td>
+</tr>
+<tr>
+<td><code>&lt;-</code></td>
+<td><strong>Backspace</strong></td>
+<td>Deletes the last typed digit; with a computed X it clears X.</td>
+<td><code>123 ← ENTER → 12</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>CLEAR</code></td>
+<td><strong>Clear X</strong></td>
+<td>Clears the X register (to 0); in an equation workspace clears its variables.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>C</code></td>
+<td><strong>Clear all</strong></td>
+<td>Clears stack and pending entry state; also cancels tutorials/alpha entry.</td>
+<td>—</td>
+</tr>
+<tr>
+<td><code>.</code></td>
+<td><strong>Decimal point</strong></td>
+<td>Inserts a decimal point in the number being typed.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="energy">Energy</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>▸eV</code></td>
+<td><strong>Joules to eV</strong></td>
+<td>Converts X from joules to electron-volts (÷1.602176634×10⁻¹⁹).</td>
+<td><code>1.602176634 E −19 f ▸eV → 1</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸J</code></td>
+<td><strong>eV to joules</strong></td>
+<td>Converts X from electron-volts to joules (×1.602176634×10⁻¹⁹).</td>
+<td><code>2 g ▸J(eV) → 3.20435E-19</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>▸J</code></td>
+<td><strong>cal to joules</strong></td>
+<td>Converts X from calories to joules (×4.184).</td>
+<td><code>100 f ▸J(cal) → 418.4</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸cal</code></td>
+<td><strong>Joules to cal</strong></td>
+<td>Converts X from joules to calories (÷4.184).</td>
+<td><code>418.4 g ▸cal → 100</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="pressure">Pressure</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>▸atm</code></td>
+<td><strong>kPa to atm</strong></td>
+<td>Converts X from kilopascals to atmospheres (÷101.325).</td>
+<td><code>202.65 f ▸atm → 2</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸kPa</code></td>
+<td><strong>atm to kPa</strong></td>
+<td>Converts X from atmospheres to kilopascals (×101.325).</td>
+<td><code>2 g ▸kPa → 202.65</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="conversion">Conversion</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>▸M</code></td>
+<td><strong>g/L to molarity</strong></td>
+<td>Divides g/L (Y) by molar mass of the formula in X → mol/L; stack drops. Needs a formula in X.</td>
+<td><code>29.22 ENTER MW NaCl f ▸M → 0.5</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸g/L</code></td>
+<td><strong>Molarity to g/L</strong></td>
+<td>Molarity (Y) × molar mass of the formula in X → g/L; stack drops. Needs a formula in X.</td>
+<td><code>0.5 ENTER MW NaCl g ▸g/L → 29.22</code></td>
+</tr>
+<tr>
+<td><strong>[↰]</strong> <code>▸g</code></td>
+<td><strong>Moles to grams</strong></td>
+<td>With a formula in X and moles in Y, gives grams = Y×molar mass; stack drops.</td>
+<td><code>2 ENTER MW H₂O f ▸g → 36.03</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸mol</code></td>
+<td><strong>Grams to moles</strong></td>
+<td>With a formula in X and grams in Y, gives moles = Y÷molar mass; stack drops.</td>
+<td><code>36 ENTER MW H₂O g ▸mol → 1.998</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="spectroscopy">Spectroscopy</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>▸hν</code></td>
+<td><strong>Photon energy (nm ↔ kJ/mol)</strong></td>
+<td>Self-inverse molar photon energy: E = Nₐ·h·c / (1000·λ_nm) = 119626.6 / X.</td>
+<td><code>280 f λ▸E → 427.24</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸WN</code></td>
+<td><strong>nm to wavenumber</strong></td>
+<td>Converts X from nanometers to cm⁻¹ (10⁷÷X).</td>
+<td><code>500 g ▸WN → 20000</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="biochemistry">Biochemistry</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>MM</code></td>
+<td><strong>Michaelis–Menten</strong></td>
+<td>v₀ = Vmax·[S]/(Km+[S]): Z=Vmax, Y=Km, X=[S] (or empty stack opens MM workspace).</td>
+<td><code>100 ENTER 5 ENTER 5 f MM → 50</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="wet-lab">Wet Lab</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>RCF</code></td>
+<td><strong>Centrifuge RCF</strong></td>
+<td>RCF = 1.118×10⁻⁵·r·RPM²: Y=r(cm), X=RPM (or empty stack opens RCF workspace).</td>
+<td><code>10 ENTER 10000 g RCF → 11180</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="temperature">Temperature</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>▸°C</code></td>
+<td><strong>Kelvin to °C</strong></td>
+<td>Subtracts 273.15 from Kelvin in X (X ≥ 0).</td>
+<td><code>298.15 f ▸°C → 25</code></td>
+</tr>
+<tr>
+<td><strong>[↱]</strong> <code>▸K</code></td>
+<td><strong>°C to Kelvin</strong></td>
+<td>Adds 273.15 to Celsius in X (X ≥ -273.15).</td>
+<td><code>25 g ▸K → 298.15</code></td>
+</tr>
+</tbody>
+</table>
+<h3 id="help">Help</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↰]</strong> <code>?</code></td>
+<td><strong>Quiz</strong></td>
+<td>Starts the built-in practice quiz/tutorial prompt.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h3 id="system">System</h3>
+<table>
+<thead>
+<tr>
+<th>Key</th>
+<th>Function</th>
+<th>Description</th>
+<th>Verified Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>[↱]</strong> <code>OFF</code></td>
+<td><strong>Off</strong></td>
+<td>Powers the calculator off.</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+<h2 id="companion-app-firmware-support">Companion App, Firmware &amp; Support</h2>
+<ul>
+<li><strong>iOS &amp; Apple Watch App:</strong> <a href="https://apps.apple.com/app/id6801788040">Download StackCalc on the App Store ↗</a> — same RPN engine, softkeys, and tutorials in your pocket.</li>
+<li><strong>Printable Reference Insert:</strong> <a href="../downloads/sc60_reference_sheet_letter.pdf">Download SC-60 One-Sheet Insert (PDF)</a></li>
+<li><strong>Firmware Updates (<code>.uf2</code>):</strong> <a href="../firmware/">How to Flash New V2 Firmware</a> · <a href="https://github.com/abagher2/stackcalc/tree/main/firmware">Firmware Directory on GitHub ↗</a></li>
+<li><strong>More Manuals &amp; Downloads:</strong> <a href="../downloads/">Free PDF Downloads</a></li>
+<li><strong>Need help or replacement parts?</strong> <a href="../support/">Support &amp; Contact</a></li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "..", "features": ["navigation.tabs", "navigation.tabs.sticky", "navigation.sections", "navigation.top"], "search": "../assets/javascripts/workers/search.07f07601.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.56dfad97.min.js"></script>
+      
+        <script src="../javascripts/mathjax.js"></script>
+      
+        <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+        <script src="../javascripts/ecommerce.js"></script>
+      
+        <script src="../javascripts/manipulatives-lab.js"></script>
+      
+    
+  </body>
+</html>

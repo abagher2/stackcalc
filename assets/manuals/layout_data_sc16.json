@@ -340,9 +340,9 @@
     },
     {
       "alphaLabel" : "K",
-      "blueAction" : "sysRCCutoff",
-      "blueBitmapIdentifier" : "operation.712",
-      "blueLabel" : "Fcut",
+      "blueAction" : "sysBitReverse",
+      "blueBitmapIdentifier" : "operation.679",
+      "blueLabel" : "BREV",
       "col" : 4,
       "cx" : 53.25,
       "cy" : 78.625,
@@ -497,9 +497,8 @@
     },
     {
       "alphaLabel" : "",
-      "blueAction" : "sysASCIIInspect",
-      "blueBitmapIdentifier" : "operation.555",
-      "blueLabel" : "ASC",
+      "blueAction" : "sysModInverse",
+      "blueLabel" : "INV%",
       "col" : 0,
       "cx" : 7.25,
       "cy" : 101.22500000000001,
@@ -601,10 +600,8 @@
       "primaryLabel" : "÷",
       "row" : 4,
       "w" : 8.6,
-      "yellowAction" : "sysRCTimeConstant",
-      "yellowBitmapIdentifier" : "operation.580",
-      "yellowLabel" : "τ",
-      "yellowLatex" : "\\tau"
+      "yellowAction" : "sysModExp",
+      "yellowLabel" : "MOD^"
     },
     {
       "alphaLabel" : "",
@@ -619,7 +616,7 @@
       "isShiftYellow" : true,
       "primaryAction" : "shiftYellow",
       "primaryBitmapIdentifier" : "operation.129",
-      "primaryLabel" : "f",
+      "primaryLabel" : "↰",
       "row" : 5,
       "w" : 8.6,
       "yellowLabel" : ""
@@ -649,8 +646,7 @@
     {
       "alphaLabel" : "U",
       "blueAction" : "sysGrayDecode",
-      "blueBitmapIdentifier" : "operation.681",
-      "blueLabel" : "BIN",
+      "blueLabel" : "GRY▸",
       "col" : 2,
       "cx" : 37.369,
       "cy" : 112.525,
@@ -665,8 +661,8 @@
       "row" : 5,
       "w" : 8.6,
       "yellowAction" : "sysGrayEncode",
-      "yellowBitmapIdentifier" : "operation.680",
-      "yellowLabel" : "GRAY"
+      "yellowLabel" : "▸GRY",
+      "yellowSuffix" : "GRY"
     },
     {
       "alphaLabel" : "V",
@@ -686,9 +682,9 @@
       "primaryLabel" : "6",
       "row" : 5,
       "w" : 8.6,
-      "yellowAction" : "toClockCycles",
-      "yellowLabel" : "▸cyc",
-      "yellowSuffix" : "cyc"
+      "yellowAction" : "sysRCCutoff",
+      "yellowBitmapIdentifier" : "operation.712",
+      "yellowLabel" : "Fcut"
     },
     {
       "alphaLabel" : "",
@@ -725,7 +721,7 @@
       "isShiftYellow" : false,
       "primaryAction" : "shiftBlue",
       "primaryBitmapIdentifier" : "operation.130",
-      "primaryLabel" : "g",
+      "primaryLabel" : "↱",
       "row" : 6,
       "w" : 8.6,
       "yellowLabel" : ""
@@ -864,8 +860,8 @@
     {
       "alphaLabel" : "i",
       "blueAction" : "sysFixedPointScale",
-      "blueBitmapIdentifier" : "operation.578",
-      "blueLabel" : "FXP",
+      "blueLabel" : "▸FLT",
+      "blueSuffix" : "FLT",
       "col" : 2,
       "cx" : 37.369,
       "cy" : 135.125,
@@ -1040,11 +1036,6 @@
       "Σy²",
       "Σxy",
       "n"
-    ],
-    "TAU" : [
-      "T",
-      "R",
-      "C"
     ],
     "TVM" : [
       "N",

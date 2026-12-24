@@ -115,8 +115,7 @@
     {
       "alphaLabel" : "A",
       "blueAction" : "rfTransmissionLine",
-      "blueBitmapIdentifier" : "operation.583",
-      "blueLabel" : "TLN",
+      "blueLabel" : "μSTR",
       "col" : 0,
       "cx" : 7.25,
       "cy" : 67.325,
@@ -138,10 +137,9 @@
     },
     {
       "alphaLabel" : "B",
-      "blueAction" : "exp",
-      "blueBitmapIdentifier" : "operation.30",
-      "blueLabel" : "𝑒ˣ",
-      "blueLatex" : "e^{\\,x}",
+      "blueAction" : "rfSkinDepth",
+      "blueBitmapIdentifier" : "operation.710",
+      "blueLabel" : "SKIN",
       "col" : 1,
       "cx" : 18.75,
       "cy" : 67.325,
@@ -150,9 +148,10 @@
       "isEnter" : false,
       "isShiftBlue" : false,
       "isShiftYellow" : false,
-      "primaryAction" : "rfVSWR",
-      "primaryBitmapIdentifier" : "operation.586",
-      "primaryLabel" : "SWR",
+      "primaryAction" : "exp",
+      "primaryBitmapIdentifier" : "operation.30",
+      "primaryLabel" : "𝑒ˣ",
+      "primaryLatex" : "e^{\\,x}",
       "row" : 1,
       "w" : 7,
       "yellowAction" : "exp10",
@@ -173,14 +172,12 @@
       "isEnter" : false,
       "isShiftBlue" : false,
       "isShiftYellow" : false,
-      "primaryAction" : "rfFreeSpacePathLoss",
-      "primaryBitmapIdentifier" : "operation.587",
-      "primaryLabel" : "FSL",
+      "primaryAction" : "ln",
+      "primaryLabel" : "LN",
       "row" : 1,
       "w" : 7,
-      "yellowAction" : "rfLinkBudget",
-      "yellowBitmapIdentifier" : "operation.588",
-      "yellowLabel" : "LNK"
+      "yellowAction" : "log",
+      "yellowLabel" : "LOG"
     },
     {
       "alphaLabel" : "D",
@@ -226,9 +223,8 @@
       "primaryLabel" : "NF",
       "row" : 1,
       "w" : 7,
-      "yellowAction" : "rfReactanceLC",
-      "yellowBitmapIdentifier" : "operation.590",
-      "yellowLabel" : "XLC"
+      "yellowAction" : "rfPatchAntenna",
+      "yellowLabel" : "PTCH"
     },
     {
       "alphaLabel" : "F",
@@ -243,12 +239,14 @@
       "isEnter" : false,
       "isShiftBlue" : false,
       "isShiftYellow" : false,
-      "primaryAction" : "ln",
-      "primaryLabel" : "LN",
+      "primaryAction" : "elecReactanceInductive",
+      "primaryBitmapIdentifier" : "operation.673",
+      "primaryLabel" : "XL",
       "row" : 1,
       "w" : 7,
-      "yellowAction" : "log",
-      "yellowLabel" : "LOG"
+      "yellowAction" : "elecReactanceCapacitive",
+      "yellowBitmapIdentifier" : "operation.674",
+      "yellowLabel" : "XC"
     },
     {
       "alphaLabel" : "G",
@@ -268,10 +266,9 @@
       "primaryLabel" : "STO",
       "row" : 2,
       "w" : 7,
-      "yellowAction" : "parallel",
-      "yellowBitmapIdentifier" : "operation.142",
-      "yellowLabel" : "𝑥∥𝑦",
-      "yellowLatex" : "x\\mathbin{||}y"
+      "yellowAction" : "cmplx",
+      "yellowBitmapIdentifier" : "operation.52",
+      "yellowLabel" : "CMPLX"
     },
     {
       "alphaLabel" : "H",
@@ -297,9 +294,9 @@
     },
     {
       "alphaLabel" : "I",
-      "blueAction" : "rfSFDR",
-      "blueBitmapIdentifier" : "operation.595",
-      "blueLabel" : "SFDR",
+      "blueAction" : "rfCascadedIIP3",
+      "blueBitmapIdentifier" : "operation.594",
+      "blueLabel" : "IP3",
       "col" : 2,
       "cx" : 30.25,
       "cy" : 78.625,
@@ -308,14 +305,14 @@
       "isEnter" : false,
       "isShiftBlue" : false,
       "isShiftYellow" : false,
-      "primaryAction" : "rfDBmPower",
-      "primaryBitmapIdentifier" : "operation.593",
-      "primaryLabel" : "dBm",
+      "primaryAction" : "rfFreeSpacePathLoss",
+      "primaryBitmapIdentifier" : "operation.587",
+      "primaryLabel" : "FSL",
       "row" : 2,
       "w" : 7,
-      "yellowAction" : "rfCascadedIIP3",
-      "yellowBitmapIdentifier" : "operation.594",
-      "yellowLabel" : "IP3"
+      "yellowAction" : "rfVSWR",
+      "yellowBitmapIdentifier" : "operation.586",
+      "yellowLabel" : "SWR"
     },
     {
       "alphaLabel" : "J",
@@ -475,10 +472,10 @@
     },
     {
       "alphaLabel" : "",
-      "blueAction" : "constThermalRefT0",
-      "blueBitmapIdentifier" : "operation.603",
-      "blueLabel" : "T₀",
-      "blueLatex" : "T_0",
+      "blueAction" : "rfAntennaAperture",
+      "blueBitmapIdentifier" : "operation.766",
+      "blueLabel" : "Ae",
+      "blueLatex" : "A_e",
       "col" : 5,
       "cx" : 64.75,
       "cy" : 89.92500000000001,
@@ -610,8 +607,7 @@
       "row" : 4,
       "w" : 8.6,
       "yellowAction" : "rfRadarEquation",
-      "yellowBitmapIdentifier" : "operation.601",
-      "yellowLabel" : "RCS"
+      "yellowLabel" : "RDR"
     },
     {
       "alphaLabel" : "",
@@ -626,7 +622,7 @@
       "isShiftYellow" : true,
       "primaryAction" : "shiftYellow",
       "primaryBitmapIdentifier" : "operation.129",
-      "primaryLabel" : "f",
+      "primaryLabel" : "↰",
       "row" : 5,
       "w" : 8.6,
       "yellowLabel" : ""
@@ -741,7 +737,7 @@
       "isShiftYellow" : false,
       "primaryAction" : "shiftBlue",
       "primaryBitmapIdentifier" : "operation.130",
-      "primaryLabel" : "g",
+      "primaryLabel" : "↱",
       "row" : 6,
       "w" : 8.6,
       "yellowLabel" : ""
@@ -861,10 +857,8 @@
     },
     {
       "alphaLabel" : "Z",
-      "blueAction" : "rfThermalNoiseFloor",
-      "blueBitmapIdentifier" : "operation.609",
-      "blueLabel" : "Pₙ",
-      "blueLatex" : "P_n",
+      "blueAction" : "rfMinDetectableSig",
+      "blueLabel" : "MDS",
       "col" : 1,
       "cx" : 23.679,
       "cy" : 135.125,
@@ -918,9 +912,10 @@
       "isEnter" : false,
       "isShiftBlue" : false,
       "isShiftYellow" : false,
-      "primaryAction" : "cmplx",
-      "primaryBitmapIdentifier" : "operation.52",
-      "primaryLabel" : "CMPLX",
+      "primaryAction" : "parallel",
+      "primaryBitmapIdentifier" : "operation.142",
+      "primaryLabel" : "𝑥∥𝑦",
+      "primaryLatex" : "x\\mathbin{||}y",
       "row" : 7,
       "w" : 8.6,
       "yellowAction" : "rfWavelengthWhip",
@@ -1011,12 +1006,6 @@
       "r",
       "m",
       "b"
-    ],
-    "LNK" : [
-      "R",
-      "P",
-      "G",
-      "L"
     ],
     "MEM" : [
       "VARS",
