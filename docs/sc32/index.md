@@ -8,15 +8,15 @@ Welcome to the quick-start hub for your **StackCalc SC-32**. Every worked exampl
 
 ## Start Here (First 3 Minutes)
 
-1. **Assemble face down** on a soft cloth — every part slides lengthwise through the open top end:
+1. **Assemble face down** on a soft cloth — every part slides lengthwise through the open top end *(never mash or press down on the front keys to pull or seat the PCB)*:
    1. Chassis face down
    2. **Keypad print-in-place faceplate** *(install BEFORE the screen faceplate)*
    3. Upper screen faceplate
    4. TPU membrane
-   5. Insert a **CR2032 coin cell (not included, flat `+` side up)** into the PCB holder, then slide in the PCB
+   5. Insert a **CR2032 coin cell (not included, flat `+` side up)** into the PCB holder, then slide in the PCB face down
    6. Closed top cap (no battery holder)
-   7. **Keep the 4 packaging corners** — interlock them into your desk stand
-   8. Dock your calculator at 78°
+   7. **Modular stand + removable columns** — twist columns/caps to assemble; strut props an **11.6°** desk incline
+   8. Dock your calculator at **78°**
 2. **Press `C` to wake** the display.
 3. **Press **[↰]** + **[C]** (`?`):**
    - **Once (`HELP: TAP KEY`):** tap *any* key (or shift + key) to open its built-in help card on screen.
@@ -94,7 +94,7 @@ Before you sign for a loan, find the level monthly payment: $400,000 at 6% APR o
 
 | Keys | Display | What happens |
 |---|---|---|
-| **[f]** `TVM` | `0` | Open the TVM workspace. Softkeys: N, I%, PV, PMT, FV, END/BEG. |
+| **[↰]** `TVM` | `0` | Open the TVM workspace. Softkeys: N, I%, PV, PMT, FV, END/BEG. |
 | `360` **[N]** `0.5` **[I%]** | `0.5` | N = 360 months. I% = 0.5 per month (6% ÷ 12). |
 | `400000` **[PV]** | `400,000` | PV = 400000, the amount borrowed (FV stays 0). |
 | **[PMT]** | `-2,398.2021` | PMT solves: −2398.20. Negative means money you pay out each month. |
@@ -105,7 +105,7 @@ See what saving $200 a month for 10 years grows to at 6% a year (0.5% a month).
 
 | Keys | Display | What happens |
 |---|---|---|
-| **[f]** `TVM` `120` **[N]** `0.5` **[I%]** | `0.5` | TVM: N = 120 months, I% = 0.5 per month. |
+| **[↰]** `TVM` `120` **[N]** `0.5` **[I%]** | `0.5` | TVM: N = 120 months, I% = 0.5 per month. |
 | `200` `+/-` **[PMT]** | `-200` | PMT = −200: deposits are money you pay out, so they are negative. |
 | **[FV]** | `32,775.86936` | FV solves: about 32775.87 dollars at the end of year 10. |
 
@@ -125,7 +125,7 @@ A part went from $80 to $100. How big is the increase, as a percent of the old p
 | Keys | Display | What happens |
 |---|---|---|
 | `80` `ENTER` `100` | `100` | Old price 80 waits in Y, new price 100 is in X. |
-| **[g]** `%CHG` | `25` | %CHG: (new − old) ÷ old × 100 = 25 percent up. |
+| **[↱]** `%CHG` | `25` | %CHG: (new − old) ÷ old × 100 = 25 percent up. |
 
 ### Mean and standard deviation of lab readings
 
@@ -134,8 +134,8 @@ Four measurements: 10, 12, 14, 16. Get the average and the spread without a spre
 | Keys | Display | What happens |
 |---|---|---|
 | `10` `Σ+` `12` `Σ+` `14` `Σ+` `16` `Σ+` | `4` | Each Σ+ adds one reading; the display shows the count n (4 after the last). |
-| **[g]** `𝑥̄,𝑦̄` **[x̄]** | `13` | Open the mean menu and choose x̄: the average is 13. |
-| **[g]** `s,σ` **[sx]** | `2.5819888975` | Open the deviation menu and choose sx (sample standard deviation). |
+| **[↱]** `𝑥̄,𝑦̄` **[x̄]** | `13` | Open the mean menu and choose x̄: the average is 13. |
+| **[↱]** `s,σ` **[sx]** | `2.5819888975` | Open the deviation menu and choose sx (sample standard deviation). |
 
 ### Length of a diagonal (rectangular to polar)
 
@@ -144,7 +144,7 @@ A part is 3 cm over and 4 cm up. How long is the straight line to it?
 | Keys | Display | What happens |
 |---|---|---|
 | `3` `ENTER` `4` | `4` | The two legs are in Y and X. |
-| **[f]** `▸θ,r` | `5` | ▸θ,r: X shows the length r = 5 cm; Y holds the angle. |
+| **[↰]** `▸θ,r` | `5` | ▸θ,r: X shows the length r = 5 cm; Y holds the angle. |
 
 ### Complex reciprocal 1/(3 + 4i)
 
@@ -153,7 +153,7 @@ AC circuit work: find the admittance of an impedance of 3 + 4 ohms j.
 | Keys | Display | What happens |
 |---|---|---|
 | `3` `ENTER` `4` | `4` | A complex number is a pair: real part in Y (3), imaginary part in X (4). |
-| **[f]** `CMPLX` `𝑥⁻¹` | `-0.16` | CMPLX then 1/x: Y = 0.12 (real), X = −0.16 (imaginary), so 0.12 − 0.16i. |
+| **[↰]** `CMPLX` `𝑥⁻¹` | `-0.16` | CMPLX then 1/x: Y = 0.12 (real), X = −0.16 (imaginary), so 0.12 − 0.16i. |
 
 ### Show 255 in hex and binary
 
@@ -161,8 +161,8 @@ Reading a register or a colour value? Convert a decimal number to another base i
 
 | Keys | Display | What happens |
 |---|---|---|
-| `255` **[f]** `BASE` **[HEX]** | `FFh` | BASE then HEX: the display shows FFh (h marks hexadecimal). |
-| **[f]** `BASE` **[BIN]** | `11111111b` | BASE then BIN: the same value shown as eight 1s, 11111111b. |
+| `255` **[↰]** `BASE` **[HEX]** | `FFh` | BASE then HEX: the display shows FFh (h marks hexadecimal). |
+| **[↰]** `BASE` **[BIN]** | `11111111b` | BASE then BIN: the same value shown as eight 1s, 11111111b. |
 
 ## Complete Function Reference
 
@@ -356,9 +356,10 @@ Every reachable operation on the SC-32 keypad (93 functions), grouped by categor
 |---|---|---|---|
 | **[↰]** `TVM` | **TVM solver** | Opens N, I%, PV, PMT, FV, END/BEG; a softkey stores X or solves. | `TVM 10 N 0 I% 1000 PV PMT → -100` |
 
-## Companion App, Downloads & Support
+## Companion App, Firmware & Support
 
 - **iOS & Apple Watch App:** [Download StackCalc on the App Store ↗](https://apps.apple.com/app/id6801788040) — same RPN engine, softkeys, and tutorials in your pocket.
 - **Printable Reference Insert:** [Download SC-32 One-Sheet Insert (PDF)](../downloads/sc32_reference_sheet_letter.pdf)
+- **Firmware Updates (`.uf2`):** [How to Flash New V2 Firmware](../firmware.md) · [Firmware Directory on GitHub ↗](https://github.com/abagher2/stackcalc/tree/main/firmware)
 - **More Manuals & Downloads:** [Free PDF Downloads](../downloads.md)
 - **Need help or replacement parts?** [Support & Contact](../support.md)

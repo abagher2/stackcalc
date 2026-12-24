@@ -286,13 +286,13 @@ $$V_{\text{terminal}} = \frac{CF_{N+1}}{r - g} = \frac{CF_N (1 + g)}{r - g}$$
 
 where $r$ is the cost of capital and $g$ is the sustainable perpetual long-term growth rate (which must be strictly less than the macroeconomic GDP growth rate, $g < r$). Capital budgeting decisions integrate this terminal value discounted back to the present, ensuring that long-lived industrial assets are valued with complete intertemporal consistency.
 
-### Gross Margin ({{key:MGN}}), Markup on Cost, Breakeven ({{key:BEP}}), and Economic Order Quantity ({{key:EOQ}})
+### Gross Margin ({{key:WELC}}), Markup on Cost, Breakeven ({{key:BEP}}), and Economic Order Quantity ({{key:EOQ}})
 
 At the level of individual manufactured components, operational solvency depends upon unit economics.
 
 #### The Retail Bankruptcy Trap: Gross Margin vs. Markup on Cost
 One of the most frequent causes of commercial bankruptcy in manufacturing and distribution is confusing **Gross Margin** with **Markup on Cost**:
-- **Gross Margin ({{key:MGN}}):** The fraction of selling price retained after direct production costs:
+- **Gross Margin ({{key:WELC}}):** The fraction of selling price retained after direct production costs:
   $$\text{Margin} = \frac{\text{Price} - \text{Cost}}{\text{Price}} = 1 - \frac{\text{Cost}}{\text{Price}}$$
 - **Markup on Cost:** The percentage added on top of direct cost to establish the selling price, evaluated directly on the stack via `Cost {{key:ENTER}} Price {{key:Δ%}}` (or $(P - C)/C \times 100$):
   $$\text{Markup} = \frac{\text{Price} - \text{Cost}}{\text{Cost}} = \frac{\text{Price}}{\text{Cost}} - 1$$
@@ -419,7 +419,7 @@ On the **SC-95**, Time Value of Money schedules (accessed directly on Row 1 Col 
 | {{key:TVM}} | Solver Workspace | {{keycap:N}} {{keycap:I%}} {{keycap:PV}} {{keycap:PMT}} {{keycap:FV}} | $PV + PMT \left[\frac{1 - (1+i)^{-N}}{i}\right] + FV (1+i)^{-N} = 0$ |
 | **`{{key:sc95:BS}}`** | Option Pricing | — | Stock $S$, Strike $K$ | Black-Scholes $d_1, d_2$ parameters |
 | {{key:CF}} | Solver Workspace | Cash flow list: $CF_0, CF_1, \dots, CF_N$ • {{keycap:I%}} | $NPV = \sum CF_t (1+r)^{-t}$; solves $IRR$ where $NPV = 0$ |
-| {{key:MGN}} | Immediate Stack | Register $Y$: Price, Register $X$: Cost | Gross margin $\text{Margin} = (Y - X)/Y$ |
+| {{key:WELC}} | Immediate Stack | Register $Y$: Price, Register $X$: Cost | Gross margin $\text{Margin} = (Y - X)/Y$ |
 | {{key:BEP}} / {{key:EOQ}} | Immediate Stack | {{key:BEP}}: $Y=FC, X=P-VC$ • {{key:EOQ}}: $Z=D, Y=S, X=H$ | $\text{BEP} = Y/X$; $EOQ = \sqrt{2 \cdot Z \cdot Y / X}$ |
 
 ---
@@ -469,7 +469,7 @@ Moving to capital allocation, the CFO appraises the proposed robotic loading cel
 | 2 | `1` {{key:x⇄y}} {{key:-}} `0.10` {{key:÷}} | `3.79079` | `0.00000` | `0.00000` | `0.00000` | 5-year annuity factor $= 3.790787$ |
 | 3 | `32000` {{key:×}} | `121305.18` | `0.00000` | `0.00000` | `0.00000` | Present value of savings $= \$121{,}305.18$ |
 | 4 | `120000` {{key:-}} | `1305.18` | `0.00000` | `0.00000` | `0.00000` | Net Present Value $NPV = \mathbf{+\$1{,}305.18}$ (Accept project) |
-| 5 | `85` {{key:ENTER}} `37` {{key:MGN}} | `0.5647` | `0.0000` | `0.0000` | `0.0000` | Valve Gross Margin $= \mathbf{56.47\%}$ |
+| 5 | `85` {{key:ENTER}} `37` {{key:WELC}} | `0.5647` | `0.0000` | `0.0000` | `0.0000` | Valve Gross Margin $= \mathbf{56.47\%}$ |
 | 6 | `37` {{key:ENTER}} `85` {{key:Δ%}} | `129.7297` | `0.0000` | `0.0000` | `0.0000` | Valve Markup on Cost $= \mathbf{129.73\%}$ |
 | 7 | `48000` {{key:ENTER}} `48` {{key:÷}} | `1000.0000` | `0.0000` | `0.0000` | `0.0000` | Breakeven Volume $\text{BEP} = 48000 / 48 = \mathbf{1{,}000\text{ units}}$ |
 | 8 | `2` {{key:ENTER}} `12000` {{key:×}} `150` {{key:×}} | `3600000.00` | `0.0000` | `0.0000` | `0.0000` | EOQ numerator: $2 \times 12000 \times 150 = 3{,}600{,}000$ |
@@ -496,7 +496,7 @@ Consider a multi-year manufacturing division turnaround audited by CFO Elena Van
 2. **The Inflationary COGS Surge:** Concurrently, COGS grew from $\$15.20\text{M}$ to $\$28.50\text{M}$:
    $$\text{CAGR}_{\text{COGS}} = \left( \frac{\$28.50\text{M}}{\$15.20\text{M}} \right)^{1/3} - 1 = (1.87500)^{0.33333} - 1 = \mathbf{23.31\%/\text{year}}$$
    Because unit manufacturing costs compounded at $23.31\%$ while top-line revenue compounded at only $19.49\%$, the division experienced severe margin compression.
-3. **Gross Margin Compression Audit ({{key:sc95:MGN}}):**
+3. **Gross Margin Compression Audit ({{key:sc95:WELC}}):**
    - Year 0 Gross Margin: $\text{MGN}_0 = \frac{24.50 - 15.20}{24.50} \times 100 = \mathbf{37.96\%}$.
    - Year 3 Gross Margin: $\text{MGN}_3 = \frac{41.80 - 28.50}{41.80} \times 100 = \mathbf{31.82\%}$.
    - Gross margin compressed by $\Delta = 37.96\% - 31.82\% = \mathbf{-6.14\%\text{ points}}$.
@@ -522,13 +522,13 @@ Consider a multi-year manufacturing division turnaround audited by CFO Elena Van
 
 In financial negotiation and lease structuring, executives frequently need to solve multi-variable credit contracts backward—determining the maximum loan size supported by a fixed operating cash flow, or finding the hurdle rate where a project breaks even. Opening the {{key:CF}} Solver Workspace ({{key:C}} {{key:CF}}) solves forward for Net Present Value and backward for Internal Rate of Return:
 
-| Keystroke | Solver Display / Register X | What Happens in the {{key:CF}} and {{key:MGN}} Workspaces |
+| Keystroke | Solver Display / Register X | What Happens in the {{key:CF}} and {{key:WELC}} Workspaces |
 | :--- | :---: | :--- |
 | {{key:C}} {{key:CF}} | `NPV: V = C×(1-(1+R)⁻ᴺ)/R - I` | Open the {{key:CF}} Solver Workspace with softkeys {{keycap:V}}, {{keycap:C}}, {{keycap:R}}, {{keycap:N}}, {{keycap:I}} |
 | `42000` {{keycap:C}} `10` {{keycap:R}} `4` {{keycap:N}} `120000` {{keycap:I}} {{key:SOLVE}} {{keycap:V}} | **$13{,}134.3515$** | Solve forward for Net Present Value $V = \mathbf{+\$13{,}134.35}$ at $R = 10.0\%$ hurdle rate |
 | `0` {{keycap:V}} {{key:SOLVE}} {{keycap:R}} | **$14.9631$** | Store break-even $V = 0$ and solve backward via root-finding for $\text{IRR} = \mathbf{14.9631\%/\text{yr}}$ |
 | `10` {{keycap:R}} {{key:SOLVE}} {{keycap:C}} | **$37{,}856.4965$** | Restore $R = 10.0\%$ and solve backward for break-even annual savings $C = \mathbf{\$37{,}856.50/\text{yr}}$ |
-| `72` {{key:ENTER}} `120` {{key:MGN}} | **$40.0000$** | Compute valve Gross Margin $\text{MGN}_{\%} = (120 - 72)/120 = \mathbf{40.00\%}$ (opens {{key:MGN}} workspace) |
+| `72` {{key:ENTER}} `120` {{key:-}} {{key:+/-}} `120` {{key:÷}} `100` {{key:×}} | **$40.0000$** | Compute valve Gross Margin $\text{MGN}_{\%} = (120 - 72)/120 = \mathbf{40.00\%}$ (use {{key:WELC}} for Welch–Satterthwaite $df$) |
 | `72` {{key:ENTER}} `120` {{key:Δ%}} | **$66.6667$** | Compute valve Markup on Cost via percent change: $(120 - 72)/72 = \mathbf{66.67\%}$ |
 
 The **SC-95** integrates dedicated Bidirectional Equation Solver Workspaces:

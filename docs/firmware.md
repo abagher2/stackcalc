@@ -1,60 +1,56 @@
-# Embedded Swift firmware
+---
+title: Firmware & UF2 Updates
+description: How to download StackCalc V2 firmware binaries (.uf2) and flash your calculator over USB-C.
+---
 
-StackCalc's firmware source targets the **Raspberry Pi Pico 2 / RP2350** using Embedded Swift and a C hardware layer. It shares calculator logic and the bitmap interface with `RPNCore`.
+# StackCalc Firmware & UF2 Updates
 
-The pictured physical calculator is an **unpowered mechanical prototype**. Board fabrication and integration are still in progress. The architecture below describes the current source, not measured performance of an assembled product. The public mechanical download does not include firmware source or a flashable release.
+A single unified firmware binary (**`WatchCalcFirmware_RP2350.uf2`**) supports **all StackCalc Hardware V2 models** (`SC-32`, `SC-6`, and the 9 domain models) — switch models anytime with **`↰` + `MODES`**.
 
-## Architecture
+> **Note:** Legacy V1 firmware is deprecated. Only V2 firmware is actively published and supported.
 
-| Source component | Responsibility |
-| --- | --- |
-| `Main.swift` | Calculator event loop, input dispatch, display updates and continuous memory |
-| `hardware_wrapper.c` / `BridgingHeader.h` | Pico SDK boundary for GPIO, SPI, time and flash |
-| `RPNCore` | Shared calculator operations, key mapping, bitmap rendering and tutorials |
-| `CMakeLists.txt` | Embedded build configuration; excludes app-only plotting |
-| `Simulator/` | Browser display and transport around the emulated firmware image |
+---
 
-The physical design uses the current **37-key layout**. Source sharing supports consistent behavior, but cross-platform parity must be checked with matching operations and state; it is not a blanket bit-for-bit guarantee for every feature.
+## 1. Download the Firmware Binary (`.uf2`)
 
-## Display and input
+Prebuilt `.uf2` binaries are published in the `firmware/` directory of our GitHub repository:
 
-The logical display is **132×65 pixels**, with **1,188 bytes** arranged as nine pages of 132 columns. The final page has one visible row. The hardware wrapper currently configures **8 MHz SPI** and sends each page with blocking writes. It does not implement the previously described DMA or establish a tear-free display claim. Module/controller identity and physical edge visibility still need checking against the installed specimen and BOM.
+- **Firmware Directory on GitHub:** [`github.com/abagher2/stackcalc/tree/main/firmware` ↗](https://github.com/abagher2/stackcalc/tree/main/firmware)
+- **Direct `.uf2` Download:** [`WatchCalcFirmware_RP2350.uf2` ↗](https://github.com/abagher2/stackcalc/raw/main/firmware/WatchCalcFirmware_RP2350.uf2)
 
-The GPIO scanner samples the matrix; the Swift loop debounces changed input before dispatching the corresponding operation. The active loop uses a 10 ms sleep interval. In the source's sleeping state, the LCD output is disabled, scanning is restricted to **C/ON**, and the loop uses a 100 ms interval. Other keys do not wake that state. These source intervals are not measured touch-to-display latency or battery-life results.
+---
 
-## Continuous memory
+## 2. Put Your Calculator into UF2 Bootloader Mode (`RP2350`)
 
-The flash implementation alternates between two slots, each eight flash sectors, at the end of flash. It validates payloads with an **FNV-1a checksum** and selects the newer valid sequence. It also includes migration from the older, smaller slot layout.
+Use **either** method below to mount the **`RP2350`** USB drive on your computer:
 
-This replaces the earlier description of two 4 KB sectors and CRC32. Power-loss recovery, flash endurance and retention must be evaluated on the matching board. The firmware uses allocated buffers and Swift collections; **zero heap allocation is not a current claim**.
+### Option A: USB Bridge Command *(No Disassembly Required)*
 
-## Build and inspection
+1. Turn the calculator **ON** by pressing **`C`**.
+2. Press and hold **`C` + `F1`** *(the leftmost top softkey directly under the LCD)* to activate USB Bridge mode (15-second host attach window).
+3. Plug a **USB-C data cable** *(not a charge-only cable)* between the calculator and your computer.
+4. Trigger the UF2 bootloader over USB serial:
+   - **macOS:** `echo BOOTSEL > /dev/cu.usbmodem*`
+   - **Linux:** `echo BOOTSEL > /dev/ttyACM0`
+   - **Any OS with `picotool`:** `picotool reboot -f -u`
 
-These commands are for a source checkout with the configured Embedded Swift toolchain, Pico SDK, ARM compiler, CMake and Ninja. The current local Pico SDK checkout is based on 2.3.0. The build script accepts `WATCHCALC_SWIFT_TOOLCHAIN` for an external Swift toolchain and otherwise uses `Firmware/toolchains/swift`.
+### Option B: Physical `BOOT` Button *(Works Even If Firmware Won't Boot)*
 
-Run from the repository root:
+1. Place the calculator **face down** on a soft cloth. Slide off the top cap and gently slide out the PCB **face down**.
+   > **Important:** **Never mash or press down on the front keys** to pull or seat the PCB — pressing keys dents the tactile domes.
+2. Remove the CR2032 coin cell if preferred.
+3. **Hold down the rear `BOOT` tactile button** on the PCB while plugging in a **USB-C data cable** to your computer, then release the button.
 
-```sh
-# Hardware UF2
-Firmware/compile_firmware.sh hardware
+---
 
-# Instrumented hardware build
-Firmware/compile_firmware.sh profile
+## 3. Flash the `.uf2` File
 
-# Firmware image for the localhost emulator
-Firmware/compile_firmware.sh emulator
-node Firmware/Simulator/server.js
+1. Confirm a USB drive named **`RP2350`** appears on your computer (Finder, File Explorer, or `/media`).
+2. **Drag and drop** (or copy) `WatchCalcFirmware_RP2350.uf2` onto the **`RP2350`** drive:
+   - **macOS:** `cp -X WatchCalcFirmware_RP2350.uf2 /Volumes/RP2350/`
+   - **Linux:** `cp WatchCalcFirmware_RP2350.uf2 /media/$USER/RP2350/`
+   - **Windows:** Drag `WatchCalcFirmware_RP2350.uf2` onto the `RP2350` drive in File Explorer.
+3. As soon as the copy finishes, the **`RP2350`** drive unmounts and your calculator automatically reboots into the new firmware.
+4. Unplug the USB-C cable, re-insert the CR2032 coin cell (**flat `+` side up**) if removed, slide the PCB back into the chassis **face down**, and snap on the top cap.
 
-# ELF sizing and optional live hardware counters
-python3 Firmware/profile_power_memory.py
-```
-
-Each build replaces `Firmware/build`; run the variants sequentially. The hardware output is `Firmware/build/WatchCalcFirmware.uf2`, copied to `Hardware/output/WatchCalc32_Manufacturing/Firmware_Files/WatchCalcFirmware_RP2350.uf2`. The profile variant uses the `_Profile.uf2` suffix in that export directory. An emulator build is for the simulator, not for flashing a board.
-
-## Physical verification still required
-
-A powered board is needed to verify cold startup, input-to-display timing, display edges, memory recovery, current consumption and battery life. The previous sub-15 ms boot, sub-two-second flashing and multi-month battery statements were not qualified measurements and are withdrawn.
-
-When a board-specific firmware release is available, its instructions must identify the board revision, matching UF2, USB/BOOTSEL access and recovery procedure. Do not infer those details from the mechanical prototype photos.
-
-See the [hardware build and capability reference](hardware.md) for the current mechanical kit and its qualification limits.
+> **Continuous Memory:** Standard `.uf2` updates preserve your saved stack, registers, and equations. To factory-reset memory at any time, press **`↰` + `C` (`CLEAR`)** → **`CLALL`**.

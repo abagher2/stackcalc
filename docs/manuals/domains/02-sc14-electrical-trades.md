@@ -370,7 +370,7 @@ On Pier 14's crane rated at apparent power $S = 75.0\text{ kVA}$ and lagging pow
 
 ### Three-Phase Wye Phasor Geometry and Motor Full-Load Current
 
-Expressing three-phase apparent power $S_{\text{kVA}}$ in kilovolt-amperes ({{key:kVA}}) to solve for per-phase line current $I_L$, or converting rated mechanical output horsepower $\text{HP}$ ($1\text{ HP} = 746\text{ W}$) and fractional efficiency $\eta \in (0, 1]$ into three-phase motor **Full-Load Amps** $I_{\text{FLA}}$ ({{key:FLA}}), gives:
+Expressing three-phase apparent power $S_{\text{kVA}}$ in kilovolt-amperes ({{key:SLIP}}) to solve for per-phase line current $I_L$, or converting rated mechanical output horsepower $\text{HP}$ ($1\text{ HP} = 746\text{ W}$) and fractional efficiency $\eta \in (0, 1]$ into three-phase motor **Full-Load Amps** $I_{\text{FLA}}$ ({{key:FLA}}), gives:
 
 **Eq. 4.6 — Three-Phase Motor Full-Load Current**
 $$I_{\text{FLA}} = \frac{\text{HP} \times 746}{\sqrt{3} \cdot V_{LL} \cdot \eta}$$
@@ -388,18 +388,18 @@ On the **SC-14**, wire tables, voltage drop, power triangles, and motor calculat
 | **`{{key:AWG}}`** | NEC Table 8 Wire Properties & Solver | — | AWG size (e.g. `10`, `1/0`) | Material / Volts | Recalls $C_{\text{mil}}$, $\Omega/\text{kft}$, and ampacity; {{key:AWG}} workspace (`{{keycap:D}}`, `{{keycap:R}}`, `{{keycap:L}}`, `{{keycap:I}}`, `{{keycap:G}}`) |
 | **`{{key:AWG}}`** | 3-Phase / 1-Phase Voltage Drop | Run $L\ (\text{ft})$ | Current $I\ (\text{A})$ | Wire AWG / $\Omega/\text{kft}$ | Returns % drop in $X$, $V_{\text{drop}}$ in $Y$, delivered $V_{\text{load}}$ in $Z$ |
 | **`{{key:PF}}`** | Power Factor & Power Triangle | Apparent $S\ (\text{kVA})$ | Real $P\ (\text{kW})$ | $\text{PF} = \cos\phi$ | $P = S\cos\phi,\; Q = \sqrt{S^2-P^2}$; {{key:PF}} workspace (`{{keycap:P}}`, `{{keycap:V}}`, `{{keycap:I}}`, `{{keycap:F}}`) |
-| **`{{key:kVA}}`** | 3-Phase Apparent Power Solver | — | Line Volts $V_{LL}$ | Line Current $I_L$ | $S = \sqrt{3} V_{LL} I_L / 1000$; {{key:kVA}} workspace (`{{keycap:S}}`, `{{keycap:V}}`, `{{keycap:I}}`) |
+| **`{{key:SLIP}}`** | 3-Phase Apparent Power Solver | — | Line Volts $V_{LL}$ | Line Current $I_L$ | $S = \sqrt{3} V_{LL} I_L / 1000$; {{key:SLIP}} workspace (`{{keycap:S}}`, `{{keycap:V}}`, `{{keycap:I}}`) |
 | **`{{key:FLA}}`** | Motor Full-Load Amps & Solver | Horsepower $\text{HP}$ | Line Volts $V_{LL}$ | Efficiency $\eta$ | $I_{\text{FLA}} = (\text{HP} \times 746)/(\sqrt{3} V_{LL} \eta)$; {{key:FLA}} workspace (`{{keycap:I}}`, `{{keycap:P}}`, `{{keycap:V}}`, `{{keycap:E}}`) |
 | **`{{key:sc14:XL}}`** / **`{{key:sc14:XC}}`** | AC Reactance ($X_L, X_C$) | — | Frequency $f\ (\text{Hz})$ | Inductance $L$ / Capacitance $C$ | $X_L = 2\pi f L,\; X_C = 1 / (2\pi f C)$ |
-| **`{{key:Ω}}`** | Ohm's Law Power & Impedance | — | Voltage $V$ | Current $I$ | $P = V \times I$; {{key:Ω}} workspace (`{{keycap:P}}`, `{{keycap:V}}`, `{{keycap:I}}`) |
+| **`{{key:DEW}}`** | Ohm's Law Power & Impedance | — | Voltage $V$ | Current $I$ | $P = V \times I$; {{key:DEW}} workspace (`{{keycap:P}}`, `{{keycap:V}}`, `{{keycap:I}}`) |
 
 ### Evaluating Feeder Current, NEC Table 8 Resistance, and Line Voltage Drop on the Stack
 
-To diagnose Pier 14's $75\text{ kVA}$, $480\text{ V}$ crane feeder across $L = 450\text{ ft}$ of #2 AWG copper, the engineer first computes the three-phase line current $I_L \approx \mathbf{90.2110\text{ A}}$ via `75` {{key:ENTER}} `480` {{key:kVA}}, evaluates the 1-phase copper voltage drop across $L = 450\text{ ft}$ of #2 AWG ($R_{1000} = 0.194\ \Omega/\text{kft}$) via `450` {{key:ENTER}} `2` {{key:AWG}} ($\mathbf{15.7508\text{ V}}$), and scales by $\sqrt{3}/2$ to obtain the balanced three-phase voltage drop $V_{\text{drop},3\phi} \approx \mathbf{13.6406\text{ V}}$:
+To diagnose Pier 14's $75\text{ kVA}$, $480\text{ V}$ crane feeder across $L = 450\text{ ft}$ of #2 AWG copper, the engineer first computes the three-phase line current $I_L \approx \mathbf{90.2110\text{ A}}$ via `75000` {{key:ENTER}} `3` {{key:√x}} `480` {{key:×}} {{key:÷}}, evaluates the 1-phase copper voltage drop across $L = 450\text{ ft}$ of #2 AWG ($R_{1000} = 0.194\ \Omega/\text{kft}$) via `450` {{key:ENTER}} `2` {{key:AWG}} ($\mathbf{15.7508\text{ V}}$), and scales by $\sqrt{3}/2$ to obtain the balanced three-phase voltage drop $V_{\text{drop},3\phi} \approx \mathbf{13.6406\text{ V}}$:
 
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| `75` {{key:ENTER}} `480` {{key:kVA}} | $0$ | $0$ | $0$ | $90.2110$ | Compute 3-phase crane current $I_L = 75{,}000 / (\sqrt{3} \times 480) \approx 90.211\text{ A}$ |
+| `75000` {{key:ENTER}} `3` {{key:√x}} `480` {{key:×}} {{key:÷}} | $0$ | $0$ | $0$ | $90.2110$ | Compute 3-phase crane current $I_L = 75{,}000 / (\sqrt{3} \times 480) \approx 90.211\text{ A}$ |
 | `450` {{key:ENTER}} `2` {{key:AWG}} | $0$ | $0$ | $0$ | $15.7508$ | Compute 1-phase `#2 AWG` copper drop $2 \times 450 \times 90.211 \times 0.194 / 1000 \approx 15.75\text{ V}$ |
 | `3` {{key:√x}} {{key:×}} `2` {{key:÷}} | $0$ | $0$ | $0$ | **$13.6406$** | Scale by $\sqrt{3}/2$ to obtain 3-phase drop $V_{\text{drop},3\phi} \approx 13.64\text{ V}$ ($2.84\%$ of $480\text{ V}$) |
 
@@ -674,7 +674,7 @@ To clear the boiler-room I-beam drop of $O = 8.0\text{ in.}$ with standard $\the
 
 ### Compound Rolling Offsets Across Horizontal and Vertical Planes
 
-When a raceway must simultaneously clear a vertical beam flange drop ($O$) and step sideways around a vertical piping riser ($R$), the conduit executes a **Compound Rolling Offset** ({{key:FIT}}). The true spatial displacement is the 3D hypotenuse combining the vertical rise and horizontal roll:
+When a raceway must simultaneously clear a vertical beam flange drop ($O$) and step sideways around a vertical piping riser ($R$), the conduit executes a **Compound Rolling Offset** ({{key:HEAD}}). The true spatial displacement is the 3D hypotenuse combining the vertical rise and horizontal roll:
 
 ![Compound rolling offset geometry resolving perpendicular roll and offset components into true spatial hypotenuse travel.](../assets/diagrams/domains/diagram_ch02_rolling_offset.png)
 
@@ -683,7 +683,7 @@ $$T_{\text{roll}} = \frac{\sqrt{R^2 + O^2}}{\sin(\theta)} = \sqrt{R^2 + O^2} \cd
 
 In this compound layout, $R$ is the horizontal roll displacement, $O$ is the vertical elevation offset, $\sqrt{R^2 + O^2}$ is the true transverse displacement, $\theta$ is the bend angle, and $T_{\text{roll}}$ is the spatial distance between the two bend marks on the conduit.
 
-When the boiler-room conduit bank must drop $O = 6.0\text{ in.}$ vertically and roll $R = 8.0\text{ in.}$ horizontally to clear a diagonal steam brace using $\theta = 45^\circ$ bends, the true transverse offset is $\sqrt{6.0^2 + 8.0^2} = \sqrt{36 + 64} = 10.0\text{ in.}$, and pressing {{key:FIT}} evaluates spatial travel as $T_{\text{roll}} = 10.0 \csc(45^\circ) = 10.0 \times 1.4142 = \mathbf{14.14\text{ in.}}$ ($14\text{-}1/8\text{ in.}$).
+When the boiler-room conduit bank must drop $O = 6.0\text{ in.}$ vertically and roll $R = 8.0\text{ in.}$ horizontally to clear a diagonal steam brace using $\theta = 45^\circ$ bends, the true transverse offset is $\sqrt{6.0^2 + 8.0^2} = \sqrt{36 + 64} = 10.0\text{ in.}$, and pressing {{key:HEAD}} evaluates spatial travel as $T_{\text{roll}} = 10.0 \csc(45^\circ) = 10.0 \times 1.4142 = \mathbf{14.14\text{ in.}}$ ($14\text{-}1/8\text{ in.}$).
 
 ---
 
@@ -808,25 +808,25 @@ Sizing pull boxes properly ensures that heavy conductors can be looped and fed i
 
 ## Laying Out the Boiler-Room Conduit Bank on the Stack and {{key:OFS}} Solver
 
-On the **SC-14**, conduit offset and saddle calculations operate both as immediate RPN stack functions and as interactive Equation Solver workspaces ({{key:OFS}} and {{key:FIT}}):
+On the **SC-14**, conduit offset and saddle calculations operate both as immediate RPN stack functions and as interactive Equation Solver workspaces ({{key:OFS}} and {{key:HEAD}}):
 
 | Button | Operation | Register Z | Register Y | Register X | Governing Expression |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **`{{key:OFS}}`** | Conduit Offset Travel, Shrink & Solver | — | Offset Depth $O\ (\text{in.})$ | Bend Angle $\theta^\circ$ | $Y' = T = O\csc\theta,\; X' = S = O\tan(\theta/2)$; {{key:OFS}} (`{{keycap:T}}`, `{{keycap:O}}`, `{{keycap:A}}`) |
-| **`{{key:FIT}}`** | Rolling Offset Travel & Solver | — | Roll $R\ (\text{in.})$ | Offset $O\ (\text{in.})$ | $X' = \sqrt{R^2+O^2}$; {{key:FIT}} workspace (`{{keycap:T}}`, `{{keycap:R}}`, `{{keycap:O}}`) |
+| **`{{key:HEAD}}`** | Rolling Offset Travel & Solver | — | Roll $R\ (\text{in.})$ | Offset $O\ (\text{in.})$ | $X' = \sqrt{R^2+O^2}$; {{key:HEAD}} workspace (`{{keycap:T}}`, `{{keycap:R}}`, `{{keycap:O}}`) |
 | **`{{key:BC}}`** | Bolt Circle & Hole Chord Spacing | — | Bolt Circle Diam $D$ | Hole Count $N$ | $C = D\sin(180^\circ/N)$; {{key:BC}} workspace (`{{keycap:C}}`, `{{keycap:D}}`, `{{keycap:N}}`) |
 | **`{{key:f-i}}`** | Architectural Foot-Inch-Fraction Parser | — | Feet $F$ | Inches $I$ (or packed) | $L = F + (I + N/D)/12$ |
 
 ### Computing Offset Travel, Shrinkage Marks, and Rolling Offsets on the Stack
 
-To lay out the $O = 6.0\text{ in.}$ I-beam offset at $\theta = 30^\circ$ ($48.0\text{ in.}$ from the splitter trough) and the subsequent $6.0\text{ in.} \times 8.0\text{ in.}$ rolling offset into the MCC at $30^\circ$, the electrician evaluates `6` {{key:ENTER}} `30` {{key:OFS}} ($T = \mathbf{12.00\text{ in.}}$), adds the $1/4\text{ in/in}$ shrinkage ($6 \times 0.25 = 1.50\text{ in.}$) to $48.0\text{ in.}$ to place the two bend marks at $\mathbf{49.50\text{ in.}}$ and $\mathbf{37.50\text{ in.}}$, and uses {{key:FIT}} followed by {{key:OFS}} to compute the rolling offset travel $T_{\text{roll}} = \mathbf{20.00\text{ in.}}$:
+To lay out the $O = 6.0\text{ in.}$ I-beam offset at $\theta = 30^\circ$ ($48.0\text{ in.}$ from the splitter trough) and the subsequent $6.0\text{ in.} \times 8.0\text{ in.}$ rolling offset into the MCC at $30^\circ$, the electrician evaluates `6` {{key:ENTER}} `30` {{key:OFS}} ($T = \mathbf{12.00\text{ in.}}$), adds the $1/4\text{ in/in}$ shrinkage ($6 \times 0.25 = 1.50\text{ in.}$) to $48.0\text{ in.}$ to place the two bend marks at $\mathbf{49.50\text{ in.}}$ and $\mathbf{37.50\text{ in.}}$, and uses {{key:HEAD}} followed by {{key:OFS}} to compute the rolling offset travel $T_{\text{roll}} = \mathbf{20.00\text{ in.}}$:
 
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `6` {{key:ENTER}} `30` {{key:OFS}} {{key:C}} | $0$ | $0$ | $0$ | $12$ | Compute $30^\circ$ I-beam offset travel $T = 6 / \sin(30^\circ) = 12.00\text{ in.}$ |
 | `48` {{key:ENTER}} `6` {{key:ENTER}} `0.25` {{key:×}} {{key:+}} | $12$ | $12$ | $12$ | $49.5$ | Add shrinkage $S = 1.50\text{ in.}$ to $48.0\text{ in.}$ for Mark 2 at $49.50\text{ in.}$ |
 | {{key:x⇄y}} {{key:-}} | $12$ | $12$ | $12$ | $37.5$ | Subtract travel $T = 12.00\text{ in.}$ to locate Mark 1 at $37.50\text{ in.}$ |
-| `6` {{key:ENTER}} `8` {{key:FIT}} `30` {{key:OFS}} {{key:C}} | $12$ | $12$ | $37.5$ | **$20$** | Compute true rolling offset $O_{\text{true}} = 10\text{ in.}$ ({{key:FIT}}) and $30^\circ$ travel $T_{\text{roll}} = 20.00\text{ in.}$ |
+| `6 {{key:x²}} 8 {{key:x²}} {{key:+}} {{key:√x}} 30 {{key:OFS}} {{key:C}}` | $12$ | $12$ | $37.5$ | **$20$** | Compute true rolling offset $O_{\text{true}} = \sqrt{6^2+8^2} = 10\text{ in.}$ and $30^\circ$ travel $T_{\text{roll}} = 20.00\text{ in.}$ |
 
 To evaluate the saddle bend clearances over a $4\text{-in.}$ steam conduit using $22.5^\circ$ bends ($T = 4 / \sin(22.5^\circ) \approx \mathbf{10.45\text{ in.}}$), compute total conductor area for twelve #10 AWG THHN wires ($12 \times 0.0211 = 0.2532\text{ in}^2$), and confirm raceway fill inside $1\text{-in.}$ EMT ($0.2532 / 0.864 \approx \mathbf{29.31\%} \le 40\%$):
 
@@ -1075,7 +1075,7 @@ For a coolant valve with flow coefficient $C_v = 30.0$ operating across a pressu
 
 ### Noise-Immune Four-to-Twenty Milliampere Loops and Platinum RTDs
 
-Analog process sensors monitor temperature, pressure, flow, and level by converting physical variables into a standard direct-current signal spanning $4.00\text{ mA}$ ($0\%$ span, live zero) to $20.00\text{ mA}$ ($100\%$ span) ({{key:mA}}):
+Analog process sensors monitor temperature, pressure, flow, and level by converting physical variables into a standard direct-current signal spanning $4.00\text{ mA}$ ($0\%$ span, live zero) to $20.00\text{ mA}$ ($100\%$ span) ({{key:DP%}}):
 
 **Eq. 6.4 — Four-to-Twenty Milliampere Current Scaling**
 $$I_{\text{mA}} = 4.00 + 16.00 \cdot \left(\frac{P - P_{\min}}{P_{\max} - P_{\min}}\right)$$
@@ -1205,14 +1205,14 @@ To suppress water hammer, Sarah installs a **nitrogen-precharged bladder hydraul
 
 ## Dialing In the Milling Fixture and Fluid Loop on the Stack and Solver Workspaces
 
-On the **SC-14**, machining, fluid, and process operators work as immediate RPN stack functions and interactive Equation Solver workspaces ({{key:SFM}}, {{key:BC}}, {{key:Cᵥ}}, and {{key:mA}}):
+On the **SC-14**, machining, fluid, and process operators work as immediate RPN stack functions and interactive Equation Solver workspaces ({{key:SFM}}, {{key:BC}}, {{key:Cᵥ}}, and {{key:DP%}}):
 
 | Button | Operation | Register Z | Register Y | Register X | Governing Expression |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **`{{key:SFM}}`** | Spindle Speed & Feed Rate Solver | Flutes $Z$ | Surface Speed $\text{SFM}$ | Tool Diameter $D\ (\text{in.})$ | $N = 3.82\cdot\text{SFM}/D$; {{key:SFM}} (`{{keycap:N}}`, `{{keycap:S}}`, `{{keycap:D}}`) |
 | **`{{key:BC}}`** | Bolt Circle Chord Spacing | — | Pitch Diameter $D$ | Hole Count $N$ | $C = D\sin(180^\circ/N)$; {{key:BC}} workspace (`{{keycap:C}}`, `{{keycap:D}}`, `{{keycap:N}}`) |
 | **`{{key:Cᵥ}}`** | Control Valve Flow Solver | Specific Gravity $G$ | Valve Coeff $C_v$ | Pressure Drop $\Delta P$ | $Q = C_v\sqrt{\Delta P/G}$; {{key:Cᵥ}} workspace (`{{keycap:Q}}`, `{{keycap:C}}`, `{{keycap:P}}`, `{{keycap:G}}`) |
-| **`{{key:mA}}`** | 4–20 mA Process Signal Scaler | — | Span Max $P_{\max}$ | Span Min $P_{\min}$ / $\%$ | Scales $[0\%, 100\%] \leftrightarrow [4.00, 20.00]\text{ mA}$ |
+| **`{{key:DP%}}`** | 4–20 mA Process Signal Scaler | — | Span Max $P_{\max}$ | Span Min $P_{\min}$ / $\%$ | Scales $[0\%, 100\%] \leftrightarrow [4.00, 20.00]\text{ mA}$ |
 | **`{{key:RTD}}`** | Pt100 Temperature Sensor Lookup | — | — | Temp $T\ (^\circ\text{C})$ | $R(T) = 100(1 + 0.00385 T)$ |
 
 ### Solving Spindle Speed, Tap Drill, and Bolt Circle Chords on the Stack
@@ -1250,7 +1250,7 @@ The hydraulic clamping pressure and shop cooling loop monitoring proceed on the 
 
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| `1875 {{key:ENTER}} 3000 {{key:÷}} 100 {{key:×}} {{key:mA}}` | $0$ | $0$ | $0$ | $14$ | Convert $62.5\%$ pressure span to loop current $I_{\text{mA}} = 14.00\text{ mA}$ |
+| `1875 {{key:ENTER}} 3000 {{key:÷}} 16 {{key:×}} 4 {{key:+}}` | $0$ | $0$ | $0$ | $14$ | Convert $62.5\%$ pressure span to loop current $I_{\text{mA}} = 14.00\text{ mA}$ |
 | `150 {{key:RTD}}` | $0$ | $0$ | $14$ | $157.75$ | Compute $\text{Pt100}$ RTD resistance at $150^\circ\text{C}$ ($R = 157.75\ \Omega$) |
 | `30 {{key:ENTER}} 9 {{key:Cᵥ}}` | $14$ | $14$ | $157.75$ | $90$ | Compute coolant valve flow $Q = 30\sqrt{9} = 90.00\text{ GPM}$ |
 | `88 {{key:×}} 3960 {{key:÷}}` | $14$ | $14$ | $157.75$ | **$2$** | Compute pump hydraulic horsepower $P = (90 \times 88)/3960 = 2.00\text{ HP}$ |

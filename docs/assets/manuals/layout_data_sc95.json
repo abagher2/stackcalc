@@ -621,10 +621,8 @@
       "primaryLabel" : "÷",
       "row" : 4,
       "w" : 8.6,
-      "yellowAction" : "factorial",
-      "yellowBitmapIdentifier" : "operation.35",
-      "yellowLabel" : "𝑥!",
-      "yellowLatex" : "x!"
+      "yellowAction" : "statWelchDF",
+      "yellowLabel" : "WELC"
     },
     {
       "alphaLabel" : "",
@@ -639,7 +637,7 @@
       "isShiftYellow" : true,
       "primaryAction" : "shiftYellow",
       "primaryBitmapIdentifier" : "operation.129",
-      "primaryLabel" : "f",
+      "primaryLabel" : "↰",
       "row" : 5,
       "w" : 8.6,
       "yellowLabel" : ""
@@ -662,9 +660,8 @@
       "primaryLabel" : "4",
       "row" : 5,
       "w" : 8.6,
-      "yellowAction" : "toAnnualizedYr",
-      "yellowLabel" : "▸YR",
-      "yellowSuffix" : "YR"
+      "yellowAction" : "finDayCountAct360",
+      "yellowLabel" : "ACT"
     },
     {
       "alphaLabel" : "U",
@@ -691,9 +688,10 @@
     },
     {
       "alphaLabel" : "V",
-      "blueAction" : "finCAGRAnnualized",
-      "blueBitmapIdentifier" : "operation.691",
-      "blueLabel" : "CAGR",
+      "blueAction" : "nCr",
+      "blueBitmapIdentifier" : "operation.136",
+      "blueLabel" : "nCr",
+      "blueLatex" : "{}_nC_r",
       "col" : 3,
       "cx" : 51.06,
       "cy" : 112.525,
@@ -707,9 +705,10 @@
       "primaryLabel" : "6",
       "row" : 5,
       "w" : 8.6,
-      "yellowAction" : "finMargin",
-      "yellowBitmapIdentifier" : "operation.354",
-      "yellowLabel" : "MGN"
+      "yellowAction" : "factorial",
+      "yellowBitmapIdentifier" : "operation.35",
+      "yellowLabel" : "𝑥!",
+      "yellowLatex" : "x!"
     },
     {
       "alphaLabel" : "",
@@ -729,10 +728,9 @@
       "primaryLabel" : "×",
       "row" : 5,
       "w" : 8.6,
-      "yellowAction" : "nCr",
-      "yellowBitmapIdentifier" : "operation.136",
-      "yellowLabel" : "nCr",
-      "yellowLatex" : "{}_nC_r"
+      "yellowAction" : "finGordonGrowth",
+      "yellowBitmapIdentifier" : "operation.709",
+      "yellowLabel" : "DDM"
     },
     {
       "alphaLabel" : "",
@@ -747,7 +745,7 @@
       "isShiftYellow" : false,
       "primaryAction" : "shiftBlue",
       "primaryBitmapIdentifier" : "operation.130",
-      "primaryLabel" : "g",
+      "primaryLabel" : "↱",
       "row" : 6,
       "w" : 8.6,
       "yellowLabel" : ""
@@ -776,9 +774,8 @@
     },
     {
       "alphaLabel" : "X",
-      "blueAction" : "finCapRate",
-      "blueBitmapIdentifier" : "operation.676",
-      "blueLabel" : "CAP",
+      "blueAction" : "finSharpeVaR",
+      "blueLabel" : "SHRP",
       "col" : 2,
       "cx" : 37.369,
       "cy" : 123.82500000000002,
@@ -798,9 +795,8 @@
     },
     {
       "alphaLabel" : "Y",
-      "blueAction" : "finDSCR",
-      "blueBitmapIdentifier" : "operation.677",
-      "blueLabel" : "DSCR",
+      "blueAction" : "finKellyCriterion",
+      "blueLabel" : "KELL",
       "col" : 3,
       "cx" : 51.06,
       "cy" : 123.82500000000002,
@@ -814,9 +810,10 @@
       "primaryLabel" : "3",
       "row" : 6,
       "w" : 8.6,
-      "yellowAction" : "finCAPM",
-      "yellowBitmapIdentifier" : "operation.708",
-      "yellowLabel" : "CAPM"
+      "yellowAction" : "finPortfolioStdDev",
+      "yellowBitmapIdentifier" : "operation.745",
+      "yellowLabel" : "σp",
+      "yellowLatex" : "\\sigma_p"
     },
     {
       "alphaLabel" : "",
@@ -863,9 +860,8 @@
     },
     {
       "alphaLabel" : "Z",
-      "blueAction" : "toBasisPoints",
-      "blueLabel" : "▸bps",
-      "blueSuffix" : "bps",
+      "blueAction" : "finFisherRealRate",
+      "blueLabel" : "REAL",
       "col" : 1,
       "cx" : 23.679,
       "cy" : 135.125,
@@ -906,9 +902,9 @@
     },
     {
       "alphaLabel" : "(i)",
-      "blueAction" : "finGordonGrowth",
-      "blueBitmapIdentifier" : "operation.709",
-      "blueLabel" : "DDM",
+      "blueAction" : "finCAGRAnnualized",
+      "blueBitmapIdentifier" : "operation.691",
+      "blueLabel" : "CAGR",
       "col" : 3,
       "cx" : 51.06,
       "cy" : 135.125,
@@ -1052,11 +1048,6 @@
       "VARS",
       "EQN",
       "REGS"
-    ],
-    "MGN" : [
-      "M",
-      "P",
-      "C"
     ],
     "MODES" : [
       "DEG",

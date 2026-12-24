@@ -24,6 +24,7 @@ If you need direct assistance, encountered a bug, or have a question:
   - **Slant 3D Portal:** [On-Demand Factory Replacement Parts & Refills ↗](https://teleportpod.com/portals/profile/StackCalc)
 - **Replacement Parts & Refills:** Missing a block or need hardware parts? Order directly from our [Etsy Storefront](https://stackcalcmath.etsy.com) or 3D print them locally.
 - **Documentation & Learning Lab:** Explore our in-depth [Learning Lab](learning-lab.md) and [Product Guides](products.md).
+- **Firmware & UF2 Updates:** [How to Flash New V2 Firmware](firmware.md) · [Firmware Directory on GitHub ↗](https://github.com/abagher2/stackcalc/tree/main/firmware).
 - **Web Support & Help Desk:** Visit [https://stackcalc.io/support/](https://stackcalc.io/support/) for frequent updates.
 
 ---

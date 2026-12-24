@@ -1342,7 +1342,7 @@ On the SC-16, embedded digital engineering is supported by dedicated hardware st
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **`{{key:PWM}}`** | PWM Carrier Frequency Solver | Bus Clock $f_{\text{clk}}$ | Prescaler $P$ | Auto-Reload $\text{ARR}$ | $f_{\text{PWM}} = f_{\text{clk}} / (P \cdot \text{ARR})$ (Eq. 9.1) |
 | **`{{key:ADC}}`** | SAR ADC Quantization Solver | Ref Voltage $V_{\text{ref}}$ | Bits $N$ | Analog Voltage $V_{\text{in}}$ | $D = \lfloor (V_{\text{in}} / V_{\text{ref}}) \cdot 2^N \rfloor$ (Eq. 9.2) |
-| **`{{key:τ}}`** | RC Time Constant Solver | Resistance $R$ | Capacitance $C$ | Cutoff $f_c$ / Time $t$ | $\tau = RC,\; f_c = 1/(2\pi RC)$ (Eq. 9.3) |
+| **`{{key:MOD^}}`** | RC Time Constant Solver | Resistance $R$ | Capacitance $C$ | Cutoff $f_c$ / Time $t$ | $\tau = RC,\; f_c = 1/(2\pi RC)$ (Eq. 9.3) |
 | **`{{key:NET}}`** | CIDR Netmask and Host Sizing | — | Prefix $P$ | Usable Hosts | Pushes Netmask to $Y$, host capacity to $X$ (Eq. 9.4) |
 | **`{{key:ALN}}`** | Memory Bus Alignment & Rounding | — | Base Address $A$ | Boundary $B$ | $(A + B - 1) \ \& \ \sim(B - 1)$ (Eq. 9.5) |
 | **`{{key:CLZ}}`** / **`{{key:#B}}`** | Count Leading Zeros / Popcount | — | — | Word $X$ | Bitfield analysis primitives |
@@ -1359,11 +1359,11 @@ To verify the $1{,}000.0\text{ Hz}$ PWM carrier (`48000000` {{key:ENTER}} `48` {
 | `32` {{key:WSZ}} {{key:HEX}} `41440000` {{key:ENTER}} {{key:#B}} | $2048$ | $32$ | $\text{0x41440000}$ | $\text{0x4}$ | Count set `1` bits in `0x41440000` ({{key:#B}} $= 4$) |
 | {{key:x⇄y}} {{key:CLZ}} | $2048$ | $32$ | $\text{0x4}$ | **$\text{0x1}$** | Count leading zeros of `0x41440000` in 32-bit register ({{key:CLZ}} $= 1$) |
 
-### Solving Backward in the {{key:PWM}}, {{key:ADC}}, and {{key:τ}} Workspaces
+### Solving Backward in the {{key:PWM}}, {{key:ADC}}, and {{key:MOD^}} Workspaces
 
-When configuring the $20\text{ kHz}$ ultrasonic servo timer on a $168\text{ MHz}$ bus ({{key:PWM}} workspace `F = C / (P × A)`), inverting a raw 12-bit DMA accelerometer code $D = 2{,}894$ ({{key:ADC}} workspace `D = V / R × 2^N`, pre-populated with $R = 3.3\text{ V}$ and $N = 12$), or sizing the anti-aliasing series resistor $R$ driving a $C = 1.0\text{ nF}$ ($10^{-9}\text{ F}$) capacitor for $\tau = 1.0\ \mu\text{s}$ ({{key:τ}} workspace `T = R × C`), the architect solves directly for the unknown parameter:
+When configuring the $20\text{ kHz}$ ultrasonic servo timer on a $168\text{ MHz}$ bus ({{key:PWM}} workspace `F = C / (P × A)`), inverting a raw 12-bit DMA accelerometer code $D = 2{,}894$ ({{key:ADC}} workspace `D = V / R × 2^N`, pre-populated with $R = 3.3\text{ V}$ and $N = 12$), or sizing the anti-aliasing series resistor $R$ driving a $C = 1.0\text{ nF}$ ($10^{-9}\text{ F}$) capacitor for $\tau = 1.0\ \mu\text{s}$ ({{key:MOD^}} workspace `T = R × C`), the architect solves directly for the unknown parameter:
 
-| Keystroke | Solver Display / Register X | What Happens in the {{key:PWM}}, {{key:ADC}}, & {{key:τ}} Workspaces |
+| Keystroke | Solver Display / Register X | What Happens in the {{key:PWM}}, {{key:ADC}}, & {{key:MOD^}} Workspaces |
 | :--- | :---: | :--- |
 | {{key:DEC}} `0` {{key:ENTER}} `0` {{key:PWM}} | `F = C / (P × A)` | Open the {{key:PWM}} Solver Workspace (`PWM: TIMER FREQ`) |
 | `168000000` {{keycap:C}} `4` {{keycap:P}} `20000` {{keycap:F}} | $20{,}000.0000$ | Bind $C = 168\text{ MHz}$, $P = 4$, and $F = 20\text{ kHz}$ |
@@ -1371,9 +1371,8 @@ When configuring the $20\text{ kHz}$ ultrasonic servo timer on a $168\text{ MHz}
 | `0` {{key:ENTER}} `0` {{key:ADC}} | `D = V / R × 2^N` | Open the {{key:ADC}} Solver Workspace (pre-populated with $R = 3.3\text{ V}$, $N = 12$) |
 | `2894` {{keycap:D}} | $2{,}894.0000$ | Store the captured DMA sample register code $D = 2{,}894$ into softkey {{keycap:D}} |
 | {{key:SOLVE}} {{keycap:V}} | **$2.3316$** | Solve backward for analog input voltage $V = 2894 \times 3.3 / 2^{12} = \mathbf{2.3316\text{ V}}$ |
-| `0` {{key:ENTER}} `0` {{key:τ}} | `T = R × C` | Open the RC Time Constant ({{key:τ}}) Solver Workspace with softkeys {{keycap:T}}, {{keycap:R}}, {{keycap:C}} |
-| `1` {{key:E}} `6` {{key:+/-}} {{keycap:T}} `1` {{key:E}} `9` {{key:+/-}} {{keycap:C}} | $1.0000 \times 10^{-9}$ | Store target time constant $T = 1.0\ \mu\text{s}$ into {{keycap:T}} and $C = 1.0\text{ nF}$ into {{keycap:C}} |
-| {{key:SOLVE}} {{keycap:R}} | **$1{,}000.0000$** | Solve backward for anti-aliasing series resistance $R = T / C = \mathbf{1{,}000\ \Omega}$ ($1.0\text{ k}\Omega$) |
+| `4` {{key:ENTER}} `13` {{key:ENTER}} `497` {{key:MOD^}} | **$445.0000$** | Modular exponentiation $4^{13} \bmod 497 = \mathbf{445}$ |
+| `3` {{key:ENTER}} `11` {{key:INV%}} | **$4.0000$** | Extended Euclidean modular inverse $3^{-1} \bmod 11 = \mathbf{4}$ |
 
 ### Partitioning the Factory Subnet and Aligning DMA Packet Descriptors
 

@@ -84,13 +84,13 @@ $$W = \frac{T}{N} \iff N = \frac{T}{W}$$
 
 In commercial wholesale operations, the divider portion weight $W$ must account for **bake loss** (the evaporative moisture loss during baking, typically $10\%\text{ to }14\%$ for hearth loaves) and **cooling loss** (additional moisture evaporation during cooling, typically $1.5\%\text{ to }2.0\%$). To produce a certified $750\text{ g}$ baked and cooled hearth loaf, the divider must scale the raw dough piece at $W = 750 / (1 - 0.12) \approx 852\text{ g}$.
 
-On the **SC-78**, entering the reference flour mass $F$ in Register $Y$ and the first ingredient mass $I_1$ in Register $X$ and pressing {{key:BK%}} locks $F$ as the active base flour weight, logs the ingredient into the live `@BK%` recipe ledger in {{key:▦}}, and returns $P_1 = (I_1 / F) \times 100$. Subsequent presses of `I_k` {{key:BK%}} log each remaining ingredient against the locked flour anchor $F$. Pressing {{key:ΣW}} recalls the cumulative dough batch weight $T = F + \sum I_i$ from the `@BK%` ledger, pressing {{key:SCL}} scales the entire `@BK%` ledger to a new target batch weight $T_{\text{target}}$ (or by a multiplier factor), and pressing {{key:DIV}} executes the Dough Divider Scaling Law.
+On the **SC-78**, entering the reference flour mass $F$ in Register $Y$ and the first ingredient mass $I_1$ in Register $X$ and pressing {{key:BK%}} locks $F$ as the active base flour weight, logs the ingredient into the live `@BK%` recipe ledger in {{key:▦}}, and returns $P_1 = (I_1 / F) \times 100$. Subsequent presses of `I_k` {{key:BK%}} log each remaining ingredient against the locked flour anchor $F$. Pressing {{key:ΣW}} recalls the cumulative dough batch weight $T = F + \sum I_i$ from the `@BK%` ledger, pressing {{key:SCL}} scales the entire `@BK%` ledger to a new target batch weight $T_{\text{target}}$ (or by a multiplier factor), and pressing {{key:÷}} executes the Dough Divider Scaling Law.
 
 In the country sourdough formula on Claire's July production sheet, mixer flour ($100.0\%$), water ($72.0\%$), mature levain ($20.0\%$), and sea salt ($2.2\%$) sum to a Total Formula Percentage of:
 
 $$P = 100.0 + 72.0 + 20.0 + 2.2 = 194.2\%$$
 
-To produce $N = 200$ loaves scaled at $W = 0.881\text{ kg}$ each ({{key:DIV}}), the required total dough batch is:
+To produce $N = 200$ loaves scaled at $W = 0.881\text{ kg}$ each ({{key:÷}}), the required total dough batch is:
 
 $$T = 200 \times 0.881 = \mathbf{176.20\text{ kg}}$$
 
@@ -266,7 +266,7 @@ $$q_{\text{sensible}} = m \cdot c_p \cdot \Delta T$$
 
 where $c_p = 1.00\text{ kcal/(kg}\cdot{^\circ\text{C})}$ ($4.184\text{ kJ/(kg}\cdot\text{K)}$). Each kilogram of chilled liquid water can absorb only $1\text{ kcal}$ of heat for every degree Celsius it warms. Mixing $21^\circ\text{C}$ tap water with $0^\circ\text{C}$ liquid water in equal proportions would yield water at $10.5^\circ\text{C}$—still warmer than the required $9.0^\circ\text{C}$ target. To hit $9.0^\circ\text{C}$ with $0^\circ\text{C}$ liquid water, more than $57\%$ of the water would have to be near freezing, requiring massive refrigeration tanks.
 
-When ambient summer heat pushes required strike water temperatures below available tap water, the trade turns to the massive thermodynamic sink of **phase-change latent heat**: replacing part of the liquid water with solid ice ($80\text{ cal/g}$, {{key:ΔHf}}).
+When ambient summer heat pushes required strike water temperatures below available tap water, the trade turns to the massive thermodynamic sink of **phase-change latent heat**: replacing part of the liquid water with solid ice ($80\text{ cal/g}$, {{key:PRIM}}).
 
 Solid ice at $0^\circ\text{C}$ absorbs approximately **eighty kilocalories per kilogram** ($80\text{ kcal/kg}$, or $144\text{ BTU/lb}$, $334\text{ kJ/kg}$) solely to undergo the phase transition from crystalline solid to liquid water at $0^\circ\text{C}$ without changing temperature by a single degree. This latent heat of fusion is eighty times greater than the sensible heat capacity of liquid water over a $1^\circ\text{C}$ change.
 
@@ -309,16 +309,16 @@ Flake ice, by contrast, has a thickness of only $1.5\text{–}2.0\text{ mm}$ and
 
 ## Dough Scaling and Thermal Balancing on the Stack and in the Solver Workspace
 
-On the **SC-78**, entering the base flour weight in Register $Y$ and the first ingredient weight in Register $X$ before pressing {{key:BK%}} locks the base flour weight $F$ and activates the live `@BK%` recipe ledger in {{key:▦}}. Subsequent presses of {{key:BK%}} compute each ingredient's Baker's Percentage and append it to the ledger, while {{key:ΣW}}, {{key:SCL}}, {{key:DIV}}, and {{key:Tw}} handle batch scaling, portion dividing, and thermal balancing.
+On the **SC-78**, entering the base flour weight in Register $Y$ and the first ingredient weight in Register $X$ before pressing {{key:BK%}} locks the base flour weight $F$ and activates the live `@BK%` recipe ledger in {{key:▦}}. Subsequent presses of {{key:BK%}} compute each ingredient's Baker's Percentage and append it to the ledger, while {{key:ΣW}}, {{key:SCL}}, {{key:÷}}, and {{key:Tw}} handle batch scaling, portion dividing, and thermal balancing.
 
 | Key / Solver | Mode | Inputs / Workspace Softkeys | Governing Expression |
 | :--- | :--- | :--- | :--- |
 | {{key:BK%}} | Stack / Solver | Stack: $Y = F, X = I_1$ (then $X = I_k$) • Solver: {{keycap:P}} {{keycap:I}} {{keycap:F}} | $P = (I / F) \times 100$ (locks $F$ and logs each ingredient row to `@BK%` in {{key:▦}}) |
 | {{key:ΣW}} | Immediate Ledger | Stack: recalls cumulative batch dough weight $T$ from `@BK%` | $T = F + \sum I_k = F \times P / 100$ |
 | {{key:SCL}} | Immediate Ledger | Register $X$: Target dough mass $T_{\text{target}}$ (or multiplier factor) | Scales active flour $F$ and all `@BK%` rows in {{key:▦}} by $T_{\text{target}} / T$ |
-| {{key:DIV}} | Immediate Stack | Register $Y$: Total dough mass $T$, Register $X$: Count $N$ (or unit mass $W$) | $W = T / N \iff N = T / W$ |
+| {{key:÷}} | Immediate Stack | Register $Y$: Total dough mass $T$, Register $X$: Count $N$ (or unit mass $W$) | $W = T / N \iff N = T / W$ |
 | {{key:Tw}} | Stack / Solver | Stack: $Y = D, X = T_{\text{avg}}$ • Solver: {{keycap:W}} {{keycap:D}} {{keycap:R}} {{keycap:F}} {{keycap:M}} | $W = 3 D - R - F - M$ (Strike Water / Mixer Friction Solver) |
-| **`{{key:ΔHf}}`** | Fundamental Constant | — | — | Water latent heat of fusion: $80.0\text{ cal/g}$ ($80.0\text{ kcal/kg}$) |
+| **`{{key:PRIM}}`** | Fundamental Constant | — | — | Water latent heat of fusion: $80.0\text{ cal/g}$ ($80.0\text{ kcal/kg}$) |
 
 ### Building and Scaling the `@BK%` Recipe Ledger on the Stack
 
@@ -368,13 +368,13 @@ In seven keystrokes without writing a single intermediate number on paper, the b
 
 ### Bidirectional Solver Workspaces ({{key:BK%}} and {{key:Tw}}): Solving Backward for Flour Capacity and Strike Water
 
-Now see how the Equation Workspaces eliminate manual algebra when working backward from physical equipment constraints. First, on a cleared stack ({{key:C}}), the pastry baker opens {{key:BK%}} (`P = I / F × 100`) to find the exact flour weight $F$ that fills an $85.0\text{ kg}$ mixer bowl ($I = 85.0\text{ kg}$) when the seeded bâtard formula totals $P = 179.2\%$, and uses {{key:DIV}} (`85` {{key:ENTER}} `0.85` {{key:DIV}}) to find how many $W = 0.850\text{ kg}$ loaves that $85.0\text{ kg}$ bowl yields. Second, the hearth baker opens {{key:Tw}} (`W = 3×D - R - F - M`) to solve forward for the $9.0^\circ\text{C}$ strike water temperature and backward for the mixer friction factor $M$ when a stiffer rye dough exits the mixer at $D = 25.5^\circ\text{C}$:
+Now see how the Equation Workspaces eliminate manual algebra when working backward from physical equipment constraints. First, on a cleared stack ({{key:C}}), the pastry baker opens {{key:BK%}} (`P = I / F × 100`) to find the exact flour weight $F$ that fills an $85.0\text{ kg}$ mixer bowl ($I = 85.0\text{ kg}$) when the seeded bâtard formula totals $P = 179.2\%$, and uses {{key:÷}} (`85` {{key:ENTER}} `0.85` {{key:÷}}) to find how many $W = 0.850\text{ kg}$ loaves that $85.0\text{ kg}$ bowl yields. Second, the hearth baker opens {{key:Tw}} (`W = 3×D - R - F - M`) to solve forward for the $9.0^\circ\text{C}$ strike water temperature and backward for the mixer friction factor $M$ when a stiffer rye dough exits the mixer at $D = 25.5^\circ\text{C}$:
 
 | Step & Action | Line 1 Workspace Formula | Workspace Softkeys ({{keycap:P}}, {{keycap:I}}, {{keycap:F}}) | Register X Result & Physical Meaning |
 | :--- | :--- | :--- | :--- |
 | {{key:C}} {{key:BK%}} (open workspace) | `BK%: P = I / F × 100` | {{keycap:P}} {{keycap:I}} {{keycap:F}} | Opens Baker's Percentage / batch scaling workspace |
 | `85` $\to$ {{keycap:I}}, `179.2` $\to$ {{keycap:P}}, {{key:XEQ}} $\to$ {{keycap:F}} | `F = 47.4330` | `[P=179.2]` `[I=85]` `[F=47.43]` | Solves backward for required flour $F = \mathbf{47.433\text{ kg}}$ to fill $85\text{ kg}$ mixer |
-| {{key:C}} `85` {{key:ENTER}} `0.85` {{key:DIV}} | *(Normal Stack)* | *(Standard Spine)* | Divides $85.0\text{ kg}$ batch by $0.85\text{ kg}$ portion: $N = \mathbf{100.00\text{ loaves}}$ |
+| {{key:C}} `85` {{key:ENTER}} `0.85` {{key:÷}} | *(Normal Stack)* | *(Standard Spine)* | Divides $85.0\text{ kg}$ batch by $0.85\text{ kg}$ portion: $N = \mathbf{100.00\text{ loaves}}$ |
 | {{key:C}} {{key:Tw}} (open workspace) | `TW: W = 3×D - R - F - M` | {{keycap:W}} {{keycap:D}} {{keycap:R}} {{keycap:F}} {{keycap:M}} | Opens five-variable dough thermodynamics workspace |
 | `24` $\to$ {{keycap:D}}, `28` $\to$ {{keycap:R}}, `26` $\to$ {{keycap:F}}, `9` $\to$ {{keycap:M}} | `TW: W = 3×D - R - F - M` | {{keycap:W}} `[D=24]` `[R=28]` `[F=26]` `[M=9]` | Stores target $D=24^\circ\text{C}$, room $28^\circ\text{C}$, flour $26^\circ\text{C}$, friction $9^\circ\text{C}$ |
 | {{key:XEQ}} $\to$ {{keycap:W}} | `W = 9.0000` | `[W=9]` `[D=24]` `[R=28]` `[F=26]` `[M=9]` | Solves forward for required strike-water temperature $W = \mathbf{9.0^\circ\text{C}}$ |
@@ -538,11 +538,11 @@ A rapid rule of thumb used by cellar brewers is the "four-gravity-points per deg
 $$\text{SG} \approx 1 + \frac{4 \times {^\circ\text{P}}}{1000}$$
 For $13.8^\circ\text{P}$, $13.8 \times 4 = 55.2$ gravity points ($\text{SG} \approx 1.0552$), while the exact ASBC rational equation gives $\text{SG} = \mathbf{1.0560}$.
 
-### Temperature Calibration of Glass Hydrometers ({{key:SGT}})
+### Temperature Calibration of Glass Hydrometers ({{key:CO₂}})
 
 Glass hydrometers operate via Archimedes' principle: the floating glass spindle sinks until the weight of the displaced liquid equals the weight of the instrument. However, liquid water expands thermally as temperature rises, reducing its physical density. 
 
-A hydrometer calibrated at $20.0^\circ\text{C}$ ($68^\circ\text{F}$) read in hot kettle wort at $65^\circ\text{C}$ ($149^\circ\text{F}$) will sink significantly deeper, registering an artificially depressed specific gravity. The brewer might read $1.042$ on the stem and panic, believing extraction efficiency has cratered, when the true density is $1.056$. Pressing {{key:SGT}} applies thermal expansion correction:
+A hydrometer calibrated at $20.0^\circ\text{C}$ ($68^\circ\text{F}$) read in hot kettle wort at $65^\circ\text{C}$ ($149^\circ\text{F}$) will sink significantly deeper, registering an artificially depressed specific gravity. The brewer might read $1.042$ on the stem and panic, believing extraction efficiency has cratered, when the true density is $1.056$. Pressing {{key:CO₂}} applies thermal expansion correction:
 
 $$\text{SG}_{20^\circ\text{C}} = \text{SG}_{\text{measured}} + 0.0013 \times \left(\frac{T_{^\circ\text{C}} - 20}{10}\right)$$
 
@@ -667,7 +667,7 @@ By holding the whirlpool between $80^\circ\text{C}$ and $88^\circ\text{C}$ ($176
 1. **Essential Oil Retention:** Monoterpenes and oxygenated sesquiterpenes dissolve into the aqueous wort rather than evaporating in the steam plume, imparting lush citrus, stone fruit, and pine aromas.
 2. **Sub-Boiling Isomerization Kinetics:** Although thermal isomerization slows dramatically below $100^\circ\text{C}$, it does not stop completely. The reaction velocity follows Arrhenius kinetics with an activation energy of $E_a \approx 98\text{ kJ/mol}$. At $85^\circ\text{C}$, the isomerization rate is approximately **$15\%\text{ to }20\%$ of the boiling rate**. For a $30\text{-minute}$ whirlpool rest at $85^\circ\text{C}$, decimal utilization evaluates to $U_{\text{whirlpool}} \approx 0.035\text{ to }0.050$, contributing $5\text{ to }8\text{ IBU}$ of soft, rounded bitterness that must be included in the total kettle ledger.
 
-### Refractometric Coffee Extraction Science ({{key:TDS}})
+### Refractometric Coffee Extraction Science ({{key:EXT%}})
 
 Beverage directors applying the SC-78 to specialty coffee brewing quantify extraction efficiency using the Specialty Coffee Association (SCA) Golden Cup standards.
 
@@ -684,16 +684,16 @@ landing squarely in the sweet center of the Golden Cup envelope.
 
 ## Brewhouse Gravity, Attenuation, and Bitterness on the Stack and in the Solver Workspace
 
-On the **SC-78**, mash infusion thermodynamics ({{key:MSH}}), ASBC extract conversions ({{key:▸SG}}, {{key:▸Brx}}, {{key:▸°P}}, {{key:BRX}}, {{key:SGT}}), fermentation alcohol ({{key:ABV}}, {{key:▸PRF}}), hop isomerization ({{key:IBU}}), malt color ({{key:SRM}}), carbonation thermodynamics, and coffee extraction ({{key:TDS}}) execute both as immediate two-register RPN stack operators and as multi-variable Equation Solver Workspaces ({{key:MSH}}, {{key:ABV}}, {{key:IBU}}).
+On the **SC-78**, mash infusion thermodynamics ({{key:MSH}}), ASBC extract conversions ({{key:▸SG}}, {{key:▸Brx}}, {{key:▸°P}}, {{key:BRX}}, {{key:CO₂}}), fermentation alcohol ({{key:ABV}}, {{key:▸PRF}}), hop isomerization ({{key:IBU}}), malt color ({{key:SRM}}), carbonation thermodynamics, and coffee extraction ({{key:EXT%}}) execute both as immediate two-register RPN stack operators and as multi-variable Equation Solver Workspaces ({{key:MSH}}, {{key:ABV}}, {{key:IBU}}).
 
 | Key / Solver | Mode | Inputs / Workspace Softkeys | Governing Expression |
 | :--- | :--- | :--- | :--- |
 | {{key:MSH}} | Stack / Solver | Stack: $Y = T, X = G$ • Solver: {{keycap:S}} `[R=1.5]` {{keycap:T}} {{keycap:G}} | $S = (0.2 / R) \cdot (T - G) + T$ ($R = 1.5\text{ qt/lb}$ default) |
 | {{key:▸SG}} / {{key:▸Brx}} / {{key:▸°P}} | Immediate Stack | Register $X$: Extract $B$ ({{key:▸SG}}, {{key:BRX}}) or Specific Gravity ({{key:▸Brx}}, {{key:▸°P}}) | ASBC rational (Brix $\to$ SG) and cubic (SG $\to$ Brix/`°P`) polynomials |
-| {{key:SGT}} | Immediate Stack | Register $Y$: Measured $\text{SG}$, Register $X$: Sample temp $T_{^\circ\text{C}}$ | Hydrometer thermal expansion correction $\text{SG}_{20^\circ\text{C}} = Y + 0.0013(X - 20)/10$ |
+| {{key:CO₂}} | Immediate Stack | Register $Y$: Measured $\text{SG}$, Register $X$: Sample temp $T_{^\circ\text{C}}$ | Hydrometer thermal expansion correction $\text{SG}_{20^\circ\text{C}} = Y + 0.0013(X - 20)/10$ |
 | {{key:ABV}} / {{key:▸PRF}} | Stack / Solver | Stack: $Y = O, X = F$ • Solver: {{keycap:A}} {{keycap:O}} {{keycap:F}} | $A = (O - F) \times 131.25$; {{key:▸PRF}} converts $\text{ABV}_{\%} \to 2 \times \text{ABV}_{\%}$ |
 | {{key:IBU}} | Stack / Solver | Stack: $Y = W_{\text{oz}}, X = A_{\%}$ • Solver: {{keycap:I}} {{keycap:W}} {{keycap:A}} {{keycap:U}} {{keycap:V}} | $I = W \cdot A \cdot U \cdot 74.89 / V$ ($5\text{ gal}, U=0.25$ stack shortcut) |
-| {{key:SRM}} / {{key:TDS}} | Immediate Stack | {{key:SRM}}: $Y = \sum(W_{\text{lb}}\cdot L), X = V_{\text{gal}}$ • {{key:TDS}}: $Y = W_{\text{brew}}, X = \text{TDS}_{\%}$ | Morey power law $\text{SRM} = 1.4922 \cdot (Y/X)^{0.6859}$; Coffee $\text{EY}_{\%} = Y \cdot X / 18$ |
+| {{key:SRM}} / {{key:EXT%}} | Immediate Stack | {{key:SRM}}: $Y = \sum(W_{\text{lb}}\cdot L), X = V_{\text{gal}}$ • {{key:EXT%}}: $Y = W_{\text{brew}}, X = \text{TDS}_{\%}$ | Morey power law $\text{SRM} = 1.4922 \cdot (Y/X)^{0.6859}$; Coffee $\text{EY}_{\%} = Y \cdot X / 18$ |
 
 ### Mash Strike Liquor, Refractometer Conversion, and Attenuation on the Stack
 
@@ -906,7 +906,7 @@ Dividing by the $57.6\%$ active yield (`576 {{key:÷}}`):
 $$W_{\text{K}_2\text{S}_2\text{O}_5,\text{g}} = \frac{5625}{576} = \mathbf{9.766\text{ g}}$$
 Adding $9.77\text{ g}$ of metabisulfite salt secures the barrel against oxidative browning and wild yeast spoilage.
 
-### Thermal Pasteurization Kinetics ({{key:PU}}) and Atwater Macronutrient Energy ({{key:MAC}})
+### Thermal Pasteurization Kinetics ({{key:PU}}) and Atwater Macronutrient Energy ({{key:PAC}})
 
 In modern commercial food processing and sous-vide cooking, microbial safety without structural degradation is evaluated through **Pasteurization Units** ({{key:PU}}). 
 
@@ -918,7 +918,7 @@ Holding a vacuum-sealed duck confit at $65.0^\circ\text{C}$ for $30\text{ minute
 $$\text{PU} = 30 \cdot 10^{\frac{65 - 60}{10}} = 30 \cdot 10^{0.50} = 30 \times 3.1623 = \mathbf{94.87\text{ PU}}$$
 guaranteeing a full 6-decimal-log reduction of vegetative bacteria while preserving tender texture.
 
-Concurrently, culinary R&D teams evaluate nutritional profiles via Wilbur Olin Atwater's macronutrient energy system ({{key:MAC}}). Food energy is partitioned across protein ($4.0\text{ kcal/g}$), available carbohydrates ($4.0\text{ kcal/g}$), lipids ($9.0\text{ kcal/g}$), and ethanol ($7.0\text{ kcal/g}$):
+Concurrently, culinary R&D teams evaluate nutritional profiles via Wilbur Olin Atwater's macronutrient energy system ({{key:PAC}}). Food energy is partitioned across protein ($4.0\text{ kcal/g}$), available carbohydrates ($4.0\text{ kcal/g}$), lipids ($9.0\text{ kcal/g}$), and ethanol ($7.0\text{ kcal/g}$):
 
 $$E_{\text{kcal}} = 4.0 \cdot M_{\text{protein}} + 4.0 \cdot M_{\text{carb}} + 9.0 \cdot M_{\text{fat}} + 7.0 \cdot M_{\text{alcohol}}$$
 
@@ -961,9 +961,9 @@ $$C_{\text{portion}} = w_{\text{portion}} \cdot C_{\text{EP}}$$
 
 Because $C_{\text{EP}}$ scales with the **reciprocal** of $y_{\text{cum}}$, low fabrication yields penalize plate cost hyperbolically: while our $72.0\%$ beef tenderloin yield multiplies the $\$16.20/\text{lb}$ invoice price by $1 / 0.72 = 1.3889\times$ to $C_{\text{EP}} = \mathbf{\$22.50/\text{lb}}$ (making each guest's $0.270\text{ lb}$ / $4.32\text{ oz}$ medallion cost $C_{\text{portion}} = 0.270 \times \$22.50 = \mathbf{\$6.075}$, and bringing the complete plated entrée with $\$2.325$ of garnish to $C = \mathbf{\$8.40}$), a flatfish with a $44.53\%$ three-stage yield multiplies the dock price by $1 / 0.4453 = 2.2458\times$.
 
-### The Hyperbolic Asymmetry Between Food Cost ({{key:CST}} / {{key:PRC}}), Gross Margin, and Markup
+### The Hyperbolic Asymmetry Between Food Cost ({{key:BHE}} / {{key:BHE}}), Gross Margin, and Markup
 
-Let $C$ denote the total yield-adjusted plate cost and $P$ denote the menu selling price. Commercial accounting defines three coupled dimensionless ratios: decimal **Food Cost Fraction** $f = F / 100$ ({{key:CST}} and {{key:PRC}}), decimal **Gross Margin** $m = M_{\text{margin}} / 100 = 1 - f$, and decimal **Markup on Cost** $u = M_{\text{markup}} / 100$.
+Let $C$ denote the total yield-adjusted plate cost and $P$ denote the menu selling price. Commercial accounting defines three coupled dimensionless ratios: decimal **Food Cost Fraction** $f = F / 100$ ({{key:BHE}} and {{key:BHE}}), decimal **Gross Margin** $m = M_{\text{margin}} / 100 = 1 - f$, and decimal **Markup on Cost** $u = M_{\text{markup}} / 100$.
 
 Food cost fraction $f$ and gross margin $m$ normalize profit against selling price $P$, whereas markup $u$ normalizes that same profit against kitchen cost $C$. Because margin divides by price and markup divides by cost, their relationship forms a hyperbolic curve with a vertical asymptote as gross margin approaches one hundred percent:
 
@@ -978,10 +978,10 @@ Consider why linear intuition bankrupts kitchens when a chef mistakes markup for
 - To achieve our hotel controller's target **Food Cost Percentage** of $F = 28.0\%$ ($f = 0.28$), the required **Gross Margin** is $m = 1 - 0.28 = \mathbf{0.720}$ ($M_{\text{margin}} = \mathbf{72.0\%}$).
 - What **Markup on Cost** $u$ is required to achieve that $72.0\%$ gross margin? Evaluating the hyperbolic mapping gives:
 $$u = \frac{0.72}{1 - 0.72} = \frac{0.72}{0.28} = \frac{18}{7} \approx \mathbf{2.57143}$$
-or a **$257.14\%$ markup** above plate cost ($P = \$8.40 \times (1 + 2.57143) = \$8.40 / 0.28 = \mathbf{\$30.00}$ via {{key:PRC}}, leaving $M_{\text{gross}} = \$30.00 - \$8.40 = \mathbf{\$21.60}$ per plate).
+or a **$257.14\%$ markup** above plate cost ($P = \$8.40 \times (1 + 2.57143) = \$8.40 / 0.28 = \mathbf{\$30.00}$ via {{key:BHE}}, leaving $M_{\text{gross}} = \$30.00 - \$8.40 = \mathbf{\$21.60}$ per plate).
 - If an untrained chef hears "we need a $72\%$ return on this $\$8.40$ plate" and applies a **$72.0\%$ markup** ($u = 0.72$) instead of a **$72.0\%$ gross margin** ($m = 0.72$), the menu price is set to:
 $$P_{\text{wrong}} = \$8.40 \times 1.72 = \mathbf{\$14.45}$$
-At $\$14.45$, evaluating {{key:CST}} shows that the food cost jumps to $F = (8.40 / 14.45) \times 100 = \mathbf{58.13\%}$ and the actual gross margin collapses to:
+At $\$14.45$, evaluating {{key:BHE}} shows that the food cost jumps to $F = (8.40 / 14.45) \times 100 = \mathbf{58.13\%}$ and the actual gross margin collapses to:
 $$m = \frac{0.72}{1 + 0.72} = \mathbf{41.86\%}$$
 wiping out $\$15.55$ of contribution margin on every single plate served. In a $120$-guest banquet, that single mathematical miscalculation reduces net gross profit by **$\$1{,}866.00$** before the first course is even cleared.
 
@@ -1008,27 +1008,35 @@ Crucially, without the **yield-adjusted edible portion costing** ($C_{\text{EP}}
 
 ## Butcher Yield, Menu Costing, and Preservation on the Stack and in the Solver Workspace
 
-On the **SC-78**, fabrication yield, food-cost percentage and pricing ({{key:CST}}, {{key:PRC}}), water activity ({{key:Aw}}), molecular sulfite equilibrium ({{key:MSO2}}), and utensil-snapping volume conversions ({{key:▸cup}}, {{key:▸pt}}, {{key:▸tb}}, {{key:▸tsp}}) operate across both the RPN stack and the bidirectional {{key:CST}} Solver Workspace.
+On the **SC-78**, fabrication yield, food-cost percentage and pricing ({{key:BHE}}, {{key:BHE}}), water activity ({{key:Aw}}), molecular sulfite equilibrium ({{key:MSO2}}), and utensil-snapping volume conversions ({{key:▸cup}}, {{key:▸pt}}, {{key:▸tb}}, {{key:▸tsp}}) operate across both the RPN stack and the bidirectional {{key:BHE}} Solver Workspace.
 
 | Key / Solver | Mode | Inputs / Workspace Softkeys | Governing Expression |
 | :--- | :--- | :--- | :--- |
 | **`{{key:%}}`** / **`{{key:÷}}`** | Immediate Stack | Register $Y$: As-Purchased $W_{\text{AP}}$, Register $X$: Edible $W_{\text{EP}}$ | Trim yield percentage $Y_{\%} = (X / Y) \times 100$ |
-| {{key:CST}} | Stack / Solver | Stack: $Y = C, X = P$ • Solver: {{keycap:P}} {{keycap:C}} `[F=30]` | Stack: Food cost $F_{\%} = (C / P) \times 100$; Solver: $P = C / (F / 100)$ |
-| {{key:PRC}} | Immediate Stack | Register $Y$: Plate cost $C$, Register $X$: Target food cost $F_{\%}$ | Menu selling price $P = C / (F_{\%} / 100)$ (Gross margin $M_{\%} = 100 - F_{\%}$) |
+| {{key:BHE}} | Stack / Solver | Stack: $Y = C, X = P$ • Solver: {{keycap:P}} {{keycap:C}} `[F=30]` | Stack: Food cost $F_{\%} = (C / P) \times 100$; Solver: $P = C / (F / 100)$ |
+| {{key:BHE}} | Immediate Stack | Register $Y$: Plate cost $C$, Register $X$: Target food cost $F_{\%}$ | Menu selling price $P = C / (F_{\%} / 100)$ (Gross margin $M_{\%} = 100 - F_{\%}$) |
 | {{key:Aw}} / {{key:MSO2}} | Immediate Stack | {{key:Aw}}: $X = \text{ERH}_{\%}$ • {{key:MSO2}}: Molecular $\text{SO}_2$ equilibrium | Water activity $a_w = X / 100$; Henderson–Hasselbalch sulfite |
 | {{key:▸cup}} {{key:▸tb}} {{key:▸tsp}} | Immediate Stack | Register $X$: Volume in $\text{mL}$ | Converts volume to cups, tablespoons, or teaspoons with fraction snap |
 
 ### Tenderloin Yield, Plate Costing, and Margin Audit on the Stack
 
-At the butcher table, the chef verifies the $72.0\%$ fabrication yield on $45.0\text{ lb}$ of tenderloin (`32.4 {{key:ENTER}} 45 {{key:÷}} 100 {{key:×}}`), calculates the $\$8.40$ yield-adjusted plate cost, prices the entrée at a $28.0\%$ food-cost target ({{key:PRC}}), and audits the achieved food cost percentage ({{key:CST}}) and gross margin ($100 - F_{\%}$) at a $\$32.00$ menu tariff:
+At the butcher table, the chef verifies the $72.0\%$ fabrication yield on $45.0\text{ lb}$ of tenderloin (`32.4 {{key:ENTER}} 45 {{key:÷}} 100 {{key:×}}`), calculates the $\$8.40$ yield-adjusted plate cost, prices the entrée at a $28.0\%$ food-cost target ({{key:BHE}}), and audits the achieved food cost percentage ({{key:BHE}}) and gross margin ($100 - F_{\%}$) at a $\$32.00$ menu tariff:
 
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `32.4` {{key:ENTER}} `45` {{key:÷}} `100` {{key:×}} | $0$ | $0$ | $0$ | $72.0000$ | Verify cumulative trim yield $Y_{\%} = (32.4 / 45.0) \times 100 = 72.0\%$ |
 | `100` {{key:÷}} `16.20` {{key:x⇄y}} {{key:÷}} | $0$ | $0$ | $0$ | $22.5000$ | Compute true Edible Portion cost $C_{\text{EP}} = \$16.20 / 0.72 = \$22.50/\text{lb}$ |
 | `0.27` {{key:×}} `2.325` {{key:+}} | $0$ | $0$ | $0$ | $8.4000$ | Multiply by $0.27\text{ lb}$ ($4.32\text{ oz}$) and add $\$2.325$ garnish: $C = \$8.40$ |
-| {{key:ENTER}} {{key:ENTER}} `28` {{key:PRC}} | $0$ | $0$ | $8.4000$ | $30.0000$ | Price $\$8.40$ entrée at $F = 28.0\%$ food cost: $P = \$8.40 / 0.28 = \$30.00$ |
-| {{key:x⇄y}} `32` {{key:CST}} `100` {{key:x⇄y}} {{key:-}} | $0$ | $0$ | $30.0000$ | **$73.7500$** | Compute food cost at $P = \$32.00$ ($26.25\%$) and Gross Margin $M_{\%} = 73.75\%$ |
+| {{key:ENTER}} {{key:ENTER}} `0.28` {{key:÷}} | $0$ | $0$ | $8.4000$ | $30.0000$ | Price $\$8.40$ entrée at $F = 28.0\%$ food cost: $P = \$8.40 / 0.28 = \$30.00$ |
+| {{key:x⇄y}} `32` {{key:÷}} `100` {{key:×}} `100` {{key:x⇄y}} {{key:-}} | $0$ | $0$ | $30.0000$ | **$73.7500$** | Compute food cost at $P = \$32.00$ ($26.25\%$) and Gross Margin $M_{\%} = 73.75\%$ |
+
+### Interactive Kitchen Measuring Breakdown ({{key:MEAS}})
+
+When a recipe calls for an odd volume (such as `17 oz`) or a specific measuring cup/spoon is missing or in the dishwasher, press {{key:MEAS}} (`Row 1, Col 1`) to launch the **non-destructive interactive breakdown overlay** (analogous to SC-4 `CASH`). The engine converts volumes in exact integer **1/8 tsp** ticks across 9 standard US vessels (`1c`, `1/2c`, `1/3c`, `1/4c`, `1tb`, `1ts`, `1/2t`, `1/4t`, `1/8t`):
+
+- **Page 0 Softkeys (Cups & Unit):** {{keycap:oz}} cycles input units (`oz → cup → tbsp → tsp → mL → oz`); {{keycap:*1c}}, {{keycap:*1/2c}}, {{keycap:*1/3c}}, {{keycap:*1/4c}} toggle cups on/off (`*` = enabled); {{keycap:SPN▸}} switches to the Spoons page.
+- **Page 1 Softkeys (Spoons):** {{keycap:*1tb}}, {{keycap:*1ts}}, {{keycap:*1/2t}}, {{keycap:*1/4t}}, {{keycap:*1/8t}} toggle spoons on/off; {{keycap:CUP▸}} returns to Cups.
+- **Example (`17 oz`):** With all vessels on, `17` {{key:MEAS}} shows `2x1c` + `2x1tb`. Tap {{keycap:*1c}} to disable the 1-cup measure and it recomputes instantly to `4x1/2c` + `2x1tb` (`OFF: 1c`). Press {{key:CLEAR}} to re-enable all vessels, or {{key:C}} to exit with $X = 17$ preserved untouched.
 
 ### Three-Stage Wild King Salmon Fabrication, Curing Water Activity, and Menu Pricing on the Stack
 
@@ -1063,7 +1071,7 @@ with a required markup on cost of $u = 0.76 / 0.24 = 3.1667$ ($316.67\%$).
 | {{key:R↓}} {{key:x⇄y}} {{key:÷}} | $0$ | $0$ | $60.0000$ | $22.5836$ | Divide invoice cost by $y_{\text{cum}}$: $C_{\text{EP}} = \$22.5836/\text{lb}$ |
 | `5.5` {{key:ENTER}} `16` {{key:÷}} {{key:×}} | $0$ | $0$ | $60.0000$ | $7.7631$ | Portion weight $0.34375\text{ lb} \times C_{\text{EP}} = \$7.7631$ protein cost |
 | `3.20` {{key:+}} | $0$ | $0$ | $60.0000$ | $10.9631$ | Add starch and sauce garnish: total plate cost $C = \$10.9631$ |
-| `24` {{key:PRC}} | $0$ | $0$ | $60.0000$ | **$45.6796$** | Price plate at $F = 24.0\%$ food cost: menu price $P = \mathbf{\$45.68}$ |
+| `0.24` {{key:÷}} | $0$ | $0$ | $60.0000$ | **$45.6796$** | Price plate at $F = 24.0\%$ food cost: menu price $P = \mathbf{\$45.68}$ |
 | `100` {{key:ENTER}} `24` {{key:-}} `24` {{key:÷}} `100` {{key:×}} | $0$ | $0$ | $45.6796$ | **$316.6667$** | Compute required markup on cost: $u = 76 / 24 = \mathbf{316.67\%}$ |
 
 ### Practical Kitchen Utensil Snapping ({{key:sc78:▸cup}}, {{key:sc78:▸tb}}, {{key:sc78:▸tsp}}) and Dynamic Production Scaling
@@ -1097,13 +1105,13 @@ Claire executes the batch conversions on the RPN stack:
 
 By snapping decimal fluids directly to standard measuring cups and measuring spoons (`1 1/2C+2TB`, `3/4 CUP`, and `2 1/4 TSP`), the SC-78 eliminates prep-line hesitations while preserving formula stoichiometry and culinary precision.
 
-### Bidirectional Solver Workspace ({{key:CST}}): Solving Backward for Maximum Plate Cost
+### Bidirectional Solver Workspace ({{key:BHE}}): Solving Backward for Maximum Plate Cost
 
-Suppose the banquet sales director locks the printed tasting-menu price for the beef course at $P = \$29.00$ per guest while the controller enforces a strict $F = 26.0\%$ food-cost ceiling ($M = 74.0\%$ gross margin). What is the maximum allowable kitchen plate cost $C$ that the chef can spend on meat and garnish? Opening the {{key:CST}} (`P = C / (F / 100)`) Equation Workspace on a cleared stack ({{key:C}}) solves backward via {{key:XEQ}} for {{keycap:C}} in one step:
+Suppose the banquet sales director locks the printed tasting-menu price for the beef course at $P = \$29.00$ per guest while the controller enforces a strict $F = 26.0\%$ food-cost ceiling ($M = 74.0\%$ gross margin). What is the maximum allowable kitchen plate cost $C$ that the chef can spend on meat and garnish? Opening the {{key:BHE}} (`P = C / (F / 100)`) Equation Workspace on a cleared stack ({{key:C}}) solves backward via {{key:XEQ}} for {{keycap:C}} in one step:
 
 | Step & Action | Line 1 Workspace Formula | Workspace Softkeys ({{keycap:P}}, {{keycap:C}}, {{keycap:F}}) | Register X Result & Physical Meaning |
 | :--- | :--- | :--- | :--- |
-| {{key:C}} {{key:CST}} (open workspace) | `CST: P = C / (F / 100)` | {{keycap:P}} {{keycap:C}} `[F=30]` | Opens food-cost pricing workspace with $F = 30.0\%$ default |
+| {{key:C}} {{key:EQN}} (CST workspace) | `CST: P = C / (F / 100)` | {{keycap:P}} {{keycap:C}} `[F=30]` | Opens food-cost pricing workspace with $F = 30.0\%$ default |
 | `29` $\to$ {{keycap:P}}, `26` $\to$ {{keycap:F}} | `CST: P = C / (F / 100)` | `[P=29]` {{keycap:C}} `[F=26]` | Stores locked menu price $P = \$29.00$ and target food cost $F = 26.0\%$ |
 | {{key:XEQ}} $\to$ {{keycap:C}} | `C = 7.5400` | `[P=29]` `[C=7.54]` `[F=26]` | Solves backward for maximum allowable plate cost $C = \mathbf{\$7.54}$ |
 | `8.40` $\to$ {{keycap:C}}, `29` $\to$ {{keycap:P}}, {{key:XEQ}} $\to$ {{keycap:F}} | `F = 28.9655` | `[P=29]` `[C=8.4]` `[F=28.97]` | Solves backward for actual food cost $F = \mathbf{28.97\%}$ if $C = \$8.40$ is kept |

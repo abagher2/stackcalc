@@ -197,8 +197,8 @@ Reconciling multi-reel timecode, total frame counts, and NTSC drop-frame drift p
 | `1.142812 {{key:ENTER}} 0.524520 {{key:+TC}}` | $0$ | $0$ | $0$ | $2.071402$ | Sum Reel A and Reel B across mixed radices to `02:07:14:02` (`2.071402` at $30\text{ fps}$) |
 | `30 {{key:x⇄y}} {{key:▸FRM}}` | $0$ | $0$ | $0$ | $229022$ | Expand `02:07:14:02` at $R = 30\text{ fps}$ into $F = 229{,}022\text{ total frames}$ |
 | `30 {{key:÷}}` | $0$ | $0$ | $0$ | $7634.0667$ | Convert frame total into nominal NDF seconds $t_{\text{nom}} = 7634.067\text{ s}$ |
-| `{{key:DF}}` | $0$ | $0$ | $0$ | $7641.7007$ | Scale by $1.001$ NTSC pulldown: true wall-clock runtime $t_{\text{real}} = 7641.701\text{ s}$ |
-| `24 {{key:ENTER}} 60 {{key:FPS}}` | $0$ | $7641.7007$ | $1.3219$ | **$2.5000$** | Compute $60/24 = 2.5\times$ slow-motion factor in $X$ and $1.3219\text{ EV}$ stop loss in $Y$ |
+| `{{key:DF}}` | $0$ | $0$ | $0$ | $414.22$ | True SMPTE 29.97 Drop-Frame timecode conversion (`HHMMSS.FF`, dropping `:00`/`:01` every non-10th minute) |
+| `24 {{key:ENTER}} 60 {{key:FPS}}` | $0$ | $414.22$ | $1.3219$ | **$2.5000$** | Compute $60/24 = 2.5\times$ slow-motion factor in $X$ and $1.3219\text{ EV}$ stop loss in $Y$ |
 
 Subtracting $t_{\text{nom}} = 7634.067\text{ s}$ from $t_{\text{real}} = 7641.701\text{ s}$ reveals the $+7.634\text{ s}$ ($229\text{-frame}$) Non-Drop-Frame overrun, which the editor converts directly into a packed $30\text{ fps}$ trim duration via `30` {{key:ENTER}} `229` {{key:▸TC}} $\to$ **`0.000719`** (`00:00:07:19`).
 

@@ -348,16 +348,16 @@ At the analytical balance, Dr. Cross and Lucas Perez bring these molecular relat
 
 ### Parsing Chemical Formulas and Weighing Crystalline Reagents
 
-At the analytical balance, the biochemist first computes the required moles of $\text{NaCl}$ ($n = 0.50\text{ M} \times 0.250\text{ L} = 0.125\text{ mol}$ via {{key:RXN}}), enters Formula Mode (`FML: _`) to parse $\text{NaCl}$ ($58.440\text{ g/mol}$), and multiplies $n \times M$ ({{key:×}} or {{keycap:W}} in {{key:MW}}) to find the dry gram weight $W_{\text{NaCl}}$. Next, the biochemist computes the moles of Tris ($n = 0.10\text{ M} \times 0.150\text{ L} = 0.015\text{ mol}$), parses $\text{C}_4\text{H}_{11}\text{NO}_3$ (`C4H11NO3`), and computes $W_{\text{Tris}}$:
+At the analytical balance, the biochemist first computes the required moles of $\text{NaCl}$ ($n = 0.50\text{ M} \times 0.250\text{ L} = 0.125\text{ mol}$ via {{key:×}}), enters the elements directly on the main RPN stack using {{key:MW}} (standard `A..Z` annunciator; softkeys {{keycap:NUM}} and {{keycap:MW}} commit ambiguous 1-letter elements like `H`, `C`, `N`, `O`, `S`), and multiplies $n \times M$ ({{key:×}} or {{keycap:W}} in `g EQN → MW`) to find the dry gram weight $W_{\text{NaCl}}$. Next, the biochemist computes the moles of Tris ($n = 0.10\text{ M} \times 0.150\text{ L} = 0.015\text{ mol}$), composes $\text{C}_4\text{H}_{11}\text{NO}_3$ on the stack, and computes $W_{\text{Tris}}$:
 
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| `0.5` {{key:ENTER}} `0.25` {{key:RXN}} | $0$ | $0$ | $0$ | $0.125$ | Compute $\text{NaCl}$ moles $n = 0.50\text{ M} \times 0.250\text{ L} = 0.125\text{ mol}$ |
-| {{key:MW}} {{keycap:FML}} `NaCl` {{keycap:FML}} | $0$ | $0$ | $0.125$ | $58.44$ | Parse $\text{NaCl}$ molar mass $M = 58.440\text{ g/mol}$; $n = 0.125\text{ mol}$ in $Y$ |
+| `0.5` {{key:ENTER}} `0.25` {{key:×}} | $0$ | $0$ | $0$ | $0.125$ | Compute $\text{NaCl}$ moles $n = 0.50\text{ M} \times 0.250\text{ L} = 0.125\text{ mol}$ |
+| {{key:MW}} `Na` {{key:MW}} `Cl` {{key:+}} | $0$ | $0$ | $0.125$ | $58.44$ | Compose $\text{NaCl}$ molar mass $M = 58.440\text{ g/mol}$; $n = 0.125\text{ mol}$ in $Y$ |
 | {{key:×}} | $0$ | $0$ | $0$ | $7.305$ | Evaluate $\text{NaCl}$ balance weight $W_{\text{NaCl}} = 0.125 \times 58.440 = 7.305\text{ g}$ |
-| `0.1` {{key:ENTER}} `0.15` {{key:RXN}} | $0$ | $0$ | $7.305$ | $0.015$ | Compute Tris moles $n = 0.10\text{ M} \times 0.150\text{ L} = 0.015\text{ mol}$ |
-| {{key:MW}} {{keycap:FML}} `C4H11NO3` {{keycap:FML}} | $0$ | $7.305$ | $0.015$ | $121.136$ | Parse Tris ($\text{C}_4\text{H}_{11}\text{NO}_3$) molar mass $M = 121.136\text{ g/mol}$ |
-| {{key:×}} | $0$ | $0$ | $7.305$ | **$1.817$** | Evaluate Tris balance weight $W_{\text{Tris}} = 1.817\text{ g}$; $W_{\text{NaCl}} = 7.305\text{ g}$ in $Y$ |
+| `0.1` {{key:ENTER}} `0.15` {{key:×}} | $0$ | $0$ | $7.305$ | $0.015$ | Compute Tris moles $n = 0.10\text{ M} \times 0.150\text{ L} = 0.015\text{ mol}$ |
+| {{key:MW}} `C` {{keycap:NUM}} `4` {{key:×}} {{key:MW}} `H` {{keycap:NUM}} `11` {{key:×}} {{key:+}} {{key:MW}} `N` {{key:+}} {{key:MW}} `O` {{keycap:NUM}} `3` {{key:×}} {{key:+}} | $0.015$ | $0.015$ | $0.015$ | $121.136$ | Compose Tris ($\text{C}_4\text{H}_{11}\text{NO}_3$) molar mass $M = 121.136\text{ g/mol}$ |
+| {{key:×}} | $0$ | $0$ | $0.015$ | **$1.817$** | Evaluate Tris balance weight $W_{\text{Tris}} = 1.817\text{ g}$ |
 
 Lucas must prepare $V = 250.0\text{ mL}$ ($0.250\text{ L}$) of a standard physiological saline stock solution containing $C = 0.500\text{ M}$ sodium chloride ($\text{NaCl}$) and $C = 0.100\text{ M}$ Tris buffer from dry crystalline reagents.
 
@@ -388,18 +388,19 @@ Before assembling complex organic reagents or inorganic salts, the chemist frequ
 - **Chlorine ($Z = 17$):** `17` {{key:sc60:Z}} $\to \mathbf{35.453\text{ g/mol}}$
 - **Copper ($Z = 29$):** `29` {{key:sc60:Z}} $\to \mathbf{63.546\text{ g/mol}}$
 
-Summing atomic weights on the operational stack allows rapid stoichiometric synthesis: entering `11` {{key:sc60:Z}} `17` {{key:sc60:Z}} {{key:+}} evaluates the molar mass of sodium chloride ($M(\text{NaCl}) = 22.990 + 35.453 = \mathbf{58.443\text{ g/mol}}$). Striking `{{key:sc60:Z}}` with $X = 0$ (or tapping `[FML]` in the `{{key:sc60:MW}}` workspace) enters Chemical Formula Mode (`FML: _`) to parse multi-atom compounds and hydrates.
+Summing atomic weights on the operational stack allows rapid stoichiometric synthesis: entering `11` {{key:sc60:Z}} `17` {{key:sc60:Z}} {{key:+}} evaluates the molar mass of sodium chloride ($M(\text{NaCl}) = 22.990 + 35.453 = \mathbf{58.443\text{ g/mol}}$). Striking `{{key:sc60:Z}}` with $X = 0$ (or pressing `{{key:sc60:MW}}` from any stack state) opens the IUPAC element picker (`A..Z` annunciator, `_`) to push single elements onto the main RPN stack and compose multi-atom compounds and hydrates with {{key:+}} and {{key:×}}. (Long recurring formulas can also be recorded as keystrokes in `EQN` edit mode, where {{key:sc60:MW}} records `Z` steps.)
 
 ---
 
 ### Beyond Molar Mass: Multi-Step Reaction Stoichiometry, Limiting Reactants, and Isolation Yield
 
-A common misconception is that Formula Mode (`FML`) serves merely as an electronic molecular weight table. In reality, once a compound is parsed in `FML`, its molar mass $M$ and stoichiometric atom counts are latched into engine memory (`activeChemFormulaMolarMass` and variable `M`), transforming the calculator into a real-time stoichiometric engine:
-1. **Direct Mole and Mass Conversions (`▸mol` / `▸g`):** With an active formula, the unit conversion keys `{{key:sc60:▸mol}}` (Row 6, Col 3 Blue) and `{{key:sc60:▸g}}` (Row 6, Col 3 Yellow) convert weighed grams directly into chemical moles ($n = W / M$) and target moles back into balance grams ($W = n \cdot M$).
-2. **Concentration Scaling (`▸M` / `▸g/L`):** The concentration converters `{{key:sc60:▸M}}` (Row 5, Col 2 Yellow) and `{{key:sc60:▸g/L}}` (Row 5, Col 2 Blue) transpose solution mass concentration ($\text{g/L}$) to molarity ($\text{mol/L}$) and vice versa.
+Rather than using a separate modal formula editor, every element pushed by `{{key:sc60:MW}}` lives directly on the main RPN stack as a first-class formula value. Composing compounds with {{key:+}}, {{key:-}}, and {{key:×}} updates compact structural notation (`H₂SO₄`, `Ca(NO₃)₂`, `CuSO₄(H₂O)₅`) across $X$, $Y$, $Z$, $T$, `x↔y`, `R↓`/`R↑`, `LASTx`, `SHOW`, `STO`/`RCL`, and `REGS`, while latching molar mass $M$ and stoichiometric atom counts into engine memory (`activeChemFormulaMolarMass` and variable `M`):
+1. **Direct Mole and Mass Conversions (`▸mol` / `▸g`):** With an active formula (in either $X$ or $Y$), the unit conversion keys `{{key:sc60:▸mol}}` (Row 6, Col 3 Blue) and `{{key:sc60:▸g}}` (Row 6, Col 3 Yellow) convert weighed grams directly into chemical moles ($n = W / M$) and target moles back into balance grams ($W = n \cdot M$).
+2. **Concentration Scaling (`▸M` / `▸g/L`):** The concentration converters `{{key:sc60:▸M}}` (Row 5, Col 2 Yellow) and `{{key:sc60:▸g/L}}` (Row 5, Col 2 Blue) transpose solution mass concentration ($\text{g/L}$) to molarity ($\text{mol/L}$) and vice versa (formula accepted in either $X$ or $Y$).
 3. **Hydrate Water and Elemental Mass Auditing (`w/w`):** Striking `{{key:sc60:w/w}}` (Row 1, Col 4 Yellow) immediately audits the mass percentage of crystallization water in hydrates, or follows an element lookup (`<Z>` {{key:sc60:Z}} {{key:sc60:w/w}}) to evaluate that element's stoichiometric mass percentage in the active compound.
-4. **Live Reference Ledger (`▦`):** Pressing the reference table key `{{key:sc60:▦}}` (Row 3, Col 3 Blue) displays the active compound's complete elemental breakdown, molar mass, and percentage composition.
-5. **Limiting Reactant Determination and Isolation Yield (`%Y`):** Comparing reacting moles across stoichiometric coefficients reveals the limiting reactant on the stack, computes theoretical product yield, and audits actual percent yield (`{{key:sc60:%Y}}`, Row 2, Col 5 Yellow):
+4. **Live Reference Ledger (`▦`):** Pressing the reference table key `{{key:sc60:▦}}` (Row 3, Col 3 Blue) inspects **single elements** (`Z`, group/period, `STD MW`, `MONO`, Pauling `EN`, noble-gas electron configuration `CFG`, common oxidation states `OX`) and **multi-atom formulas** (`MW`, companion `STD`/`MONO` mass, GCD empirical formula `EMP`, total `ATOMS`, organic `IHD`, binary bond polarity `ΔEN`, per-element `MASS%` and `MOL%`). In `MONO` mode, it also appends ESI-MS adducts (`[M+H]+`, `[M-H]-`, `[M+Na]+`, `[M+2H]2+`).
+5. **Empirical Reduction, Gravimetric Factors, Gas Density & Empirical Ratios:** Dividing a formula by a common integer factor reduces it (`C₆H₁₂O₆ 6 ÷ → CH₂O`), while dividing two formulas gives the gravimetric molar-mass ratio (`AgCl Cl ÷ → 4.043`, `N₂ He ÷ √x → 2.646` for Graham's Law). Pressing `g PVT` with a gas formula in $X$ computes STP density (1-arg), $v_{\text{rms}}$ in m/s (2-arg with $T$ in $Y$), or gas density $\rho = PM/RT$ in g/L (3-arg with $P$ in $Z$, $T$ in $Y$). Logging `<mass> <element> Σ+` records elemental moles so `g ▦` reports normalized molar ratios and the snapped `EMP FML`.
+6. **Limiting Reactant Determination and Isolation Yield (`%Y`):** Comparing reacting moles across stoichiometric coefficients reveals the limiting reactant on the stack, computes theoretical product yield, and audits actual percent yield ({{key:÷}} `100` {{key:×}}):
    $$\%Y = \frac{\text{Actual Isolated Mass}}{\text{Theoretical Mass}} \times 100\%$$
 
 Consider an authentic laboratory synthesis: Dr. Cross and Lucas synthesize **aspirin** (acetylsalicylic acid, $\text{C}_9\text{H}_8\text{O}_4$, $M = 180.159\text{ g/mol}$) by reacting salicylic acid ($\text{C}_7\text{H}_6\text{O}_3$, $M = 138.122\text{ g/mol}$) with acetic anhydride ($\text{C}_4\text{H}_6\text{O}_3$, $M = 102.089\text{ g/mol}$, density $\rho = 1.082\text{ g/mL}$):
@@ -407,7 +408,7 @@ Consider an authentic laboratory synthesis: Dr. Cross and Lucas synthesize **asp
 $$\text{C}_7\text{H}_6\text{O}_3 + \text{C}_4\text{H}_6\text{O}_3 \xrightarrow{\text{H}_2\text{SO}_4} \text{C}_9\text{H}_8\text{O}_4 + \text{C}_2\text{H}_4\text{O}_2$$
 
 Lucas weighs $W_1 = 3.000\text{ g}$ of salicylic acid and dispenses $V_2 = 5.00\text{ mL}$ of acetic anhydride:
-1. **Salicylic Acid Moles:** Parsing `C7H6O3` in `FML` yields $M_1 = 138.122\text{ g/mol}$. Converting $3.000\text{ g}$ via `3.000` {{key:ENTER}} `138.122` {{key:÷}} yields $n_1 = \mathbf{0.02172\text{ mol}}$.
+1. **Salicylic Acid Moles:** Composing `C₇H₆O₃` on the stack with {{key:MW}} yields $M_1 = 138.122\text{ g/mol}$. Converting $3.000\text{ g}$ via `3.000` {{key:ENTER}} `138.122` {{key:÷}} yields $n_1 = \mathbf{0.02172\text{ mol}}$.
 2. **Acetic Anhydride Moles:** Mass is $5.00\text{ mL} \times 1.082\text{ g/mL} = 5.410\text{ g}$. Parsing `C4H6O3` yields $M_2 = 102.089\text{ g/mol}$. Converting mass to moles yields $n_2 = 5.410 / 102.089 = \mathbf{0.05299\text{ mol}}$.
 3. **Limiting Reactant Identification:** Because the stoichiometry is $1:1$, salicylic acid ($0.02172\text{ mol}$) is the limiting reactant; acetic anhydride is in excess ($0.05299 > 0.02172$).
 4. **Theoretical Yield:** The theoretical maximum yield is $n_{\text{theor}} = 0.02172\text{ mol}$ of aspirin. Parsing product `C9H8O4` gives $M_{\text{prod}} = 180.159\text{ g/mol}$. Multiplying $0.02172 \times 180.159$ evaluates the theoretical yield: $W_{\text{theor}} = \mathbf{3.9130\text{ g}}$.
@@ -480,7 +481,7 @@ Here is the complete stack trace for this crystallization mother liquor workflow
 
 ### Cutting Stock Aliquots and Back-Solving Unknown Concentration in the Solver Workspace
 
-Next, the biochemist verifies the molarity of a stock bottle prepared with $0.50\text{ mol}$ ($29.220\text{ g}$) in $0.25\text{ L}$ ({{key:÷}} or {{key:RXN}} workspace), and computes the exact aliquot volume $V_1$ of $C_1 = 2.0\text{ M}$ Tris stock required to prepare $V_2 = 150\text{ mL}$ at $C_2 = 0.10\text{ M}$ using {{key:C₁V₁}}:
+Next, the biochemist verifies the molarity of a stock bottle prepared with $0.50\text{ mol}$ ($29.220\text{ g}$) in $0.25\text{ L}$ ({{key:÷}}), and computes the exact aliquot volume $V_1$ of $C_1 = 2.0\text{ M}$ Tris stock required to prepare $V_2 = 150\text{ mL}$ at $C_2 = 0.10\text{ M}$ using {{key:C₁V₁}}:
 
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
@@ -901,16 +902,16 @@ At the analytical bench, Dr. Cross and Lucas Perez formulate the physiological b
 
 ### Partitioning Phosphate Buffer Masses for Physiological pH 7.40
 
-To formulate $1.00\text{ L}$ of the $0.100\text{ M}$ sodium phosphate buffer at $\text{pH} = 7.40$ ($\text{p}K_a = 7.20$), the researcher confirms the base-to-acid ratio $r = 10^{7.40 - 7.20} = 1.5849$ (`7.2` {{key:ENTER}} `1.5849` {{key:BUF}} $\to 7.400$), partitions $0.100\text{ mol}$ into $n_{\text{acid}} = 0.03869\text{ mol}$ of monobasic $\text{NaH}_2\text{PO}_4$ and $n_{\text{base}} = 0.06131\text{ mol}$ of dibasic $\text{Na}_2\text{HPO}_4$, and converts both mole amounts directly into analytical balance gram weights via {{keycap:FML}} and {{key:×}} (or {{keycap:W}} in {{key:MW}}):
+To formulate $1.00\text{ L}$ of the $0.100\text{ M}$ sodium phosphate buffer at $\text{pH} = 7.40$ ($\text{p}K_a = 7.20$), the researcher confirms the base-to-acid ratio $r = 10^{7.40 - 7.20} = 1.5849$ (`7.2` {{key:ENTER}} `1.5849` {{key:BUF}} $\to 7.400$), partitions $0.100\text{ mol}$ into $n_{\text{acid}} = 0.03869\text{ mol}$ of monobasic $\text{NaH}_2\text{PO}_4$ and $n_{\text{base}} = 0.06131\text{ mol}$ of dibasic $\text{Na}_2\text{HPO}_4$, and converts both mole amounts directly into analytical balance gram weights via {{key:MW}} and {{key:×}} (or {{keycap:W}} in `g EQN → MW`):
 
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `0.03869` {{key:ENTER}} | $0$ | $0$ | $0.0387$ | $0.0387$ | Load monobasic weak-acid moles $n_{\text{acid}} = 0.03869\text{ mol}$ into Register $Y$ |
-| {{key:MW}} {{keycap:FML}} `NaH2PO4` {{keycap:FML}} | $0$ | $0.03869$ | $0.0387$ | $119.976$ | Parse $\text{NaH}_2\text{PO}_4$ molar mass $M = 119.976\text{ g/mol}$ into Register $X$ |
-| {{key:×}} | $0$ | $0$ | $0.03869$ | $4.642$ | Compute monobasic $\text{NaH}_2\text{PO}_4$ mass $W_{\text{acid}} = 4.642\text{ g}$ |
+| {{key:MW}} `Na` {{key:MW}} `H` {{keycap:NUM}} `2` {{key:×}} {{key:+}} {{key:MW}} `P` {{key:+}} {{key:MW}} `O` {{keycap:NUM}} `4` {{key:×}} {{key:+}} | $0.03869$ | $0.03869$ | $0.0387$ | $119.976$ | Compose $\text{NaH}_2\text{PO}_4$ molar mass $M = 119.976\text{ g/mol}$ into Register $X$ |
+| {{key:×}} | $0.03869$ | $0.03869$ | $0.03869$ | $4.642$ | Compute monobasic $\text{NaH}_2\text{PO}_4$ mass $W_{\text{acid}} = 4.642\text{ g}$ |
 | `0.06131` {{key:ENTER}} | $0.03869$ | $4.642$ | $0.0613$ | $0.0613$ | Load dibasic conjugate-base moles $n_{\text{base}} = 0.06131\text{ mol}$ into Register $Y$ |
-| {{key:MW}} {{keycap:FML}} `Na2HPO4` {{keycap:FML}} | $4.6419$ | $0.06131$ | $0.0613$ | $141.958$ | Parse $\text{Na}_2\text{HPO}_4$ molar mass $M = 141.958\text{ g/mol}$ into Register $X$ |
-| {{key:×}} | $4.6419$ | $4.6419$ | $0.06131$ | **$8.703$** | Compute dibasic $\text{Na}_2\text{HPO}_4$ mass $W_{\text{base}} = 8.703\text{ g}$; $W_{\text{acid}}$ in $Y$ |
+| {{key:MW}} `Na` `2` {{key:×}} {{key:MW}} `H` {{key:+}} {{key:MW}} `P` {{key:+}} {{key:MW}} `O` {{keycap:NUM}} `4` {{key:×}} {{key:+}} | $0.06131$ | $0.06131$ | $0.0613$ | $141.958$ | Compose $\text{Na}_2\text{HPO}_4$ molar mass $M = 141.958\text{ g/mol}$ into Register $X$ |
+| {{key:×}} | $0.06131$ | $0.06131$ | $0.06131$ | **$8.703$** | Compute dibasic $\text{Na}_2\text{HPO}_4$ mass $W_{\text{base}} = 8.703\text{ g}$ |
 
 Lucas must prepare $V = 500.0\text{ mL}$ ($0.500\text{ L}$) of a $C_{\text{buf}} = 50.0\text{ mM}$ ($0.0500\text{ M}$) physiological sodium phosphate buffer balanced at $\text{pH} = 7.40$ using:
 - Monobasic sodium dihydrogen phosphate anhydrous ($\text{NaH}_2\text{PO}_4$, $M_1 = 119.976\text{ g/mol}$)
@@ -998,13 +999,13 @@ Lucas programs the automated peristaltic pump to dispense exactly $25.00\text{ m
 
 ### Evaluating Acid-Spike pH Shifts and Back-Solving Buffer Ratios in the Solver Workspace
 
-Next, the researcher verifies the buffer's $\text{pH}$ after the $5.0\text{ mM}$ ($0.0050\text{ M}$) ATP-hydrolysis acid spike reduces $[\text{A}^-]$ from $61.31\text{ mM}$ to $56.31\text{ mM}$ and raises $[\text{HA}]$ from $38.69\text{ mM}$ to $43.69\text{ mM}$ ({{key:BUF}}), and standardizes the $25.00\text{ mL}$ sulfuric acid sample neutralized by $24.50\text{ mL}$ of $0.1000\text{ M}$ $\text{NaOH}$ ({{key:EQV}}):
+Next, the researcher verifies the buffer's $\text{pH}$ after the $5.0\text{ mM}$ ($0.0050\text{ M}$) ATP-hydrolysis acid spike reduces $[\text{A}^-]$ from $61.31\text{ mM}$ to $56.31\text{ mM}$ and raises $[\text{HA}]$ from $38.69\text{ mM}$ to $43.69\text{ mM}$ ({{key:BUF}}), and standardizes the $25.00\text{ mL}$ sulfuric acid sample neutralized by $24.50\text{ mL}$ of $0.1000\text{ M}$ $\text{NaOH}$ ({{key:C₁V₁}}):
 
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `7.2` {{key:ENTER}} `56.31` {{key:ENTER}} `43.69` {{key:÷}} | $0$ | $0$ | $7.2$ | $1.2889$ | Compute post-spike ratio $[\text{A}^-]/[\text{HA}] = 56.31 / 43.69 = 1.2889$; $\text{p}K_a$ in $Y$ |
 | {{key:BUF}} | $0$ | $0$ | $0$ | $7.3102$ | Evaluate post-spike buffer $\text{pH} = 7.20 + \log_{10}(1.2889) = 7.310$ ($\Delta\text{pH} = -0.090$) |
-| `0.1` {{key:ENTER}} `24.5` {{key:ENTER}} `25` {{key:EQV}} | $7.3102$ | $7.3102$ | $7.3102$ | $0.098$ | Evaluate acid normality $N_B = (0.1000 \times 24.50) / 25.00 = 0.0980\text{ N}$ |
+| `0.1` {{key:ENTER}} `24.5` {{key:ENTER}} `25` {{key:C₁V₁}} | $7.3102$ | $7.3102$ | $7.3102$ | $0.098$ | Evaluate acid normality $N_B = (0.1000 \times 24.50) / 25.00 = 0.0980\text{ N}$ |
 | `2` {{key:÷}} | $7.3102$ | $7.3102$ | $7.3102$ | **$0.049$** | Divide by $\nu = 2$ protons per $\text{H}_2\text{SO}_4$ for molarity $C_{\text{H}_2\text{SO}_4} = 0.0490\text{ M}$ |
 
 The SC-60 provides an interactive **`BUF` Buffer Workspace** accessed by pressing {{key:BUF}}:
@@ -1478,7 +1479,7 @@ Next, the researcher evaluates $\Delta G$ for an exothermic binding step ($\Delt
 
 The SC-60 features dedicated workspaces for spectrophotometry and thermodynamics:
 - **`εbc` Spectrophotometry Workspace ({{key:εbc}}):** Binds Absorbance ({{keycap:A}}), Molar Absorptivity ({{keycap:E}}), Path Length ({{keycap:B}}), and Concentration ({{keycap:C}}) across the softkeys. Striking {{key:SOLVE}} {{keycap:C}} solves for unknown concentration instantly.
-- **`PVT` / `CAL` Physical Chemistry Workspaces:** Dedicated solvers for ideal gas behavior ({{key:sc60:PVT}}) and solution calorimetry ({{key:sc60:CAL}}) streamline laboratory thermodynamic calculations.
+- **`PVT` / `CAL` Physical Chemistry Workspaces:** Dedicated solvers for ideal gas behavior ({{key:sc60:PVT}}) and solution calorimetry ({{key:sc60:VHF}}) streamline laboratory thermodynamic calculations.
 
 #### Back-Solving Unknown Extinction Coefficient in the Solver Workspace
 Suppose an uncharacterized synthetic dye ($c = 25.0\ \mu\text{M} = 2.50 \times 10^{-5}\text{ M}$) in a $b = 1.000\text{ cm}$ cuvette produces an absorbance reading of $A = 0.785$ at $550\text{ nm}$. What is its molar extinction coefficient?

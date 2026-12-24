@@ -171,7 +171,7 @@ Similarly, in chronic spinal cord injury (paraplegia and tetraplegia), severe mu
 
 Once the patient's dosing weight is correctly partitioned, the clinician must quantify the kidney's capacity to filter drug molecules from the bloodstream.
 
-### Physiology of Creatinine Elimination and the Cockcroft–Gault Equation ({{key:GFR}})
+### Physiology of Creatinine Elimination and the Cockcroft–Gault Equation ({{key:CrCl}})
 
 Glomerular filtration is a purely convective, passive physical process. Blood enters the renal glomerulus through the afferent arteriole under hydrostatic pressure ($\approx 50\text{ mmHg}$). Water and non-protein-bound solutes filter across three distinct barriers:
 1. Fenestrated endothelial cells of glomerular capillaries (pore size $\approx 70\text{ nm}$).
@@ -331,7 +331,7 @@ When a child with high ADH levels receives hypotonic maintenance fluids, the ren
 
 In response, pediatric medical societies worldwide issued updated clinical consensus guidelines: **hospitalized pediatric patients must receive isotonic maintenance crystalloids** (such as $D_5\ 0.9\%\ \text{NaCl}$ or balanced crystalloids) to preserve extracellular sodium tonicity during acute illness.
 
-### Resting Energy Expenditure ({{key:REE}}) and Kleiber Allometric Scaling ({{key:VET}})
+### Resting Energy Expenditure ({{key:BMR}}) and Kleiber Allometric Scaling ({{key:VET}})
 
 In clinical nutrition and critical care metabolism, the **Mifflin–St Jeor Equation** evaluates daily Resting Energy Expenditure ($\text{REE}$, in $\text{kcal/day}$):
 
@@ -362,7 +362,7 @@ On the **SC-80**, anthropometric profiling, weight partitioning, and renal clear
 | {{key:BSA}} | Immediate Stack | Register $Y$: Height $H_{\text{cm}}$ • Register $X$: Weight $W_{\text{kg}}$ | $B = \sqrt{H \cdot W / 3600}$ |
 | {{key:IBW}} | Immediate Stack | Register $Y$: Height $H_{\text{cm}}$ • Register $X$: Sex ($1=\text{male}, 0=\text{female}$) | $\text{IBW} = 50.0\text{ (or }45.5) + 0.9055(H - 152.4)$ |
 | {{key:ABW}} | Immediate Stack | Register $Y$: Actual $\text{TBW}$ • Register $X$: Ideal $\text{IBW}$ | $\text{ABW}_{0.40} = \text{IBW} + 0.40(\text{TBW} - \text{IBW})$ |
-| {{key:GFR}} | Immediate Stack | Profile: Age, Weight, Sex • Register $X$: Serum Creatinine $S_{\text{Cr}}$ | $\text{CrCl} = \frac{(140 - \text{Age}) \cdot W}{72 \cdot S_{\text{Cr}}} \times (0.85\text{ if female})$ |
+| {{key:CrCl}} | Immediate Stack | Profile: Age, Weight, Sex • Register $X$: Serum Creatinine $S_{\text{Cr}}$ | $\text{CrCl} = \frac{(140 - \text{Age}) \cdot W}{72 \cdot S_{\text{Cr}}} \times (0.85\text{ if female})$ |
 | {{key:421}} | Immediate Stack | Register $X$: Pediatric Weight $W_{\text{kg}}$ | 3-tier hourly maintenance rate ($4\text{ / }2\text{ / }1\text{ mL/kg/hr}$) |
 
 ---
@@ -376,8 +376,8 @@ To establish the dosing profile for a 68-year-old male patient ($H = 175\text{ c
 | `175` {{key:ENTER}} `88` {{key:BSA}} | $0$ | $0$ | $0$ | $2.0683$ | Compute Mosteller surface area $B = \sqrt{175 \times 88 / 3600} = 2.0683\text{ m}^2$ |
 | `175` {{key:IBW}} | $0$ | $0$ | $2.0683$ | $70.4646$ | Lift {{key:BSA}} to Register $Y$; evaluate Devine $\text{IBW}_{\text{male}} = 70.4646\text{ kg}$ |
 | `88` {{key:ABW}} | $0$ | $0$ | $2.0683$ | $77.4787$ | Blend $\text{IBW}$ ($Y$) and $\text{TBW} = 88\text{ kg}$ ($X$) into $\text{ABW} = 77.4787\text{ kg}$ |
-| `68` {{key:x⇄y}} `1.6` {{key:GFR}} | $2.0683$ | $2.0683$ | $2.0683$ | $48.4242$ | Evaluate {{key:ABW}}-adjusted clearance $C_{\text{ABW}} = 48.42\text{ mL/min}$ ($Z=68, Y=77.48, X=1.6$) |
-| `68` {{key:ENTER}} `88` {{key:ENTER}} `1.6` {{key:GFR}} | $48.4242$ | $48.4242$ | $48.4242$ | **$55.0000$** | Compare unadjusted total-weight clearance $C_{\text{TBW}} = 55.00\text{ mL/min}$ |
+| `68` {{key:x⇄y}} `1.6` {{key:CrCl}} | $2.0683$ | $2.0683$ | $2.0683$ | $48.4242$ | Evaluate {{key:ABW}}-adjusted clearance $C_{\text{ABW}} = 48.42\text{ mL/min}$ ($Z=68, Y=77.48, X=1.6$) |
+| `68` {{key:ENTER}} `88` {{key:ENTER}} `1.6` {{key:CrCl}} | $48.4242$ | $48.4242$ | $48.4242$ | **$55.0000$** | Compare unadjusted total-weight clearance $C_{\text{TBW}} = 55.00\text{ mL/min}$ |
 
 #### Step-by-Step Architectural Walkthrough:
 - **Steps 1–3:** Pushing height ($178\text{ cm}$) and mass ($88\text{ kg}$) to compute Mosteller BSA directly into Register $X$ ($2.0859\text{ m}^2$) while preserving height in $Y$.
@@ -428,7 +428,7 @@ A clinical pharmacist at the ICU bedside admits a 62-year-old female patient pre
 - Serum Creatinine $S_{\text{Cr}} = 1.40\text{ mg/dL}$
 - Biological Sex: Female
 
-The clinician initializes Patient Profile Mode through the contextual softkey {{keycap:PAT}} (accessible directly on the softkey row or within any clinical workspace such as {{key:sc80:BSA}}, {{key:sc80:GFR}}, or {{key:sc80:DRP}}):
+The clinician initializes Patient Profile Mode through the contextual softkey {{keycap:PAT}} (accessible directly on the softkey row or within any clinical workspace such as {{key:sc80:BSA}}, {{key:sc80:CrCl}}, or {{key:sc80:DRP}}):
 
 1. **Entering Patient Profile Mode ({{keycap:PAT}}):**
    Tapping {{keycap:PAT}} surfaces the dedicated bedside patient profile softkeys:
@@ -448,7 +448,7 @@ The clinician initializes Patient Profile Mode through the contextual softkey {{
    - **Body Surface Area ({{key:sc80:BSA}}):** Evaluating Mosteller surface area requires no parameter entry; pressing {{key:sc80:BSA}} automatically pulls $W = 78.0\text{ kg}$ and $H = 165.0\text{ cm}$ from the profile to yield $B = \sqrt{165.0 \times 78.0 / 3600} = \mathbf{1.8908\text{ m}^2}$.
    - **Ideal Body Weight ({{key:sc80:IBW}}):** Pressing {{key:sc80:IBW}} pulls $H = 165.0\text{ cm}$ and the female sex setting to compute Devine baseline lean mass: $\text{IBW} = 45.5 + 2.3 \times (64.96 - 60.0) = \mathbf{56.9094\text{ kg}}$.
    - **Adjusted Body Weight ({{key:sc80:ABW}}):** Evaluating obesity adjustment with the $40\%$ adiposity coefficient evaluates $\text{ABW}_{0.40} = 56.9094 + 0.40(78.0 - 56.9094) = \mathbf{65.3457\text{ kg}}$ for aminoglycoside and glycopeptide therapeutic dosing.
-   - **Cockcroft–Gault Creatinine Clearance ({{key:sc80:GFR}}):** Pressing {{key:sc80:GFR}} executes the complete Cockcroft–Gault renal clearance, automatically incorporating the $0.85\times$ female multiplier:
+   - **Cockcroft–Gault Creatinine Clearance ({{key:sc80:CrCl}}):** Pressing {{key:sc80:CrCl}} executes the complete Cockcroft–Gault renal clearance, automatically incorporating the $0.85\times$ female multiplier:
      $$\text{CrCl} = \frac{(140 - 62) \times 78.0}{72 \times 1.40} \times 0.85 = \frac{6084}{100.8} \times 0.85 = \mathbf{51.3036\text{ mL/min}}$$
    - **Vasoactive Inotropic Infusion ({{key:sc80:DRP}}):** In Chapter 23, titrating dopamine at $5.0\ \mu\text{g/kg/min}$ in a standard $400\text{ mg} / 250\text{ mL}$ bag automatically multiplies the mass rate by the patient's bound $78.0\text{ kg}$ mass, programming the volumetric pump directly at $\mathbf{14.625\text{ mL/hr}}$.
 
@@ -474,12 +474,12 @@ The clinician initializes Patient Profile Mode through the contextual softkey {{
 | `{{key:sc80:BSA}}` | $165.0000$ | $62.0000$ | $1.4000$ | **$1.8908$** | Auto-evaluate Mosteller surface area $B = \sqrt{165 \times 78 / 3600} = \mathbf{1.8908\text{ m}^2}$ |
 | `{{key:sc80:IBW}}` | $62.0000$ | $1.4000$ | $1.8908$ | **$56.9094$** | Auto-evaluate Devine female ideal weight $\text{IBW} = \mathbf{56.9094\text{ kg}}$ |
 | `78 {{key:ENTER}} {{key:sc80:ABW}}` | $1.4000$ | $1.8908$ | $56.9094$ | **$65.3457$** | Blend actual mass $78\text{ kg}$ and $\text{IBW}$: Adjusted Body Weight $\text{ABW}_{0.40} = \mathbf{65.3457\text{ kg}}$ |
-| `{{key:sc80:GFR}}` | $1.8908$ | $56.9094$ | $65.3457$ | **$51.3036$** | Auto-evaluate Cockcroft–Gault CrCl with female $0.85\times$ factor: $\mathbf{51.30\text{ mL/min}}$ |
+| `{{key:sc80:CrCl}}` | $1.8908$ | $56.9094$ | $65.3457$ | **$51.3036$** | Auto-evaluate Cockcroft–Gault CrCl with female $0.85\times$ factor: $\mathbf{51.30\text{ mL/min}}$ |
 | `{{key:sc80:▦}}` | $1.8908$ | $56.9094$ | $65.3457$ | $51.3036$ | Open dynamic `@PAT` ledger: inspect active `WT`, `HT`, `BSA`, `IBW`, and `GFR` |
 
 ---
 
-### Bidirectional Solver Workspaces ({{key:BSA}} and {{key:GFR}}): Solving Backward for Weight Limits
+### Bidirectional Solver Workspaces ({{key:BSA}} and {{key:CrCl}}): Solving Backward for Weight Limits
 
 When chemotherapy guidelines cap total body surface area, or when a clinical protocol mandates a minimum patient weight to tolerate a standard dose, the **SC-80** Bidirectional Equation Solver Workspaces isolate unknown anthropometric variables:
 
@@ -487,7 +487,7 @@ When chemotherapy guidelines cap total body surface area, or when a clinical pro
 | :--- | :--- | :--- | :--- |
 | {{key:C}} {{key:BSA}} (open workspace) | `BSA: B = √(H × W / 3600)` | {{keycap:B}} {{keycap:H}} {{keycap:W}} | Opens Body Surface Area workspace |
 | `1.90` $\to$ {{keycap:B}}, `178` $\to$ {{keycap:H}}, {{key:XEQ}} $\to$ {{keycap:W}} | `W = 73.0112` | `[B=1.90]` `[H=178]` `[W=73]` | Solves backward for maximum allowable weight $W = \mathbf{73.01\text{ kg}}$ |
-| {{key:C}} {{key:GFR}} (open workspace) | `GFR: C = (140 - A) × W / (72 × S)` | {{keycap:C}} {{keycap:A}} {{keycap:W}} {{keycap:S}} | Opens Cockcroft–Gault clearance workspace |
+| {{key:C}} {{key:CrCl}} (open workspace) | `GFR: C = (140 - A) × W / (72 × S)` | {{keycap:C}} {{keycap:A}} {{keycap:W}} {{keycap:S}} | Opens Cockcroft–Gault clearance workspace |
 | `50` $\to$ {{keycap:C}}, `68` $\to$ {{keycap:A}}, `1.6` $\to$ {{keycap:S}}, {{key:XEQ}} $\to$ {{keycap:W}} | `W = 80.0000` | `[C=50]` `[A=68]` `[W=80]` `[S=1.6]` | Solves backward for threshold weight $W = \mathbf{80.00\text{ kg}}$ at $\text{CrCl} = 50\text{ mL/min}$ |
 
 ---
@@ -620,7 +620,7 @@ The nurse programs the infusion pump to deliver exactly $26.40\text{ mL/hr}$.
 
 In austere field medicine, military operations, rural clinics, aeromedical evacuation, or hospital power-grid failure, electronic infusion pumps may be unavailable or disabled. The clinician must regulate fluid infusions using mechanical **gravity drip sets** controlled by a manual roller clamp.
 
-### Hydrostatics, Surface Tension, and Drop Orifice Physics ({{key:gtt}})
+### Hydrostatics, Surface Tension, and Drop Orifice Physics ({{key:421}})
 
 A gravity intravenous infusion represents a classic hydrostatic pressure-driven capillary flow system:
 
@@ -649,7 +649,7 @@ To standardize medical administration, manufacturers manufacture calibrated drip
 - **Macrodrip Sets (Adult Resuscitation):** Large-bore orifice delivering **$10\text{ gtt/mL}$**, **$15\text{ gtt/mL}$**, or **$20\text{ gtt/mL}$**. Used for rapid crystalloid boluses, whole blood, and surgical trauma infusions.
 - **Microdrip Sets (Pediatric & Vasoactive):** Precision needle-tip orifice delivering **$60\text{ gtt/mL}$** ($1\text{ drop} = 1/60\text{ mL} = 16.67\ \mu\text{L}$). Used for pediatric infusions and high-potency medications where droplet precision is paramount.
 
-#### Gravity Drop Frequency Formula ({{key:gtt}})
+#### Gravity Drop Frequency Formula ({{key:421}})
 To convert volumetric pump flow $Q$ ($\text{mL/hr}$) into an observable drop frequency $N$ (in drops per minute, $\text{gtt/min}$), the clinician scales by the drop factor and converts hours to minutes:
 
 **Eq. 23.2 — Gravity Drop Frequency from Volumetric Flow**
@@ -800,7 +800,7 @@ On the **SC-80**, mass flux conversions, gravity drip rates, perfusion pressures
 | Key / Solver | Mode | Inputs / Workspace Softkeys | Governing Expression |
 | :--- | :--- | :--- | :--- |
 | {{key:DRP}} | Immediate Stack | Register $Z$: Rate $R_{\mu\text{g/kg/min}}$, Register $Y$: Weight $W_{\text{kg}}$, Register $X$: Conc $C_{\mu\text{g/mL}}$ | $Q = R \cdot W \cdot 60 / C_{\text{drug}}$ |
-| {{key:gtt}} | Immediate Stack | Register $Y$: Flow $Q_{\text{mL/hr}}$, Register $X$: Drop Factor $DF_{\text{gtt/mL}}$ | $N = Q \cdot DF / 60$ |
+| {{key:421}} | Immediate Stack | Register $Y$: Flow $Q_{\text{mL/hr}}$, Register $X$: Drop Factor $DF_{\text{gtt/mL}}$ | $N = Q \cdot DF / 60$ |
 | {{key:MAP}} | Immediate Stack | Register $Y$: Systolic $SBP$, Register $X$: Diastolic $DBP$ | $\text{MAP} = DBP + (SBP - DBP)/3$ |
 | {{key:BRN}} | Immediate Stack | Register $Y$: Weight $W_{\text{kg}}$, Register $X$: $\%_{\text{TBSA}}$ | $V_{\text{24hr}} = 4.0 \cdot W \cdot \%_{\text{TBSA}}$ |
 
@@ -808,20 +808,20 @@ On the **SC-80**, mass flux conversions, gravity drip rates, perfusion pressures
 
 ### Auditing the Vasopressor Pump, Gravity Drip, and Burn Resuscitation on the Stack
 
-At the bedside, the clinical specialist first verifies the mass delivery of a norepinephrine infusion running at $5\ \mu\text{g/min}$ ($R = 5\ \mu\text{g/min} = 0.0833\ \mu\text{g/kg/min}$ for an $80\text{ kg}$ patient, or $24.0\text{ mg/hr}$ via `5` {{key:ENTER}} `80` {{key:DRP}}), computes the volumetric pump rate $R = 15.0\text{ mL/hr}$ for a $400\text{ mg} / 250\text{ mL}$ bag, preserves $R$ in Register $Y$ while evaluating a $15\text{ gtt/mL}$ gravity drip rate ($3.75\text{ gtt/min}$ via {{key:gtt}}), checks Mean Arterial Pressure ($106/52\text{ mmHg} \to \text{MAP} = 70.0\text{ mmHg}$), and computes the Parkland fluid requirement for an $80\text{ kg}$ burn patient across $35\%$ TBSA ($11{,}200\text{ mL}$ total, initial rate $\mathbf{700.0\text{ mL/hr}}$ via `80` {{key:ENTER}} `35` {{key:BRN}} `16` {{key:IV}}):
+At the bedside, the clinical specialist first verifies the mass delivery of a norepinephrine infusion running at $5\ \mu\text{g/min}$ ($R = 5\ \mu\text{g/min} = 0.0833\ \mu\text{g/kg/min}$ for an $80\text{ kg}$ patient, or $24.0\text{ mg/hr}$ via `5` {{key:ENTER}} `80` {{key:DRP}}), computes the volumetric pump rate $R = 15.0\text{ mL/hr}$ for a $400\text{ mg} / 250\text{ mL}$ bag, preserves $R$ in Register $Y$ while evaluating a $15\text{ gtt/mL}$ gravity drip rate ($3.75\text{ gtt/min}$ via {{key:421}}), checks Mean Arterial Pressure ($106/52\text{ mmHg} \to \text{MAP} = 70.0\text{ mmHg}$), and computes the Parkland fluid requirement for an $80\text{ kg}$ burn patient across $35\%$ TBSA ($11{,}200\text{ mL}$ total, initial rate $\mathbf{700.0\text{ mL/hr}}$ via `80` {{key:ENTER}} `35` {{key:BRN}} `16` {{key:÷}}):
 
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `5` {{key:ENTER}} `80` {{key:DRP}} | $0$ | $0$ | $0$ | $24.0000$ | Compute vasopressor mass delivery $\dot{m} = 24.00\text{ mg/hr}$ ($24{,}000\ \mu\text{g/hr}$) |
 | `400` {{key:ENTER}} `250` {{key:÷}} {{key:÷}} | $0$ | $0$ | $0$ | $15.0000$ | Divide by bag concentration $1.60\text{ mg/mL}$: pump rate $R = 15.00\text{ mL/hr}$ |
-| {{key:ENTER}} {{key:ENTER}} `15` {{key:gtt}} | $0$ | $0$ | $15.0000$ | $3.7500$ | Preserve $R = 15.00\text{ mL/hr}$ in $Y$ and compute $15\text{ gtt/mL}$ drip: $3.75\text{ gtt/min}$ |
+| {{key:ENTER}} {{key:ENTER}} `15` {{key:×}} `60` {{key:÷}} | $0$ | $0$ | $15.0000$ | $3.7500$ | Preserve $R = 15.00\text{ mL/hr}$ in $Y$ and compute $15\text{ gtt/mL}$ drip: $3.75\text{ gtt/min}$ |
 | `106` {{key:ENTER}} `52` {{key:MAP}} | $15$ | $15.0000$ | $3.7500$ | $70.0000$ | Evaluate Mean Arterial Pressure $\text{MAP} = 52 + (106 - 52)/3 = 70.0\text{ mmHg}$ |
-| `80` {{key:ENTER}} `35` {{key:BRN}} `16` {{key:IV}} | $3.75$ | $3.7500$ | $70.0000$ | **$700.000$** | Compute $24\text{-hr}$ Parkland volume ($11{,}200\text{ mL}$) and first-$8\text{-hr}$ rate $700.0\text{ mL/hr}$ |
+| `80` {{key:ENTER}} `35` {{key:BRN}} `16` {{key:÷}} | $3.75$ | $3.7500$ | $70.0000$ | **$700.000$** | Compute $24\text{-hr}$ Parkland volume ($11{,}200\text{ mL}$) and first-$8\text{-hr}$ rate $700.0\text{ mL/hr}$ |
 
 #### Step-by-Step Architectural Walkthrough:
 - **Steps 1–2:** Evaluating initial Mean Arterial Pressure ($58.33\text{ mmHg}$), proving severe hypoperfusion.
 - **Steps 3–5:** Loading mass flux ($0.08$), mass ($88$), and bag concentration ($16$) into the stack; executing {{key:DRP}} calculates the volumetric rate ($26.40\text{ mL/hr}$) in a single stroke.
-- **Step 6:** Converting volumetric flow into gravity drop frequency via {{key:gtt}} yields $26.40\text{ gtt/min}$.
+- **Step 6:** Converting volumetric flow into gravity drop frequency via {{key:421}} yields $26.40\text{ gtt/min}$.
 - **Steps 7–8:** Re-evaluating MAP after titration confirms successful resuscitation to $82.00\text{ mmHg}$.
 - **Steps 9–12:** The stack pivots immediately to the burn resuscitation: evaluating total 24-hour Parkland crystalloid volume ($11200\text{ mL}$), dividing by 16 to find the first 8-hour rate ($700.0\text{ mL/hr}$), and halving again to find the subsequent 16-hour rate ($350.0\text{ mL/hr}$).
 
@@ -856,7 +856,7 @@ The patient receives $42.19\text{ mL/hr}$ of epinephrine and $9.00\text{ mL/hr}$
 
 ---
 
-### Bidirectional Solver Workspaces ({{key:DRP}} and {{key:IV}}): Back-Calculating Delivered Dose from an Inherited Pump
+### Bidirectional Solver Workspaces ({{key:DRP}} and {{key:OSM}}): Back-Calculating Delivered Dose from an Inherited Pump
 
 During ICU shift changes or inter-hospital patient handoffs, transport nurses frequently inherit an running IV pump delivering a specific volumetric rate ($Q = 35.0\text{ mL/hr}$) for a patient of known weight ($W = 70.0\text{ kg}$) with a known bag concentration ($C_{\text{drug}} = 16.0\ \mu\text{g/mL}$). The transfer sheet is missing the prescribed mass flux rate.
 
@@ -1268,7 +1268,7 @@ The transport team can safely deliver a maximum oxygen flow rate of $7.00\text{ 
 
 ## Compartment Kinetics, Blood Gases, and Transport Oxygen on the Stack and in the Solver Workspace
 
-On the **SC-80**, pharmacokinetic elimination ({{key:PK}}), acid-base and electrolyte corrections ({{key:Na⁺}}, {{key:sc80:EOSM}}), cardiopulmonary indices ({{key:sc80:A-a}}, {{key:QTc}}, {{key:ICU}}), and oxygen tank budgeting ({{key:O₂}}) execute both on the RPN stack and in bidirectional Equation Solver Workspaces.
+On the **SC-80**, pharmacokinetic elimination ({{key:PK}}), acid-base and electrolyte corrections ({{key:Na⁺}}, {{key:sc80:EOSM}}), cardiopulmonary indices ({{key:sc80:A-a}}, {{key:QTc}}, {{key:SVR}}), and oxygen tank budgeting ({{key:O₂}}) execute both on the RPN stack and in bidirectional Equation Solver Workspaces.
 
 | Key / Solver | Mode | Inputs / Workspace Softkeys | Governing Expression |
 | :--- | :--- | :--- | :--- |
@@ -1287,7 +1287,7 @@ In the critical care unit, the pharmacist tracks therapeutic drug monitoring for
 | `12` {{key:×}} {{key:+/-}} {{key:eˣ}} {{key:×}} `0.75` {{key:÷}} | $0$ | $0$ | $0$ | $6.6667$ | First trough $C(12) = 5.0\text{ mg/L}$ scaled by $1/(1-0.25) \to C_{\text{ss,min}} = 6.67\text{ mg/L}$ |
 | `140` {{key:ENTER}} `102` {{key:ENTER}} `14` {{key:+}} {{key:-}} `5` {{key:+}} | $6.6667$ | $6.6667$ | $6.6667$ | $29.0000$ | Uncorrected $\text{AG} = 24.0$ plus $+5.0$ albumin correction $\to \text{AG}_{\text{corr}} = 29.0\text{ mEq/L}$ |
 | `4` {{key:ENTER}} `2` {{key:-}} `0.8` {{key:×}} `7.6` {{key:+}} | $6.6667$ | $6.6667$ | $29.0000$ | $9.2000$ | Payne Albumin-Corrected Calcium $\text{Ca}_{\text{corr}} = 7.6 + 0.8(4 - 2) = 9.20\text{ mg/dL}$ |
-| `420` {{key:ENTER}} `96` {{key:QTc}} | $29$ | $29.0000$ | $9.2000$ | **$531.2627$** | Bazett corrected interval $\text{QT}_c = 420 / \sqrt{60/96} = 531.26\text{ ms}$ |
+| `420` {{key:ENTER}} `96` {{key:QTc}} | $29$ | $29.0000$ | $491.2350$ | **$531.2627$** | Bazett corrected interval $\text{QT}_c = 420 / \sqrt{60/96} = 531.26\text{ ms}$ ($X$) and Fridericia $\text{QT}/\text{RR}^{1/3} = 491.23\text{ ms}$ ($Y$) |
 
 #### Step-by-Step Architectural Walkthrough:
 - **Steps 1–5:** Calculating post-distribution peak $C_0 = 20.00\text{ mg/L}$ and using {{key:PK}} to obtain $K = 0.11552\text{ hr}^{-1}$. In Step 4, multiplying rate constant $K$ by elapsed time $12.0\text{ hr}$ and exponentiating directly computes the fraction remaining ($0.2500$), which in Step 5 evaluates the pre-dose trough $C(12) = 5.00\text{ mg/L}$.
@@ -1332,7 +1332,7 @@ The regimen achieves a steady-state trough of $C_{\text{ss,min}} = 18.28\text{ m
 
 ---
 
-### Bidirectional Solver Workspaces ({{key:PK}}, {{key:ICU}}, {{key:VIL}}, {{key:O₂}})
+### Bidirectional Solver Workspaces ({{key:PK}}, {{key:SVR}}, {{key:RAD}}, {{key:O₂}})
 
 In high-stress clinical resuscitation, clinicians frequently need to solve multi-variable physical relationships backward—determining clearance from half-life, finding stroke volume from cardiac output, or calculating maximum allowable flight duration from remaining oxygen pressure.
 
@@ -1342,11 +1342,11 @@ The **SC-80** integrates dedicated Bidirectional Equation Solver Workspaces:
 | :--- | :--- | :--- | :--- |
 | {{key:C}} {{key:PK}} (open workspace) | `PK: T = .69315 × V / C` | {{keycap:T}} {{keycap:V}} {{keycap:C}} | Opens compartment pharmacokinetic workspace |
 | `6` $\to$ {{keycap:T}}, `25` $\to$ {{keycap:V}}, {{key:XEQ}} $\to$ {{keycap:C}} | `C = 2.8881` | `[T=6]` `[V=25]` `[C=2.89]` | Solves backward for systemic clearance $C_{\text{CL}} = \mathbf{2.888\text{ L/hr}}$ |
-| {{key:C}} {{key:VIL}} (open workspace) | `RAD: A = A0 × 2^(-T / H)` | {{keycap:A}} {{keycap:O}} {{keycap:T}} {{keycap:H}} | Opens radiopharmaceutical decay / half-life workspace |
+| {{key:C}} {{key:RAD}} (open workspace) | `RAD: A = A0 × 2^(-T / H)` | {{keycap:A}} {{keycap:O}} {{keycap:T}} {{keycap:H}} | Opens radiopharmaceutical decay / half-life workspace |
 | `100` $\to$ {{keycap:O}}, `6` $\to$ {{keycap:H}}, `12` $\to$ {{keycap:T}}, {{key:XEQ}} $\to$ {{keycap:A}} | `A = 25.0000` | `[A=25]` `[O=100]` `[T=12]` | Solves for remaining activity $A = \mathbf{25.0\text{ mCi}}$ after two Tc-99m half-lives |
 | {{key:C}} `32` {{key:ENTER}} `15` {{key:÷}} {{key:LN}} `6` {{key:PK}} {{key:÷}} | *(Normal Stack)* | *(Standard Spine)* | Solves exponential decay backward for hold time $T = \mathbf{6.559\text{ hr}}$ |
 | `1950` {{key:ENTER}} `70` {{key:O₂}} | *(Normal Stack)* | *(Standard Spine)* | Solves E-cylinder law for maximum safe oxygen flow rate $F = \mathbf{7.00\text{ L/min}}$ |
-| {{key:C}} {{key:ICU}}, `5.28` $\to$ {{keycap:Q}}, `96` $\to$ {{keycap:H}}, {{key:XEQ}} $\to$ {{keycap:S}} | `S = 55.0000` | `[Q=5.28]` `[H=96]` `[S=55]` | Solves {{key:ICU}} (`Q = H × S / 1000`) backward for stroke volume $S = \mathbf{55.0\text{ mL/beat}}$ |
+| {{key:C}} {{key:SVR}}, `5.28` $\to$ {{keycap:Q}}, `96` $\to$ {{keycap:H}}, {{key:XEQ}} $\to$ {{keycap:S}} | `S = 55.0000` | `[Q=5.28]` `[H=96]` `[S=55]` | Solves {{key:SVR}} (`Q = H × S / 1000`) backward for stroke volume $S = \mathbf{55.0\text{ mL/beat}}$ |
 
 Across all SC-80 workspaces, entering `0` into a variable softkey binds $0.0000$ to that variable (marked by `*`), while pressing Yellow Shift followed by the variable softkey ({{key:f}} `<SOFTKEY>`) unsets the parameter (flashing `UNSET <VAR>`), freeing it to be solved for bidirectionally.
 

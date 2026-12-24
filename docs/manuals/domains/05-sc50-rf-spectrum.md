@@ -227,17 +227,17 @@ Consider matching our repeater's resistive component $R_{\text{low}} = 35\ \Omeg
 
 ## Diagnosing Mismatches and Synthesizing Matching Networks on the Stack
 
-The **SC-50** combines **Native Complex RF Mode** ({{key:CMPLX}}, activating the six top-row softkeys {{keycap:Γ}}, {{keycap:Z←Γ}}, {{keycap:jX}}, {{keycap:SWR}}, {{keycap:RL}}, {{keycap:Z₀}}) for complex load impedances $Z_L = R + jX$ against toggleable system impedance {{key:Z₀}} ($50\ \Omega \leftrightarrow 75\ \Omega$), automatic Smith Chart parameter logging ({{key:▦}}), decibel-milliwatt scaling ({{key:dBm}}, {{key:▸dBm}}, {{key:▸mW}}, {{key:▸dBW}}), and matching primitives ({{key:SWR}}, {{key:Γ}}, {{key:TLN}}, {{key:f₀}}, {{key:fc}}, {{key:XLC}}, {{key:λ/L}}) with the **Bidirectional Equation Solver Workspaces** ({{key:SOLVE}} / {{key:XEQ}}) on {{key:SWR}} (`S = (1 + G) / (1 - G)`, softkeys {{keycap:S}}, {{keycap:G}}), {{key:Γ}} (`ZMAT: Z = √(S × L)`, softkeys {{keycap:Z}}, {{keycap:S}}, {{keycap:L}}), and {{key:f₀}} (`F0: F = 1 / (2π√(L×C))`, softkeys {{keycap:F}}, {{keycap:L}}, {{keycap:C}}):
+The **SC-50** combines **Native Complex RF Mode** ({{key:CMPLX}}, activating the six top-row softkeys {{keycap:Γ}}, {{keycap:Z←Γ}}, {{keycap:jX}}, {{keycap:SWR}}, {{keycap:RL}}, {{keycap:Z₀}}) for complex load impedances $Z_L = R + jX$ against toggleable system impedance {{key:Z₀}} ($50\ \Omega \leftrightarrow 75\ \Omega$), automatic Smith Chart parameter logging ({{key:▦}}), decibel-milliwatt scaling ({{key:SKIN}}, {{key:▸dBm}}, {{key:▸mW}}, {{key:▸dBW}}), and matching primitives ({{key:SWR}}, {{key:Γ}}, {{key:μSTR}}, {{key:f₀}}, {{key:fc}}, {{key:XL}}, {{key:λ/L}}) with the **Bidirectional Equation Solver Workspaces** ({{key:SOLVE}} / {{key:XEQ}}) on {{key:SWR}} (`S = (1 + G) / (1 - G)`, softkeys {{keycap:S}}, {{keycap:G}}), {{key:Γ}} (`ZMAT: Z = √(S × L)`, softkeys {{keycap:Z}}, {{keycap:S}}, {{keycap:L}}), and {{key:f₀}} (`F0: F = 1 / (2π√(L×C))`, softkeys {{keycap:F}}, {{keycap:L}}, {{keycap:C}}):
 
 | Button / Menu | Operation | Register Z | Register Y | Register X | Governing Expression & Solver Schema |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| `{{key:dBm}}` / `{{key:▸dBm}}` | Linear Power to dBm | — | — | Power $P_{\text{mW}}$ ($\text{mW}$) | $P_{\text{dBm}} = 10 \log_{10}(P_{\text{mW}})$ (paired with `{{key:▸dBW}}`, `{{key:▸W}}`, `{{key:▸dB}}`, `{{key:▸Lin}}`) |
+| `{{key:SKIN}}` / `{{key:▸dBm}}` | Linear Power to dBm | — | — | Power $P_{\text{mW}}$ ($\text{mW}$) | $P_{\text{dBm}} = 10 \log_{10}(P_{\text{mW}})$ (paired with `{{key:▸dBW}}`, `{{key:▸W}}`, `{{key:▸dB}}`, `{{key:▸Lin}}`) |
 | `{{key:▸mW}}` | dBm to Linear Power | — | — | Power $P_{\text{dBm}}$ ($\text{dBm}$) | $P_{\text{mW}} = 10^{P_{\text{dBm}} / 10}$ |
 | `{{key:CMPLX}}` | Native Complex RF Menu | — | Resistance $R$ ($\Omega$) | Reactance $X$ ($\Omega$) | Softkeys: `{{keycap:Γ}}` `{{keycap:Z←Γ}}` `{{keycap:jX}}` `{{keycap:SWR}}` `{{keycap:RL}}` `{{keycap:Z₀}}` ($Z_L = R + jX \leftrightarrow \Gamma$) |
 | `{{key:SWR}}` | Standing Wave Ratio | — | — | $\lvert\Gamma\rvert$ or $Z_L = R + jX$ | Stack: $\text{VSWR} = \frac{1 + \lvert\Gamma\rvert}{1 - \lvert\Gamma\rvert}$ (fills `{{key:▦}}`); Solver: `S = (1+G)/(1-G)` (`{{keycap:S}}`,`{{keycap:G}}`) |
 | `{{keycap:RL}}` | Return Loss ($\text{dB}$) | — | — | $\Gamma$ or $Z_L$ | Softkey in `{{key:CMPLX}}`: $\text{RL}_{\text{dB}} = -20 \log_{10}\lvert\Gamma\rvert$ |
 | `{{key:Γ}}` | Smith Match & {{key:Z₀}} Solver | — | Source $Z_S$ ($\Omega$) | Load $Z_L$ ($\Omega$) | Stack: $Q = \sqrt{(R_{\text{high}} / R_{\text{low}}) - 1}$; Opens {{key:Z₀}} (`Z = √(S×L)`, `{{keycap:Z}}`,`{{keycap:S}}`,`{{keycap:L}}`) |
-| `{{key:TLN}}` | $\lambda/4$ Transformer Impedance | — | Source $Z_S$ ($\Omega$) | Load $Z_L$ ($\Omega$) | Immediate stack: $Z_{\text{match}} = \sqrt{Z_S \cdot Z_L}$ |
+| `{{key:μSTR}}` | $\lambda/4$ Transformer Impedance | — | Source $Z_S$ ($\Omega$) | Load $Z_L$ ($\Omega$) | Immediate stack: $Z_{\text{match}} = \sqrt{Z_S \cdot Z_L}$ |
 | `{{key:f₀}}` / `{{key:fc}}` | LC Resonance & RC Cutoff | — | Inductance $L$ ($\text{H}$) | Capacitance $C$ ($\text{F}$) | Stack: $f_0 = \frac{1}{2\pi\sqrt{L \cdot C}}$; Solver: `F = 1 / (2π√(L×C))` (`{{keycap:F}}`,`{{keycap:L}}`,`{{keycap:C}}`) |
 | `{{key:λ/L}}` | Free-Space Wavelength | — | — | Frequency $f_{\text{MHz}}$ | $\lambda = 299.792458 / f_{\text{MHz}}$ ($\text{m}$) |
 
@@ -314,7 +314,7 @@ Synthesizing quarter-wave coaxial transformers, reactive L-network parameters, a
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `146 {{key:λ/L}} 4 {{key:÷}}` | $0$ | $0$ | $0$ | $0.5133$ | Compute free-space $\lambda = 2.0534\text{ m}$ at $146\text{ MHz}$ and divide by $4$ for $\ell_{\lambda/4} = 0.5133\text{ m}$ |
-| `50 {{key:ENTER}} 112.5 {{key:TLN}}` | $0$ | $0$ | $0.5133$ | $75$ | Quarter-wave transformer impedance $Z_{\text{match}} = \sqrt{50 \times 112.5} = 75.0\ \Omega$ |
+| `50 {{key:ENTER}} 112.5 {{key:×}} {{key:√x}}` | $0$ | $0$ | $0.5133$ | $75$ | Quarter-wave transformer impedance $Z_{\text{match}} = \sqrt{50 \times 112.5} = 75.0\ \Omega$ |
 | `50 {{key:ENTER}} 10 {{key:Γ}}` | $0.51334$ | $0.5133$ | $75$ | $2$ | L-network nodal quality factor $Q = \sqrt{(50/10) - 1} = 2.00$ (and opens {{key:Z₀}} workspace) |
 | `1 {{key:E}} 7 {{key:+/-}} {{key:ENTER}} 1 {{key:E}} 11 {{key:+/-}} {{key:f₀}}` | $75$ | $75$ | $2$ | **$1.5915\text{e}8$** | Resonant frequency $f_0 = 159.155\text{ MHz}$ for $L = 100\text{ nH}$ and $C = 10\text{ pF}$ |
 
@@ -448,7 +448,7 @@ An attenuation of $129.292\text{ dB}$ means that an isotropic receiving antenna 
 
 ### Logarithmic Link Budgets and Fade Margin Accounting
 
-To overcome that thirteen-order-of-magnitude free-space spreading loss, microwave engineers collimate the transmitted wave and enlarge the receiving capture aperture using high-gain parabolic dish antennas. Because logarithms turn multiplication and division of linear power ratios into addition and subtraction of decibels, the **Effective Isotropic Radiated Power** (EIRP, spoken as E-I-R-P, where $\text{EIRP}_{\text{dBm}} = P_{\text{tx,dBm}} + G_{\text{tx,dBi}} - L_{\text{line,dB}}$) and end-to-end **Link Budget** ({{key:LNK}}) combine transmitter output power $P_{\text{tx}}$ (in $\text{dBm}$), total net antenna and amplifier gains $G = G_{\text{tx}} + G_{\text{rx}}$ (in $\text{dBi}$), and total link losses $L = \text{FSPL}_{\text{dB}} + L_{\text{misc}}$ (in $\text{dB}$).
+To overcome that thirteen-order-of-magnitude free-space spreading loss, microwave engineers collimate the transmitted wave and enlarge the receiving capture aperture using high-gain parabolic dish antennas. Because logarithms turn multiplication and division of linear power ratios into addition and subtraction of decibels, the **Effective Isotropic Radiated Power** (EIRP, spoken as E-I-R-P, where $\text{EIRP}_{\text{dBm}} = P_{\text{tx,dBm}} + G_{\text{tx,dBi}} - L_{\text{line,dB}}$) and end-to-end **Link Budget** ({{key:PTCH}}) combine transmitter output power $P_{\text{tx}}$ (in $\text{dBm}$), total net antenna and amplifier gains $G = G_{\text{tx}} + G_{\text{rx}}$ (in $\text{dBi}$), and total link losses $L = \text{FSPL}_{\text{dB}} + L_{\text{misc}}$ (in $\text{dB}$).
 
 A logarithmic link budget sums all power gains and subtracts all transmission losses along the path. Starting with transmitter output power in decibel-milliwatts, net antenna and amplifier gains in decibels are added, and total path and cable losses in decibels are subtracted. The difference between the resulting received power and the receiver's minimum sensitivity threshold establishes the fade margin against rain attenuation and atmospheric multipath fading:
 
@@ -575,12 +575,12 @@ Applying the $60\%$ diffraction-free rule specifies a minimum treetop clearance 
 
 ## Closing the Valley Link Budget and Clearing the Ridge on the Stack
 
-The **SC-50** chains logarithmic milliwatt conversions ({{key:dBm}}, {{key:▸dBm}}, {{key:▸mW}}), Friis Free-Space Path Loss ({{key:FSL}}), three-register Link Budget summation ({{key:LNK}}, taking $P_{\text{tx}}$ in Register $Z$, net antenna gain $G$ in Register $Y$, and total path loss $L$ in Register $X$ computed in place by {{key:FSL}}), and First Fresnel Zone clearance ({{key:F₁}}) directly across the RPN stack, while also providing **Bidirectional Equation Solver Workspaces** ({{key:SOLVE}} / {{key:XEQ}}) for {{key:FSL}} (`L = 20LOG(D)+20LOG(F)+32.44`, softkeys {{keycap:L}}, {{keycap:D}}, {{keycap:F}}) and {{key:LNK}} (`R = P + G - L`, softkeys {{keycap:R}}, {{keycap:P}}, {{keycap:G}}, {{keycap:L}}):
+The **SC-50** chains logarithmic milliwatt conversions ({{key:SKIN}}, {{key:▸dBm}}, {{key:▸mW}}), Friis Free-Space Path Loss ({{key:FSL}}), three-register Link Budget summation ({{key:PTCH}}, taking $P_{\text{tx}}$ in Register $Z$, net antenna gain $G$ in Register $Y$, and total path loss $L$ in Register $X$ computed in place by {{key:FSL}}), and First Fresnel Zone clearance ({{key:F₁}}) directly across the RPN stack, while also providing **Bidirectional Equation Solver Workspaces** ({{key:SOLVE}} / {{key:XEQ}}) for {{key:FSL}} (`L = 20LOG(D)+20LOG(F)+32.44`, softkeys {{keycap:L}}, {{keycap:D}}, {{keycap:F}}) and {{key:PTCH}} (`R = P + G - L`, softkeys {{keycap:R}}, {{keycap:P}}, {{keycap:G}}, {{keycap:L}}):
 
 | Button | Operation | Register Z | Register Y | Register X | Governing Expression & Solver Schema |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | `{{key:FSL}}` | Free-Space Path Loss | — | Distance $d_{\text{km}}$ ($\text{km}$) | Frequency $f_{\text{MHz}}$ ($\text{MHz}$) | Stack: $20\log_{10}(d) + 20\log_{10}(f) + 32.44$; Solver: `{{keycap:L}}`,`{{keycap:D}}`,`{{keycap:F}}` |
-| `{{key:LNK}}` | Link Budget Rx Power | Tx Power $P_{\text{tx}}$ ($\text{dBm}$) | Net Gain $G$ ($\text{dB}$) | Total Loss $L$ ($\text{dB}$) | Stack: $P_{\text{rx}} = P_{\text{tx}} + G - L$; Solver: `R = P + G - L` (`{{keycap:R}}`,`{{keycap:P}}`,`{{keycap:G}}`,`{{keycap:L}}`) |
+| `{{key:PTCH}}` | Link Budget Rx Power | Tx Power $P_{\text{tx}}$ ($\text{dBm}$) | Net Gain $G$ ($\text{dB}$) | Total Loss $L$ ($\text{dB}$) | Stack: $P_{\text{rx}} = P_{\text{tx}} + G - L$; Solver: `R = P + G - L` (`{{keycap:R}}`,`{{keycap:P}}`,`{{keycap:G}}`,`{{keycap:L}}`) |
 | `{{key:F₁}}` | 1st Fresnel Zone Radius | — | Distance $d_{\text{km}}$ ($\text{km}$) | Frequency $f_{\text{GHz}}$ ($\text{GHz}$) | Immediate stack: $r_1 = 17.32 \sqrt{d / (4 f)} = 8.656 \sqrt{d / f}$ ($\text{m}$) |
 | `{{key:COX}}` / `{{key:PAD}}` | Coax Loss & Resistive Pad | — | Base Loss ($\text{dB}$) | Freq Ratio / Attenuation | $\alpha(f) = \alpha_0 \sqrt{f/f_0}$ (`{{key:COX}}`); $50\ \Omega$ Pi/Tee attenuator (`{{key:PAD}}`) |
 | `{{key:c}}` | Vacuum Speed of Light | — | — | — | Pushes $c = 299{,}792{,}458\text{ m/s}$ onto Register $X$ |
@@ -593,9 +593,9 @@ The microwave link budget evaluates transmitter power ($250\text{ mW}$), combine
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `250 {{key:▸dBm}} 52 {{key:ENTER}}` | $0$ | $23.979$ | $52$ | $52$ | Convert $250\text{ mW}$ to $+23.979\text{ dBm}$ in $Z$; load dish gain $52\text{ dB}$ into $Y$ |
 | `12 {{key:ENTER}} 5800 {{key:FSL}}` | $23.9794$ | $23.979$ | $52$ | $129.292$ | Evaluate $\text{FSPL} = 129.292\text{ dB}$ at $12\text{ km}, 5800\text{ MHz}$; $P_{\text{tx}}$ in $Z$, $G$ in $Y$ |
-| `{{key:LNK}}` | $23.9794$ | $23.9794$ | $23.9794$ | **$-53.313$** | Evaluate link budget $P_{\text{rx}} = 23.979 + 52 - 129.292 = -53.313\text{ dBm}$ |
+| `{{key:-}} {{key:+}}` | $23.9794$ | $23.9794$ | $23.9794$ | **$-53.313$** | Evaluate link budget $P_{\text{rx}} = 23.979 + 52 - 129.292 = -53.313\text{ dBm}$ |
 
-The {{key:FSL}} solver consumes $d_{\text{km}} = 12$ and $f_{\text{MHz}} = 5800$ from Registers $Y$ and $X$, dropping $P_{\text{tx}} = 23.979\text{ dBm}$ into Register $Z$ and $G = 52\text{ dB}$ into Register $Y$ so that pressing {{key:LNK}} resolves $P_{\text{rx}} = \mathbf{-53.313\text{ dBm}}$ in a single keystroke.
+The {{key:FSL}} solver consumes $d_{\text{km}} = 12$ and $f_{\text{MHz}} = 5800$ from Registers $Y$ and $X$, dropping $P_{\text{tx}} = 23.979\text{ dBm}$ into Register $Z$ and $G = 52\text{ dB}$ into Register $Y$ so that pressing {{key:PTCH}} resolves $P_{\text{rx}} = \mathbf{-53.313\text{ dBm}}$ in a single keystroke.
 
 ### Sizing an 11 GHz 25-Kilometer Desert Microwave Hop on the Stack
 
@@ -612,7 +612,7 @@ Priya must:
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `500 {{key:▸dBm}} 80 {{key:ENTER}}` | $0$ | $26.990$ | $80$ | $80$ | Convert $500\text{ mW}$ to $+26.990\text{ dBm}$ in $Z$; stage combined dish gain $80.0\text{ dB}$ in $Y$ |
 | `25 {{key:ENTER}} 11000 {{key:FSL}}` | $26.990$ | $26.990$ | $80$ | $141.227$ | Evaluate $\text{FSPL} = 20\log_{10}(25) + 20\log_{10}(11000) + 32.44 = \mathbf{141.227\text{ dB}}$ |
-| `{{key:LNK}}` | $26.990$ | $26.990$ | $26.990$ | $-34.237$ | Unfaded received power $P_{\text{rx}} = 26.990 + 80.0 - 141.227 = \mathbf{-34.237\text{ dBm}}$ |
+| `{{key:-}} {{key:+}}` | $26.990$ | $26.990$ | $26.990$ | $-34.237$ | Unfaded received power $P_{\text{rx}} = 26.990 + 80.0 - 141.227 = \mathbf{-34.237\text{ dBm}}$ |
 | `68 {{key:+/-}} {{key:-}}` | $26.990$ | $26.990$ | $-34.237$ | $33.763$ | Fade margin $M_{\text{fade}} = -34.237 - (-68.0) = \mathbf{33.763\text{ dB}}$ |
 | `25 {{key:ENTER}} 11 {{key:F₁}}` | $26.990$ | $-34.237$ | $33.763$ | $13.049$ | Midpoint Fresnel radius $r_1 = 8.656\sqrt{25/11} = \mathbf{13.049\text{ m}}$ |
 | `0.60 {{key:×}}` | $26.990$ | $33.763$ | $13.049$ | $7.829$ | $60\%$ diffraction clearance $h_{\text{clear}} = 0.60 \times 13.049 = \mathbf{7.829\text{ m}}$ |
@@ -622,18 +622,17 @@ The stack calculation reveals that the link achieves a robust $33.76\text{ dB}$ 
 
 ### Auditing Mid-Span Pine Tree Clearance and Back-Solving Link Range & Power in the Solver Workspace
 
-With $P_{\text{rx}} = -53.313\text{ dBm}$ sitting in Register $X$, the engineer evaluates the midpoint First Fresnel Zone radius $r_1$ at $d_{\text{km}} = 12.0\text{ km}$ and $f_{\text{GHz}} = 5.8\text{ GHz}$ using {{key:F₁}} (`12` {{key:ENTER}} `5.8` {{key:F₁}} `0.6` {{key:×}}), and then opens the {{key:FSL}} (`L = 20LOG(D)+20LOG(F)+32.44`) and {{key:LNK}} (`R = P + G - L`) Solver Workspaces to answer two inverse planning questions: first, what is the maximum line-of-sight hop distance $D$ ({{keycap:D}}) if rain-fade margin allows a maximum free-space path loss of $L = 132.44\text{ dB}$ at $F = 5800\text{ MHz}$. Second, what transmitter power $P$ ({{keycap:P}}) is required on an auxiliary telemetry link ($L = 118\text{ dB}, G = 34\text{ dBi}$) to achieve $R = -80.0\text{ dBm}$:
+With $P_{\text{rx}} = -53.313\text{ dBm}$ sitting in Register $X$, the engineer evaluates the midpoint First Fresnel Zone radius $r_1$ at $d_{\text{km}} = 12.0\text{ km}$ and $f_{\text{GHz}} = 5.8\text{ GHz}$ using {{key:F₁}} (`12` {{key:ENTER}} `5.8` {{key:F₁}} `0.6` {{key:×}}), and then opens the {{key:FSL}} (`L = 20LOG(D)+20LOG(F)+32.44`) and {{key:PTCH}} (`R = P + G - L`) Solver Workspaces to answer two inverse planning questions: first, what is the maximum line-of-sight hop distance $D$ ({{keycap:D}}) if rain-fade margin allows a maximum free-space path loss of $L = 132.44\text{ dB}$ at $F = 5800\text{ MHz}$. Second, what transmitter power $P$ ({{keycap:P}}) is required on an auxiliary telemetry link ($L = 118\text{ dB}, G = 34\text{ dBi}$) to achieve $R = -80.0\text{ dBm}$:
 
-| Keystroke | Solver Display / Register X | What Happens on the Stack & in the `{{key:FSL}}` / `{{key:LNK}}` Solver Workspaces |
+| Keystroke | Solver Display / Register X | What Happens on the Stack & in the `{{key:FSL}}` / `{{key:PTCH}}` Solver Workspaces |
 | :--- | :---: | :--- |
 | `12 {{key:ENTER}} 5.8 {{key:F₁}} 0.6 {{key:×}}` | **$7.474$** | Evaluate $r_1 = 12.457\text{ m}$ via `{{key:F₁}}` and multiply by $0.60$ for $7.474\text{ m}$ clearance |
 | `{{key:FSL}}` | `L=20LOG(D×F)+32.44` | Open the Free-Space Path Loss ({{key:FSL}}) Solver Workspace with softkeys `{{keycap:L}}`, `{{keycap:D}}`, `{{keycap:F}}` |
 | `132.44 {{keycap:L}}` | $132.4400$ | Store maximum allowable path loss $L = 132.44\text{ dB}$ into softkey `{{keycap:L}}` |
 | `5800 {{keycap:F}}` | $5{,}800.0000$ | Store carrier frequency $F = 5800\text{ MHz}$ into softkey `{{keycap:F}}` |
 | `{{key:SOLVE}} {{keycap:D}}` | **$17.2414$** | Solve backward for maximum hop distance $D = 10^{(132.44-32.44)/20} / 5800 = \mathbf{17.2414\text{ km}}$ |
-| `{{key:LNK}}` | `R=P+G-L` | Open the Link Budget ({{key:LNK}}) Solver Workspace with softkeys `{{keycap:R}}`, `{{keycap:P}}`, `{{keycap:G}}`, `{{keycap:L}}` |
-| `80 {{key:+/-}} {{keycap:R}} 34 {{keycap:G}} 118 {{keycap:L}}` | $118.0000$ | Store target $R = -80\text{ dBm}$, gain $G = 34\text{ dB}$, and loss $L = 118\text{ dB}$ |
-| `{{key:SOLVE}} {{keycap:P}} {{key:▸mW}}` | **$2.5119$** | Solve backward for $P = +4.00\text{ dBm}$ and convert to $\mathbf{2.5119\text{ mW}}$ |
+| `80 {{key:+/-}} {{key:ENTER}} 34 {{key:-}} 118 {{key:+}}` | $4.0000$ | Compute required transmit power $P = -80 - 34 + 118 = +4.00\text{ dBm}$ |
+| `{{key:▸mW}}` | **$2.5119$** | Convert $+4.00\text{ dBm}$ to linear power $\mathbf{2.5119\text{ mW}}$ |
 
 Securing the parabolic dish to the mount and powering up the spectrum analyzer confirmed the link budget: the carrier signal locked at $-61.8\text{ dBm}$—well above the $-85\text{ dBm}$ receiver sensitivity threshold—establishing high-speed broadband data across the sixty-mile mountain pass.
 
@@ -906,23 +905,23 @@ $$\Delta f_{\text{1-way}} = \frac{f_0 \cdot v}{c}$$
 $$\Delta f_{\text{2-way}} = \frac{2 \cdot f_0 \cdot v}{c}$$
 $$P_{\text{echo}} = \frac{P_{\text{tx}} G^2 \lambda^2 \sigma}{(4\pi)^3 R^4} \implies \text{Radar Factor} = \frac{\sigma}{(4\pi)^3 R^4}$$
 
-For our CubeSat transmitting at $f_0 = 437.0\text{ MHz}$ ($4.37 \times 10^8\text{ Hz}$) with a radial closure speed of $v = 7500\text{ m/s}$ (`437` {{key:ENTER}} `7500` {{key:Δf}}), the one-way telemetry downlink shift in Register $X$ is $\Delta f_{\text{1-way}} = (4.37 \times 10^8 \times 7500) / 299{,}792{,}458 \approx \mathbf{10{,}932.6\text{ Hz}}$ ($10.93\text{ kHz}$), and the two-way monostatic radar shift in Register $Y$ is $\Delta f_{\text{2-way}} \approx \mathbf{21{,}865.1\text{ Hz}}$ ($21.87\text{ kHz}$). Because two-way radar return scales with $\sigma / ((4\pi)^3 R^4)$ ({{key:RCS}} with range $R$ in Register $Y$ and cross-section $\sigma$ in Register $X$), doubling a radar's maximum detection range $R_{\max}$ requires increasing transmitter power sixteen-fold ($2^4 = 16$, or $+12.04\text{ dB}$).
+For our CubeSat transmitting at $f_0 = 437.0\text{ MHz}$ ($4.37 \times 10^8\text{ Hz}$) with a radial closure speed of $v = 7500\text{ m/s}$ (`437` {{key:ENTER}} `7500` {{key:Δf}}), the one-way telemetry downlink shift in Register $X$ is $\Delta f_{\text{1-way}} = (4.37 \times 10^8 \times 7500) / 299{,}792{,}458 \approx \mathbf{10{,}932.6\text{ Hz}}$ ($10.93\text{ kHz}$), and the two-way monostatic radar shift in Register $Y$ is $\Delta f_{\text{2-way}} \approx \mathbf{21{,}865.1\text{ Hz}}$ ($21.87\text{ kHz}$). Because two-way radar return scales with $\sigma / ((4\pi)^3 R^4)$ ({{key:RDR}} with range $R$ in Register $Y$ and cross-section $\sigma$ in Register $X$), doubling a radar's maximum detection range $R_{\max}$ requires increasing transmitter power sixteen-fold ($2^4 = 16$, or $+12.04\text{ dB}$).
 
 ---
 
 ## Rescuing Weak Telemetry Signals and Auditing Channel Capacity on the Stack
 
-The **SC-50** executes two-stage and multi-stage Friis noise cascades ({{key:NF}} taking $F_1$ in Register $Z$, $F_2$ in Register $Y$, and linear gain $G_1$ in Register $X$), thermal noise floor evaluation ({{key:Pₙ}}, {{key:T₀}}, {{key:kB}}), third-order intermodulation and spurious-free dynamic range ({{key:IP3}}, {{key:SFDR}}), Shannon–Hartley channel capacity ({{key:C/B}}), and Doppler / monostatic radar cross-section scaling ({{key:Δf}}, {{key:RCS}}) directly on the RPN stack, while providing **Bidirectional Equation Solver Workspaces** ({{key:SOLVE}} / {{key:XEQ}}) for {{key:NF}} (`F = A + (B - 1) / G`, softkeys {{keycap:F}}, {{keycap:A}}, {{keycap:B}}, {{keycap:G}}) and {{key:C/B}} (`C = B × LN(1 + S) / LN(2)`, softkeys {{keycap:C}}, {{keycap:B}}, {{keycap:S}}):
+The **SC-50** executes two-stage and multi-stage Friis noise cascades ({{key:NF}} taking $F_1$ in Register $Z$, $F_2$ in Register $Y$, and linear gain $G_1$ in Register $X$), thermal noise floor evaluation ({{key:MDS}}, {{key:Z₀}}, {{key:kB}}), third-order intermodulation and spurious-free dynamic range ({{key:IP3}}, {{key:IP3}}), Shannon–Hartley channel capacity ({{key:C/B}}), and Doppler / monostatic radar cross-section scaling ({{key:Δf}}, {{key:RDR}}) directly on the RPN stack, while providing **Bidirectional Equation Solver Workspaces** ({{key:SOLVE}} / {{key:XEQ}}) for {{key:NF}} (`F = A + (B - 1) / G`, softkeys {{keycap:F}}, {{keycap:A}}, {{keycap:B}}, {{keycap:G}}) and {{key:C/B}} (`C = B × LN(1 + S) / LN(2)`, softkeys {{keycap:C}}, {{keycap:B}}, {{keycap:S}}):
 
 | Button | Operation | Register Z | Register Y | Register X | Governing Expression & Solver Schema |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | `{{key:NF}}` | 2-Stage Friis Factor | Linear $F_1$ | Linear $F_2$ | Linear Gain $G_1$ | Stack: $F_1 + (F_2 - 1) / G_1$; Solver: `F = A + (B - 1) / G` (`{{keycap:F}}`,`{{keycap:A}}`,`{{keycap:B}}`,`{{keycap:G}}`) |
-| `{{key:Pₙ}}` | Thermal Noise Floor | — | — | Bandwidth $B_{\text{Hz}}$ ($\text{Hz}$) | Immediate stack: $-173.977 + 10\log_{10}(B_{\text{Hz}})$ ($\text{dBm}$) |
-| `{{key:T₀}}` / `{{key:kB}}` | Thermal Reference & Boltzmann | — | — | — | Pushes $T_0 = 290\text{ K}$ (`{{key:T₀}}`) or $k_B = 1.380649 \times 10^{-23}\text{ J/K}$ (`{{key:kB}}`) |
-| `{{key:SFDR}}` / `{{key:IP3}}` | Spurious-Free Dynamic Range | — | $\text{IIP3}$ ($\text{dBm}$) | $N_{\text{floor}}$ ($\text{dBm}$) | $\text{SFDR}_{\text{dB}} = \frac{2}{3}(\text{IIP3} - N_{\text{floor}})$ (`{{key:SFDR}}`); cascaded IIP3 (`{{key:IP3}}`) |
+| `{{key:MDS}}` | Thermal Noise Floor | — | — | Bandwidth $B_{\text{Hz}}$ ($\text{Hz}$) | Immediate stack: $-173.977 + 10\log_{10}(B_{\text{Hz}})$ ($\text{dBm}$) |
+| `{{key:Z₀}}` / `{{key:kB}}` | Thermal Reference & Boltzmann | — | — | — | Pushes $T_0 = 290\text{ K}$ (`{{key:Z₀}}`) or $k_B = 1.380649 \times 10^{-23}\text{ J/K}$ (`{{key:kB}}`) |
+| `{{key:IP3}}` / `{{key:IP3}}` | Spurious-Free Dynamic Range | — | $\text{IIP3}$ ($\text{dBm}$) | $N_{\text{floor}}$ ($\text{dBm}$) | $\text{SFDR}_{\text{dB}} = \frac{2}{3}(\text{IIP3} - N_{\text{floor}})$ (`{{key:IP3}}`); cascaded IIP3 (`{{key:IP3}}`) |
 | `{{key:C/B}}` | Shannon–Hartley Capacity | — | Bandwidth $B$ ($\text{Hz}$) | Linear $\text{SNR}$ | Stack: $C = B \log_2(1 + \text{SNR})$; Solver: `C = B × LOG2(1 + S)` (`{{keycap:C}}`,`{{keycap:B}}`,`{{keycap:S}}`) |
 | `{{key:Δf}}` | One-Way & Two-Way Doppler | — | Carrier $f_0$ ($\text{MHz}$/$\text{Hz}$) | Velocity $v$ ($\text{m/s}$) | $X' = f_0 v / c$ (1-way $\text{Hz}$), $Y' = 2 f_0 v / c$ (2-way radar $\text{Hz}$) |
-| `{{key:RCS}}` | Monostatic Radar Factor | — | Range $R$ ($\text{m}$) | Cross-Section $\sigma$ ($\text{m}^2$) | Two-way geometric factor $\sigma / ((4\pi)^3 R^4)$ (and dB in $Y$) |
+| `{{key:RDR}}` | Monostatic Radar Factor | — | Range $R$ ($\text{m}$) | Cross-Section $\sigma$ ($\text{m}^2$) | Two-way geometric factor $\sigma / ((4\pi)^3 R^4)$ (and dB in $Y$) |
 
 ### Comparing Masthead LNA Placement Against Coaxial Cable Loss on the Stack
 
@@ -949,7 +948,7 @@ The arriving signal power at the dish feed is $P_{\text{rx}} = -113.634\text{ dB
 | `1.1220 {{key:ENTER}} 3.9811 {{key:ENTER}} 0.8913 {{key:NF}}` | $0$ | $0$ | $0$ | $4.4667$ | Stage 2 + Stage 3 combined noise factor $F_{23} = 1.122 + (3.9811 - 1)/0.8913 = \mathbf{4.4667}$ |
 | `1.0839 {{key:x⇄y}} 1000 {{key:NF}}` | $0$ | $0$ | $0$ | $1.0874$ | Place Cryo LNA ($F_1 = 1.0839, G_1 = 1000$) ahead: $F_{\text{tot}} = 1.0839 + 3.467/1000 = \mathbf{1.0874}$ |
 | `{{key:LOG}} 10 {{key:×}}` | $0$ | $0$ | $0$ | $0.3639$ | Convert total noise factor to system Noise Figure: $N\!F_{\text{tot}} = \mathbf{0.3639\text{ dB}}$ |
-| `250000 {{key:Pₙ}}` | $0$ | $0$ | $0.3639$ | $-119.998$ | Johnson–Nyquist thermal noise floor across $250\text{ kHz}$: $N_{\text{floor}} = \mathbf{-119.998\text{ dBm}}$ |
+| `250000 {{key:ENTER}} 0 {{key:MDS}}` | $0$ | $0$ | $0.3639$ | $-119.998$ | Johnson–Nyquist thermal noise floor across $250\text{ kHz}$: $N_{\text{floor}} = \mathbf{-119.998\text{ dBm}}$ |
 | `{{key:+}}` | $0$ | $0$ | $0$ | $-119.634$ | Add receiver noise figure to find effective noise floor: $N_{\text{eff}} = \mathbf{-119.634\text{ dBm}}$ |
 | `113.634 {{key:+/-}} {{key:x⇄y}} {{key:-}}` | $0$ | $0$ | $0$ | $6.000$ | Signal-to-noise ratio $\text{SNR}_{\text{dB}} = -113.634 - (-119.634) = \mathbf{+6.000\text{ dB}}$ |
 | `10 {{key:÷}} 10 {{key:x⇄y}} {{key:yˣ}}` | $0$ | $0$ | $0$ | $3.981$ | Convert $+6.0\text{ dB}$ to linear signal-to-noise ratio: $\text{SNR}_{\text{linear}} \approx \mathbf{3.981}$ |
@@ -965,8 +964,8 @@ Characterizing the satellite telemetry channel—evaluating thermal noise floor,
 
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| `8 {{key:ENTER}} 1000000 {{key:Pₙ}}` | $0$ | $0$ | $8$ | $-113.977$ | Thermal noise floor $N_{\text{floor}} = -113.98\text{ dBm}$ at $B = 1\text{ MHz}$; $\text{IIP3} = 8$ in $Y$ |
-| `{{key:SFDR}}` | $0$ | $0$ | $0$ | $81.318$ | Spurious-Free Dynamic Range $\text{SFDR} = \frac{2}{3}(8 - (-113.977)) = 81.32\text{ dB}$ |
+| `8 {{key:ENTER}} 1000000 {{key:ENTER}} 0 {{key:MDS}}` | $0$ | $0$ | $8$ | $-113.977$ | Thermal noise floor $N_{\text{floor}} = -113.98\text{ dBm}$ at $B = 1\text{ MHz}$; $\text{IIP3} = 8$ in $Y$ |
+| `{{key:-}} 2 {{key:×}} 3 {{key:÷}}` | $0$ | $0$ | $0$ | $81.318$ | Spurious-Free Dynamic Range $\text{SFDR} = \frac{2}{3}(8 - (-113.977)) = 81.32\text{ dB}$ |
 | `1000000 {{key:ENTER}} 15 {{key:C/B}}` | $0$ | $0$ | $81.318$ | $4000000$ | Shannon capacity $C = 10^6 \log_2(1 + 15) = 4.00\text{ Mbps}$ ($4{,}000{,}000\text{ bps}$) |
 | `437 {{key:ENTER}} 7500 {{key:Δf}}` | $81.318$ | $4000000$ | $21865.1$ | **$10932.6$** | One-way downlink shift $\Delta f = 10{,}932.6\text{ Hz}$ in $X$; two-way radar shift $21{,}865.1\text{ Hz}$ in $Y$ |
 

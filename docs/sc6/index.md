@@ -8,15 +8,15 @@ Welcome to the quick-start hub for your **StackCalc SC-6**. Every worked example
 
 ## Start Here (First 3 Minutes)
 
-1. **Assemble face down** on a soft cloth — every part slides lengthwise through the open top end:
+1. **Assemble face down** on a soft cloth — every part slides lengthwise through the open top end *(never mash or press down on the front keys to pull or seat the PCB)*:
    1. Chassis face down
    2. **Keypad print-in-place faceplate** *(install BEFORE the screen faceplate)*
    3. Upper screen faceplate
    4. TPU membrane
-   5. Insert a **CR2032 coin cell (not included, flat `+` side up)** into the PCB holder, then slide in the PCB
+   5. Insert a **CR2032 coin cell (not included, flat `+` side up)** into the PCB holder, then slide in the PCB face down
    6. Closed top cap (no battery holder)
-   7. **Keep the 4 packaging corners** — interlock them into your desk stand
-   8. Dock your calculator at 78°
+   7. **Modular stand + removable columns** — twist columns/caps to assemble; strut props an **11.6°** desk incline
+   8. Dock your calculator at **78°**
 2. **Press `C` to wake** the display.
 3. **Press **[f]** + **[C]** (`?`):**
    - **Once (`HELP: TAP KEY`):** tap *any* key (or shift + key) to open its built-in help card on screen.
@@ -142,6 +142,15 @@ A poster is 5 units wide and 8 units tall. How many square units does it cover?
 | Keys | Display | What happens |
 |---|---|---|
 | `5` `ENTER` `8` **[f]** `RECT` | `40` | Type the two sides, then the area key. The area is 40 square units. |
+
+### Integer mode vs. Decimal mode
+
+Switch between K–3 whole-number display (INT) and full decimal display (f NUM).
+
+| Keys | Display | What happens |
+|---|---|---|
+| `INT` `17` `ENTER` `5` `÷` | `3` | INT turns on Integer mode (whole numbers only, no decimals). 17 ÷ 5 displays 3. |
+| **[f]** `NUM` `17` `ENTER` `5` `÷` | `3.4` | f NUM switches to Decimal mode (full precision). 17 ÷ 5 displays 3.4. |
 
 ## Complete Function Reference
 
@@ -341,9 +350,10 @@ Every reachable operation on the SC-6 keypad (104 functions), grouped by categor
 | **[f]** `≥` | **Greater or equal** | Compares Y ≥ X; shows YES or NO. | — |
 | **[g]** `≤` | **Less or equal** | Compares Y ≤ X; shows YES or NO. | — |
 
-## Companion App, Downloads & Support
+## Companion App, Firmware & Support
 
 - **iOS & Apple Watch App:** [Download StackCalc on the App Store ↗](https://apps.apple.com/us/app/stackcalc-calculator/id6801788040?ppid=adb09508-b8f0-4e64-9913-15c8eabb57a8) — same RPN engine, softkeys, and tutorials in your pocket.
 - **Printable Reference Insert:** [Download SC-6 One-Sheet Insert (PDF)](../downloads/sc6_reference_sheet_letter.pdf)
+- **Firmware Updates (`.uf2`):** [How to Flash New V2 Firmware](../firmware.md) · [Firmware Directory on GitHub ↗](https://github.com/abagher2/stackcalc/tree/main/firmware)
 - **More Manuals & Downloads:** [Free PDF Downloads](../downloads.md)
 - **Need help or replacement parts?** [Support & Contact](../support.md)

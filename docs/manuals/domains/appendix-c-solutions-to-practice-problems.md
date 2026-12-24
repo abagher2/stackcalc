@@ -9,13 +9,13 @@ This compendium provides complete step-by-step keystroke solutions, stack regist
 ### Chapter 1: The Lost Cornerstone in the Pine Barrens
 
 1. **Slope Reduction and Forward Coordinate Projection**
-   - **Keystrokes**: `412.68` {{key:sc35:ENTER}} `6.15` {{key:sc35:▸HR}} {{key:sc35:SLP}} `47.2230` {{key:sc35:▸HR}} `410.10` {{key:sc35:TRV}} {{key:sc35:N⇄E}}
+   - **Keystrokes**: `412.68` {{key:sc35:ENTER}} `6.15` {{key:sc35:▸HR}} {{key:sc35:SD▸}} `47.2230` {{key:sc35:▸HR}} `410.10` {{key:sc35:TRV}} {{key:sc35:N⇄E}}
    - **Solution**: Reduces slope distance $S = 412.68\text{ ft}$ at $\nu = 6.25^\circ$ to horizontal distance $D_H = \mathbf{410.10\text{ ft}}$ in $X$ and vertical rise $\Delta V = \mathbf{44.92\text{ ft}}$ in $Y$. Staging azimuth $47.375^\circ$ and $D_H = 410.10\text{ ft}$ evaluates coordinate displacements $\Delta N = \mathbf{277.75\text{ ft}}$ in $Y$ and $\Delta E = \mathbf{301.76\text{ ft}}$ in $X$.
 2. **Inverse Bearing Between Witness Monuments**
    - **Keystrokes**: `1585.20` {{key:sc35:ENTER}} `1200` {{key:sc35:-}} `1912.60` {{key:sc35:ENTER}} `1500` {{key:sc35:-}} {{key:sc35:INV}} {{key:sc35:x⇄y}} {{key:sc35:BRG}} {{key:sc35:▸HMS}}
    - **Solution**: Calculates coordinate differences $\Delta N = 385.20\text{ ft}$ and $\Delta E = 412.60\text{ ft}$ to yield boundary distance $D = \mathbf{564.4624\text{ ft}}$, azimuth $\alpha = \mathbf{46.9669^\circ}$, and legal quadrant bearing $\mathbf{\text{N } 46^\circ 58' 01'' \text{ E}}$ (`46.5801`).
 3. **Traverse Closure Precision and Acreage Conversion**
-   - **Keystrokes**: `0.15` {{key:sc35:ENTER}} `0.20` {{key:sc35:+/-}} {{key:sc35:CLS}} `2500` {{key:sc35:x⇄y}} {{key:sc35:÷}} `326700` {{key:sc35:ENTER}} `43560` {{key:sc35:÷}}
+   - **Keystrokes**: `0.15` {{key:sc35:ENTER}} `0.20` {{key:sc35:+/-}} {{key:sc35:BOWD}} `2500` {{key:sc35:x⇄y}} {{key:sc35:÷}} `326700` {{key:sc35:ENTER}} `43560` {{key:sc35:÷}}
    - **Solution**: Resolves linear error of closure $E_c = \sqrt{0.15^2 + (-0.20)^2} = \mathbf{0.25\text{ ft}}$, computes relative precision ratio $2500 / 0.25 = \mathbf{1 : 10{,}000}$, and converts $326{,}700\text{ ft}^2$ to $\mathbf{7.5000\text{ acres}}$.
 4. **Architectural Foot-Inch Reduction and Colonial Chain Conversions**
    - **Keystrokes**: `38` {{key:sc35:ENTER}} `7` {{key:sc35:ENTER}} `5` {{key:sc35:ENTER}} `8` {{key:sc35:÷}} {{key:sc35:+}} `12` {{key:sc35:÷}} {{key:sc35:+}} `14.75` {{key:sc35:ENTER}} `66` {{key:sc35:×}}
@@ -30,16 +30,16 @@ This compendium provides complete step-by-step keystroke solutions, stack regist
    - **Keystrokes**: `1200` {{key:sc35:ENTER}} `28.5` {{key:sc35:CRV}} `1200` {{key:sc35:ENTER}} `14.25` {{key:sc35:SIN}} {{key:sc35:×}} `2` {{key:sc35:×}}
    - **Solution**: Evaluates curve parameters to place tangent distance $T = \mathbf{304.77\text{ ft}}$ in $Y$ and arc length $L = \mathbf{596.90\text{ ft}}$ in $X$, with long chord $LC = 2R\sin(14.25^\circ) = \mathbf{590.80\text{ ft}}$.
 2. **Parabolic Vertical Curve and Earthwork Cut Volume**
-   - **Keystrokes**: `425.00` {{key:sc35:ENTER}} `2.5` {{key:sc35:ENTER}} `1.75` {{key:sc35:+/-}} {{key:sc35:ENTER}} `8` {{key:sc35:VCV}} `250` {{key:sc35:ENTER}} `380` {{key:sc35:ENTER}} `180` {{key:sc35:CUT}}
+   - **Keystrokes**: `425.00` {{key:sc35:ENTER}} `2.5` {{key:sc35:ENTER}} `1.75` {{key:sc35:+/-}} {{key:sc35:ENTER}} `8` {{key:sc35:VCV}} `250` {{key:sc35:ENTER}} `380` {{key:sc35:ENTER}} `180` {{key:sc35:BEAM}}
    - **Solution**: Evaluates vertical curve equation to find midpoint elevation $\text{Elev}(4) = \mathbf{430.75\text{ ft}}$, and computes average end-area cut volume $V = \frac{250 + 380}{2} \times \frac{180}{27} = \mathbf{2{,}100.00\text{ yd}^3}$.
 3. **Three-Wire Benchmark Transfer and Grade Check**
-   - **Keystrokes**: `7.82` {{key:sc35:ENTER}} `5.42` {{key:sc35:ENTER}} `3.02` {{key:sc35:LVL}} `842.15` {{keycap:H}} `5.32` {{keycap:B}} `5.42` {{keycap:F}} {{key:sc35:SOLVE}} {{keycap:E}} `6` {{key:sc35:+/-}} {{key:sc35:ENTER}} `480` {{key:sc35:GR%}}
+   - **Keystrokes**: `7.82` {{key:sc35:ENTER}} `5.42` {{key:sc35:ENTER}} `3.02` {{key:sc35:LVL}} `842.15` {{keycap:H}} `5.32` {{keycap:B}} `5.42` {{keycap:F}} {{key:sc35:SOLVE}} {{keycap:E}} `6` {{key:sc35:+/-}} {{key:sc35:ENTER}} `480` {{key:sc35:SAG}}
    - **Solution**: Confirms mid-wire $(7.82 + 3.02)/2 = \mathbf{5.42\text{ ft}}$ in $Y$ and stadia distance $D = 100 \times (7.82 - 3.02) = \mathbf{480.00\text{ ft}}$ in $X$. Transferred elevation is $E = \mathbf{842.05\text{ ft}}$ with grade $\text{GR\%} = \mathbf{-1.2500\%}$.
 4. **Highway Superelevation Rate and Side Friction Balance**
    - **Keystrokes**: `65` {{key:sc35:x²}} `15` {{key:sc35:ENTER}} `1500` {{key:sc35:×}} {{key:sc35:÷}} `0.11` {{key:sc35:-}}
    - **Solution**: Calculates total centrifugal demand $e + f = 65^2 / (15 \times 1500) = \mathbf{0.1878\text{ ft/ft}}$, yielding required pavement superelevation $e = 0.1878 - 0.110 = \mathbf{0.0778\text{ ft/ft}}$ ($7.78\%$).
 5. **Prismoidal Earthwork Correction on Tapering Rock Cut**
-   - **Keystrokes**: `820` {{key:sc35:ENTER}} `240` {{key:sc35:ENTER}} `200` {{key:sc35:CUT}} `18` {{key:sc35:ENTER}} `8` {{key:sc35:-}} `64` {{key:sc35:ENTER}} `34` {{key:sc35:-}} {{key:sc35:×}} `200` {{key:sc35:×}} `324` {{key:sc35:÷}} {{key:sc35:-}}
+   - **Keystrokes**: `820` {{key:sc35:ENTER}} `240` {{key:sc35:ENTER}} `200` {{key:sc35:BEAM}} `18` {{key:sc35:ENTER}} `8` {{key:sc35:-}} `64` {{key:sc35:ENTER}} `34` {{key:sc35:-}} {{key:sc35:×}} `200` {{key:sc35:×}} `324` {{key:sc35:÷}} {{key:sc35:-}}
    - **Solution**: Evaluates Average End-Area volume $V_{\text{ea}} = \mathbf{3{,}925.93\text{ yd}^3}$, prismoidal correction $C_p = \frac{200}{324}(10)(30) = \mathbf{185.19\text{ yd}^3}$, and certified volume $V_{\text{prism}} = 3925.93 - 185.19 = \mathbf{3{,}740.74\text{ yd}^3}$.
 
 ### Chapter 3: Night Approach Under a Mountain Crosswind
@@ -48,7 +48,7 @@ This compendium provides complete step-by-step keystroke solutions, stack regist
    - **Keystrokes**: `28` {{key:sc35:ENTER}} `40` {{key:sc35:WND}} `145` {{key:sc35:÷}} {{key:sc35:ASIN}}
    - **Solution**: Resolves wind vector into headwind $V_{\text{hw}} = \mathbf{21.45\text{ kt}}$ in $Y$ and crosswind $V_{\text{xw}} = \mathbf{18.00\text{ kt}}$ in $X$. Dividing crosswind by airspeed yields crab angle $\text{WCA} = \arcsin(18/145) = \mathbf{7.13^\circ}$.
 2. **Inverse Wind Angle Limit and Density Altitude**
-   - **Keystrokes**: `15` {{keycap:X}} `30` {{keycap:V}} {{key:sc35:SOLVE}} {{keycap:A}} `6200` {{key:sc35:ENTER}} `28` {{key:sc35:ALT}}
+   - **Keystrokes**: `15` {{keycap:X}} `30` {{keycap:V}} {{key:sc35:SOLVE}} {{keycap:A}} `6200` {{key:sc35:ENTER}} `28` {{key:sc35:TAS}}
    - **Solution**: Solves crosswind limit backward to find $\theta_{\max} = \arcsin(15/30) = \mathbf{30.00^\circ}$. Evaluates atmospheric expansion to find Density Altitude $\text{DA} = \mathbf{9{,}248\text{ ft}}$.
 3. **Endurance Leg Check and Center of Gravity Moment**
    - **Keystrokes**: `165` {{keycap:D}} `1.25` {{keycap:T}} {{key:sc35:SOLVE}} {{keycap:S}} `350` {{key:sc35:ENTER}} `120` {{key:sc35:×}}
@@ -57,7 +57,7 @@ This compendium provides complete step-by-step keystroke solutions, stack regist
    - **Keystrokes**: `360` {{key:sc35:ENTER}} `170` {{key:sc35:×}} `130` {{key:sc35:ENTER}} `170` {{key:sc35:+}} {{key:sc35:÷}} `130` {{key:sc35:÷}}
    - **Solution**: Evaluates Critical Point formula $d_{\text{PET}} = \frac{D \times GS_{\text{ret}}}{GS_{\text{out}} + GS_{\text{ret}}} = \frac{360 \times 170}{300} = \mathbf{204.00\text{ NM}}$, requiring flight time $t_{\text{PET}} = 204 / 130 = \mathbf{1.5692\text{ hr}}$ ($94.15\text{ min}$).
 5. **High-Altitude Summer Takeoff Roll Expansion**
-   - **Keystrokes**: `7000` {{key:sc35:ENTER}} `32` {{key:sc35:ALT}} `1250` {{key:sc35:ENTER}} `10.720` {{key:sc35:ENTER}} `0.12` {{key:sc35:×}} `1` {{key:sc35:+}} {{key:sc35:×}}
+   - **Keystrokes**: `7000` {{key:sc35:ENTER}} `32` {{key:sc35:TAS}} `1250` {{key:sc35:ENTER}} `10.720` {{key:sc35:ENTER}} `0.12` {{key:sc35:×}} `1` {{key:sc35:+}} {{key:sc35:×}}
    - **Solution**: Calculates Density Altitude $\text{DA} = \mathbf{10{,}720\text{ ft}}$. Evaluates takeoff expansion factor $1 + (10.720 \times 0.12) = 2.2864$, yielding expanded ground roll $S_{\text{ground}} = 1250 \times 2.2864 = \mathbf{2{,}858.00\text{ ft}}$.
 
 ## Unit II (SC-14): Electrical Power, Conduit Geometry & Industrial Trades
@@ -65,7 +65,7 @@ This compendium provides complete step-by-step keystroke solutions, stack regist
 ### Chapter 4: The Voltage Drop on Pier 14's Crane Feeder
 
 1. **Three-Phase Line Current and Continuous Feeder Sizing**
-   - **Keystrokes**: `480` {{key:sc14:ENTER}} `125` {{key:sc14:kVA}} `1.25` {{key:sc14:×}}
+   - **Keystrokes**: `480` {{key:sc14:ENTER}} `125` {{key:sc14:SLIP}} `1.25` {{key:sc14:×}}
    - **Solution**: Calculates operating load current $I = 125{,}000 / (\sqrt{3} \times 480) = \mathbf{150.3533\text{ A}}$, requiring minimum continuous feeder rating $I_{\text{feeder}} = 1.25 \times 150.3533 = \mathbf{187.9416\text{ A}}$ (#3/0 AWG copper rated at $200\text{ A}$).
 2. **Conductor Resistance and Three-Phase Voltage Drop**
    - **Keystrokes**: `480` {{key:sc14:ENTER}} `400` {{key:sc14:ENTER}} `160` {{key:sc14:ENTER}} `0.0766` {{key:sc14:AWG}}
@@ -89,7 +89,7 @@ This compendium provides complete step-by-step keystroke solutions, stack regist
    - **Keystrokes**: `14` {{key:sc14:ENTER}} `18` {{key:sc14:ENTER}} `45` {{key:sc14:OFS}}
    - **Solution**: Resolves spatial hypotenuse $D_{\text{spatial}} = \sqrt{14^2 + 18^2} = \mathbf{22.80\text{ in.}}$, yielding travel distance $T = 22.8035 \times \sqrt{2} = \mathbf{32.25\text{ in.}}$ in $X$ and shrinkage $S = \mathbf{9.45\text{ in.}}$ in $Y$.
 3. **Three-Point Saddle Mark Layout and Shrink**
-   - **Keystrokes**: `4` {{key:sc14:ENTER}} `45` {{key:sc14:FIT}}
+   - **Keystrokes**: `4` {{key:sc14:ENTER}} `45` {{key:sc14:HEAD}}
    - **Solution**: Calculates outer mark distance from center $D = 4.0 \times 2.613 = \mathbf{10.00\text{ in.}}$ in $X$ and total conduit shrinkage deduction $S = 4.0 \times \frac{3}{16} = \mathbf{1.88\text{ in.}}$ in $Y$.
 4. **Four-Bend Saddle Over Rectangular Duct**
    - **Keystrokes**: `6` {{key:sc14:ENTER}} `30` {{key:sc14:OFS}} `2` {{key:sc14:×}} `16` {{key:sc14:ENTER}} `1.608` {{key:sc14:+}}
@@ -107,7 +107,7 @@ This compendium provides complete step-by-step keystroke solutions, stack regist
    - **Keystrokes**: `10.5` {{key:sc14:ENTER}} `12` {{key:sc14:BC}} `400` {{key:sc14:ENTER}} `1200` {{key:sc14:SFM}}
    - **Solution**: Evaluates bolt circle chord length $C = 10.5 \times \sin(15^\circ) = \mathbf{2.7176\text{ in.}}$ in $X$. Solves cutting speed equation backward to yield maximum allowable cutter diameter $D = \frac{400 \times 3.8197}{1200} = \mathbf{1.2732\text{ in.}}$.
 3. **Process Loop Calibration and Inverse Valve Sizing**
-   - **Keystrokes**: `175` {{key:sc14:ENTER}} `250` {{key:sc14:mA}} `85` {{key:sc14:ENTER}} `12` {{key:sc14:Cᵥ}}
+   - **Keystrokes**: `175` {{key:sc14:ENTER}} `250` {{key:sc14:DP%}} `85` {{key:sc14:ENTER}} `12` {{key:sc14:Cᵥ}}
    - **Solution**: Scales analog instrumentation loop to return output current $I = 4 + (16 \times 175/250) = \mathbf{15.20\text{ mA}}$ in $X$. Calculates required valve sizing coefficient $C_v = 85 / \sqrt{12} = \mathbf{24.5374}$ in $X$.
 4. **CNC Milling Stability Pocket and Feed Acceleration**
    - **Keystrokes**: `800` {{key:sc14:ENTER}} `0.5` {{key:sc14:SFM}} `0.0035` {{key:sc14:ENTER}} `3` {{key:sc14:×}} {{key:sc14:×}}
@@ -384,7 +384,7 @@ This compendium provides complete step-by-step keystroke solutions, stack regist
    - **Keystrokes**: `19.25` {{key:sc78:ENTER}} `35` {{key:sc78:÷}} `100` {{key:sc78:×}} `14.3` {{key:sc78:ENTER}} `0.55` {{key:sc78:÷}} `0.375` {{key:sc78:×}}
    - **Solution**: Yield percentage is $19.25 / 35.0 = \mathbf{55.00\%}$. Edible Portion cost is $C_{\text{EP}} = 14.30 / 0.55 = \mathbf{\$26.00/\text{lb}}$. A $6.0\text{-oz}$ portion costs $0.375 \times \$26.00 = \mathbf{\$9.75}$.
 2. **Hyperbolic Margin versus Markup Audit**
-   - **Keystrokes**: `3.15` {{key:sc78:ENTER}} `14` {{key:sc78:CST}} `14` {{key:sc78:ENTER}} `3.15` {{key:sc78:-}} `3.15` {{key:sc78:÷}} `100` {{key:sc78:×}}
+   - **Keystrokes**: `3.15` {{key:sc78:ENTER}} `14` {{key:sc78:BHE}} `14` {{key:sc78:ENTER}} `3.15` {{key:sc78:-}} `3.15` {{key:sc78:÷}} `100` {{key:sc78:×}}
    - **Solution**: Food cost percentage is $3.15 / 14.00 = \mathbf{22.50\%}$ and gross margin is $100 - 22.50 = \mathbf{77.50\%}$. Markup on cost is $(14.00 - 3.15)/3.15 = \mathbf{344.44\%}$.
 3. **Barrique Sulfite Addition and Water Activity**
    - **Keystrokes**: `225` {{key:sc78:ENTER}} `35` {{key:sc78:×}} `576` {{key:sc78:÷}} `88.5` {{key:sc78:ENTER}} `100` {{key:sc78:÷}}
@@ -404,7 +404,7 @@ This compendium provides complete step-by-step keystroke solutions, stack regist
    - **Keystrokes**: `178` {{key:sc80:IBW}} `125` {{key:sc80:ENTER}} `72.6` {{key:sc80:-}} `0.4` {{key:sc80:×}} `72.6` {{key:sc80:+}}
    - **Solution**: Ideal Body Weight evaluates to $IBW = 50.0 + 2.3(70.08 - 60) = \mathbf{72.58\text{ kg}}$. Adjusted Dosing Weight evaluates to $ABW_{0.40} = 72.58 + 0.40(125.0 - 72.58) = \mathbf{93.55\text{ kg}}$.
 2. **Geriatric Sarcopenia Creatinine Clearance Audit**
-   - **Keystrokes**: `84` {{key:sc80:ENTER}} `44.5` {{key:sc80:ENTER}} `0.48` {{key:sc80:GFR}} `84` {{key:sc80:ENTER}} `44.5` {{key:sc80:ENTER}} `0.80` {{key:sc80:GFR}}
+   - **Keystrokes**: `84` {{key:sc80:ENTER}} `44.5` {{key:sc80:ENTER}} `0.48` {{key:sc80:CrCl}} `84` {{key:sc80:ENTER}} `44.5` {{key:sc80:ENTER}} `0.80` {{key:sc80:CrCl}}
    - **Solution**: Unadjusted clearance falsely overestimates kidney filtration at $CrCl = \mathbf{44.20\text{ mL/min}}$. Applying the clinical sarcopenia floor $S_{cr} = 0.80\text{ mg/dL}$ reveals true, compromised renal clearance of $CrCl = \mathbf{26.52\text{ mL/min}}$.
 3. **Pediatric Dehydration 4-2-1 Maintenance Fluid Rate**
    - **Keystrokes**: `16.5` {{key:sc80:421}}

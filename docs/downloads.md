@@ -36,3 +36,12 @@ Print editions of our teacher guides, student workbooks, and RPN reference manua
 * **Boxed Manipulative Kits:** [Order on Etsy (`stackcalcmath.etsy.com`) ↗](https://stackcalcmath.etsy.com)
 * **On-Demand Kits &amp; Single-Piece Refills:** [Order on Slant 3D (`teleportpod.com/portals/profile/StackCalc`) ↗](https://teleportpod.com/portals/profile/StackCalc)
 * **Educator, Creator &amp; School Inquiries:** [Submit our Contact Form ↗](https://airtable.com/appYhkU9LnDyADu9c/pagTxOCtTljtUY6x2/form)
+
+---
+
+## ⚡ Firmware &amp; UF2 Updates (GitHub)
+
+Keep your physical StackCalc V2 hardware up to date with the latest unified `.uf2` binary:
+
+* **[Firmware &amp; UF2 Flashing Guide](firmware.md)** — Step-by-step instructions for USB Bridge (`C` + `F1`) and physical `BOOT` button flashing.
+* **[Firmware Directory on GitHub (`stackcalc/firmware`) ↗](https://github.com/abagher2/stackcalc/tree/main/firmware)** — Download `WatchCalcFirmware_RP2350.uf2`.

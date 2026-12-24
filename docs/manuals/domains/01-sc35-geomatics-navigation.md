@@ -163,11 +163,11 @@ $$\theta_{\text{dec}} = D + \frac{M}{60} + \frac{S}{3600}$$
 
 In this expression, $D$ is the whole-degree component, $M$ is the arcminute count divided by $60\text{ min/deg}$, and $S$ is the arcsecond count divided by $3{,}600\text{ sec/deg}$. For a historic deed azimuth of $47^\circ 22' 30''$ (written in packed field notation as `47.2230`), dividing the $22$ arcminutes by $60$ yields $0.366667^\circ$, dividing the $30$ arcseconds by $3{,}600$ yields $0.008333^\circ$, and summing with $47^\circ$ via {{key:▸DEG}} produces $\theta_{\text{dec}} = \mathbf{47.375^\circ}$. Reversing the conversion via {{key:▸HMS}} on $47.375^\circ$ extracts the integer part $D = 47^\circ$, multiplies the fractional remainder $0.375 \times 60 = 22.5'$ to isolate $M = 22'$, and multiplies the remaining $0.5' \times 60 = 30''$ to recover `47.2230` ($47^\circ 22' 30''$).
 
-Linear tie measurements between colonial stone walls, iron witness pipes, and Gunter's chain calls ($1\text{ chain} = 4\text{ rods} = 66.0\text{ ft}$, converted via {{key:▸ch}} and {{key:▸rod}}) require a companion bridge between trades. Geodetic coordinates express length in **surveyor's decimal feet** ($L_{\text{ft}}$, graduated in tenths and hundredths of a foot), whereas structural foundations and masonry ties specify **whole feet $F$, whole inches $I$, and binary fractional inches $N/D$** with denominator $D \in \{2, 4, 8, 16, 32, 64\}$ (operational shorthand {{key:f-i}}): $L_{\text{ft}} = F + (I + N/D)/12$. Here $F$ represents whole feet, $I$ represents whole inches, and $N/D$ represents the binary fraction of an inch divided by $12\text{ in/ft}$. When the 1794 furnace plat calls for a witness offset of $24\text{ ft } 9\text{-}3/8\text{ in}$ from the millrace foundation wall, combining the fractional inch $3/8 = 0.375\text{ in}$ with $9\text{ in}$ gives $9.375\text{ in}$, dividing by $12\text{ in/ft}$ via {{key:f-i}} yields $0.78125\text{ ft}$, and adding $24\text{ ft}$ produces the surveyor's coordinate length $L_{\text{ft}} = \mathbf{24.78125\text{ ft}}$.
+Linear tie measurements between colonial stone walls, iron witness pipes, and Gunter's chain calls ($1\text{ chain} = 4\text{ rods} = 66.0\text{ ft}$, converted via {{key:▸ch}} and {{key:SPIR}}) require a companion bridge between trades. Geodetic coordinates express length in **surveyor's decimal feet** ($L_{\text{ft}}$, graduated in tenths and hundredths of a foot), whereas structural foundations and masonry ties specify **whole feet $F$, whole inches $I$, and binary fractional inches $N/D$** with denominator $D \in \{2, 4, 8, 16, 32, 64\}$ (operational shorthand {{key:f-i}}): $L_{\text{ft}} = F + (I + N/D)/12$. Here $F$ represents whole feet, $I$ represents whole inches, and $N/D$ represents the binary fraction of an inch divided by $12\text{ in/ft}$. When the 1794 furnace plat calls for a witness offset of $24\text{ ft } 9\text{-}3/8\text{ in}$ from the millrace foundation wall, combining the fractional inch $3/8 = 0.375\text{ in}$ with $9\text{ in}$ gives $9.375\text{ in}$, dividing by $12\text{ in/ft}$ via {{key:f-i}} yields $0.78125\text{ ft}$, and adding $24\text{ ft}$ produces the surveyor's coordinate length $L_{\text{ft}} = \mathbf{24.78125\text{ ft}}$.
 
 ![Right-triangle trigonometric reduction of inclined slope distance S to horizontal ground distance H and vertical elevation difference V.](../assets/diagrams/domains/diagram_ch01_slope.png)
 
-When the total station on the north rim of the Pine Barrens ravine sights a prism across an inclined **slope distance** $S$ at a vertical slope angle $\nu$ (measured above $+$ or below $-$ the horizontal horizon), legal property boundaries and map projections depend on the flat **horizontal ground distance** $D_H$ and the **vertical elevation difference** $\Delta V$ (operational shorthand {{key:SLP}}). In this right triangle, the slant laser range forms the hypotenuse; multiplying by the cosine projects the slope down onto the flat horizon, while multiplying by the sine projects the vertical elevation climb:
+When the total station on the north rim of the Pine Barrens ravine sights a prism across an inclined **slope distance** $S$ at a vertical slope angle $\nu$ (measured above $+$ or below $-$ the horizontal horizon), legal property boundaries and map projections depend on the flat **horizontal ground distance** $D_H$ and the **vertical elevation difference** $\Delta V$ (operational shorthand {{key:SD▸}}). In this right triangle, the slant laser range forms the hypotenuse; multiplying by the cosine projects the slope down onto the flat horizon, while multiplying by the sine projects the vertical elevation climb:
 
 **Eq. 1.2 — Ravine Slope Reduction**
 $$D_H = S \cos(\nu)$$
@@ -219,38 +219,38 @@ With the lost cornerstone uncovered, the survey crew checks the vertical datum f
 
 ![Closed three-leg polygon traverse illustrating vector summation and the linear misclosure gap at the Point of Beginning.](../assets/diagrams/domains/diagram_ch01_polygon_traverse.png)
 
-In an exact closed polygon of $n$ sides, the vector sum of all North latitudes $\Sigma_{\Delta N} = \sum_{i=1}^n \Delta N_i$ and the vector sum of all East departures $\Sigma_{\Delta E} = \sum_{i=1}^n \Delta E_i$ both equal zero. Because field measurements contain small random optical and atmospheric errors, the accumulated traverse returns to a coordinate slightly displaced from the POB. The hypotenuse of that residual gap is the **Linear Error of Closure** $E_c$ ({{key:CLS}}), and dividing total perimeter $P = \sum_{i=1}^n D_i$ by $E_c$ defines the **Relative Precision Ratio**. Once closure meets statutory standards, Nathaniel Bowditch's 1807 **Compass Rule** distributes the misclosure across each leg in proportion to its length fraction:
+In an exact closed polygon of $n$ sides, the vector sum of all North latitudes $\Sigma_{\Delta N} = \sum_{i=1}^n \Delta N_i$ and the vector sum of all East departures $\Sigma_{\Delta E} = \sum_{i=1}^n \Delta E_i$ both equal zero. Because field measurements contain small random optical and atmospheric errors, the accumulated traverse returns to a coordinate slightly displaced from the POB. The hypotenuse of that residual gap is the **Linear Error of Closure** $E_c$ ({{key:BOWD}}), and dividing total perimeter $P = \sum_{i=1}^n D_i$ by $E_c$ defines the **Relative Precision Ratio**. Once closure meets statutory standards, Nathaniel Bowditch's 1807 **Compass Rule** distributes the misclosure across each leg in proportion to its length fraction:
 
 **Eq. 1.5 — Bowditch Compass Rule Closure**
 $$E_c = \sqrt{\left(\Sigma_{\Delta N}\right)^2 + \left(\Sigma_{\Delta E}\right)^2}$$
 $$\text{Precision Ratio} = 1 : \frac{P}{E_c}$$
 
-The additive coordinate corrections for each leg $i$ are $\delta N_i = -\Sigma_{\Delta N}(D_i / P)$ and $\delta E_i = -\Sigma_{\Delta E}(D_i / P)$. From the sequential vertex coordinates $(N_1, E_1), (N_2, E_2), \dots, (N_n, E_n)$ of a closed simple polygon (with $(N_{n+1}, E_{n+1}) = (N_1, E_1)$), **Gauss's Shoelace Formula** crosses adjacent coordinates around the perimeter to evaluate the enclosed planar area $A$ (displayed live alongside {{key:CLS}} inside the `@COGO` reference table {{key:▦}}, while right-triangle and sub-parcel areas evaluate on the stack via $A = \frac{1}{2} B \times H$), which converts to statutory acreage by dividing by $43{,}560\text{ ft}^2/\text{acre}$ (`43560 {{key:÷}}`) and metric hectares by dividing by $10{,}000\text{ m}^2/\text{ha}$ (`10000 {{key:÷}}`):
+The additive coordinate corrections for each leg $i$ are $\delta N_i = -\Sigma_{\Delta N}(D_i / P)$ and $\delta E_i = -\Sigma_{\Delta E}(D_i / P)$. From the sequential vertex coordinates $(N_1, E_1), (N_2, E_2), \dots, (N_n, E_n)$ of a closed simple polygon (with $(N_{n+1}, E_{n+1}) = (N_1, E_1)$), **Gauss's Shoelace Formula** crosses adjacent coordinates around the perimeter to evaluate the enclosed planar area $A$ (displayed live alongside {{key:BOWD}} inside the `@COGO` reference table {{key:▦}}, while right-triangle and sub-parcel areas evaluate on the stack via $A = \frac{1}{2} B \times H$), which converts to statutory acreage by dividing by $43{,}560\text{ ft}^2/\text{acre}$ (`43560 {{key:÷}}`) and metric hectares by dividing by $10{,}000\text{ m}^2/\text{ha}$ (`10000 {{key:÷}}`):
 
 **Eq. 1.6 — Gauss Shoelace Parcel Area**
 $$A = \frac{1}{2} \left\lvert \sum_{i=1}^{n} \left( E_i N_{i+1} - E_{i+1} N_i \right) \right\rvert$$
 $$\text{Acres} = \frac{A_{\text{ft}^2}}{43{,}560}$$
 
-For a four-leg rectangular boundary loop of total perimeter $P = 3{,}200.00\text{ ft}$ (spanning $600.00\text{ ft}$ North-South by $1{,}000.00\text{ ft}$ East-West) whose field measurements return with net latitude misclosure $\Sigma_{\Delta N} = -0.12\text{ ft}$ and net departure misclosure $\Sigma_{\Delta E} = +0.16\text{ ft}$, the linear error of closure is $E_c = \sqrt{(-0.12)^2 + 0.16^2} = \mathbf{0.20\text{ ft}}$ ({{key:CLS}}), yielding a relative precision ratio of $1 : (3200 / 0.20) = \mathbf{1 : 16{,}000}$, and Gauss's shoelace sum across the adjusted corners in {{key:▦}} gives an enclosed area of $A = \mathbf{600{,}000\text{ ft}^2}$, or $600{,}000 / 43{,}560 \approx \mathbf{13.7741\text{ acres}}$ ($5.5742\text{ ha}$).
+For a four-leg rectangular boundary loop of total perimeter $P = 3{,}200.00\text{ ft}$ (spanning $600.00\text{ ft}$ North-South by $1{,}000.00\text{ ft}$ East-West) whose field measurements return with net latitude misclosure $\Sigma_{\Delta N} = -0.12\text{ ft}$ and net departure misclosure $\Sigma_{\Delta E} = +0.16\text{ ft}$, the linear error of closure is $E_c = \sqrt{(-0.12)^2 + 0.16^2} = \mathbf{0.20\text{ ft}}$ ({{key:BOWD}}), yielding a relative precision ratio of $1 : (3200 / 0.20) = \mathbf{1 : 16{,}000}$, and Gauss's shoelace sum across the adjusted corners in {{key:▦}} gives an enclosed area of $A = \mathbf{600{,}000\text{ ft}^2}$, or $600{,}000 / 43{,}560 \approx \mathbf{13.7741\text{ acres}}$ ($5.5742\text{ ha}$).
 
 ---
 
 ## Retracing the Pine Barrens Boundary on the Stack and Solver Workspace
 
-On the **SC-35**, two-component survey operators ({{key:SLP}}, {{key:TRV}}, {{key:INV}}) and three-wire stadia leveling ({{key:LVL}}) execute immediately on the RPN stack while {{key:N⇄E}} and {{key:x⇄y}} swap $(N, E) \leftrightarrow (E, N)$ axes whenever needed. At the same time, the `@COGO` reference table ({{key:▦}}) provides live polygon area and {{key:CLS}} closure readouts, and pressing {{key:LVL}} when $X = 0, Y = 0$ (or after {{key:SOLVE}}) opens the bidirectional Equation Solver workspace (`LVL: E = H + B - F` with variable softkeys {{keycap:E}}, {{keycap:H}}, {{keycap:B}}, {{keycap:F}}):
+On the **SC-35**, two-component survey operators ({{key:SD▸}}, {{key:TRV}}, {{key:INV}}) and three-wire stadia leveling ({{key:LVL}}) execute immediately on the RPN stack while {{key:N⇄E}} and {{key:x⇄y}} swap $(N, E) \leftrightarrow (E, N)$ axes whenever needed. At the same time, the `@COGO` reference table ({{key:▦}}) provides live polygon area and {{key:BOWD}} closure readouts, and pressing {{key:LVL}} when $X = 0, Y = 0$ (or after {{key:SOLVE}}) opens the bidirectional Equation Solver workspace (`LVL: E = H + B - F` with variable softkeys {{keycap:E}}, {{keycap:H}}, {{keycap:B}}, {{keycap:F}}):
 
 | Button | Operation | Register Z | Register Y | Register X | Governing Expression |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **`{{key:▸DEG}}`** / **`{{key:▸HMS}}`** / **`{{key:▸HR}}`** | Packed Sexagesimal Conversion | — | — | `DDD.MMSS` or $\theta_{\text{dec}}$ | $\theta_{\text{dec}} = D + M/60 + S/3600$ |
 | **`{{key:f-i}}`** | Architectural Foot-Inch Parser | — | Feet $F$ | Inches $I$ (or packed) | $L_{\text{ft}} = F + (I + N/D)/12$ |
-| **`{{key:SLP}}`** | Slope Distance Reduction | — | Slope $S$ | Inclination $\nu^\circ$ | $Y' = \Delta V = S\sin\nu,\; X' = D_H = S\cos\nu$ |
+| **`{{key:SD▸}}`** | Slope Distance Reduction | — | Slope $S$ | Inclination $\nu^\circ$ | $Y' = \Delta V = S\sin\nu,\; X' = D_H = S\cos\nu$ |
 | **`{{key:TRV}}`** | Forward North-Clockwise COGO | — | Azimuth $\alpha^\circ$ | Distance $D_H$ | $Y' = \Delta N = D_H\cos\alpha,\; X' = \Delta E = D_H\sin\alpha$ (accumulates leg) |
 | **`{{key:INV}}`** | Inverse Coordinate Geometry | — | Latitude $\Delta N$ | Departure $\Delta E$ | $Y' = \alpha,\; X' = D = \sqrt{(\Delta N)^2 + (\Delta E)^2}$ |
 | **`{{key:BRG}}`** | Acute Quadrant Bearing | — | — | Azimuth $\alpha^\circ$ | Maps $[0^\circ, 360^\circ) \to \theta \in [0^\circ, 90^\circ]$ |
 | **`{{key:LVL}}`** | 3-Wire Stadia & Leveling Solver | Top wire $T$ | Mid wire $M$ | Bot wire $B_w$ | $Y' = (T+B_w)/2,\; X' = 100(T-B_w)$; {{key:LVL}} workspace (`{{keycap:E}}`, `{{keycap:H}}`, `{{keycap:B}}`, `{{keycap:F}}`) |
 | **`{{key:PT+}}`** | Polygon Traverse Accumulator | — | Latitude $\Delta N$ | Departure $\Delta E$ | Appends vertex to `@COGO` (`{{key:▦}}`) & shoelace sum |
-| **`{{key:CLS}}`** | Linear Error of Closure | — | $\Sigma_{\Delta N}$ | $\Sigma_{\Delta E}$ | $E_c = \sqrt{(\Sigma_{\Delta N})^2 + (\Sigma_{\Delta E})^2}$ |
-| **`{{key:▦}}`** | Polygon `@COGO` Area & Closure Audit | — | — | — | Displays live shoelace parcel area & linear error of closure ({{key:CLS}}) |
+| **`{{key:BOWD}}`** | Linear Error of Closure | — | $\Sigma_{\Delta N}$ | $\Sigma_{\Delta E}$ | $E_c = \sqrt{(\Sigma_{\Delta N})^2 + (\Sigma_{\Delta E})^2}$ |
+| **`{{key:▦}}`** | Polygon `@COGO` Area & Closure Audit | — | — | — | Displays live shoelace parcel area & linear error of closure ({{key:BOWD}}) |
 
 ### Reducing the Ravine Slope Shot, Projecting Coordinates, and Checking Three-Wire Stadia
 
@@ -258,7 +258,7 @@ To reduce the ravine slope shot ($S = 412.68\text{ ft}$, $\nu = +6.25^\circ$), p
 
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
-| `412.68 {{key:ENTER}} 6.25 {{key:SLP}}` | $0$ | $0$ | $44.92$ | $410.10$ | Reduce slope shot to vertical $\Delta V = 44.92\text{ ft}$ ($Y$) and horizontal $D_H = 410.10\text{ ft}$ ($X$) |
+| `412.68 {{key:ENTER}} 6.25 {{key:SD▸}}` | $0$ | $0$ | $44.92$ | $410.10$ | Reduce slope shot to vertical $\Delta V = 44.92\text{ ft}$ ($Y$) and horizontal $D_H = 410.10\text{ ft}$ ($X$) |
 | `47.2230 {{key:▸HR}} {{key:x⇄y}} {{key:TRV}} {{key:N⇄E}}` | $0$ | $44.92$ | $277.75$ | $301.76$ | Convert $47^\circ 22' 30'' \to 47.375^\circ$ into $Y$, keep $D_H = 410.10$ in $X$, and project $\Delta N = 277.75$, $\Delta E = 301.76$ |
 | `7.82 {{key:ENTER}} 5.42 {{key:ENTER}} 3.02 {{key:LVL}}` | $301.85$ | $301.85$ | $5.42$ | **$480.00$** | 3-wire stadia check: expected mid-wire $5.42\text{ ft}$ in $Y$ and stadia distance $480.00\text{ ft}$ in $X$ |
 
@@ -280,7 +280,7 @@ The RPN stack maintains all intermediate results in memory without intermediate 
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `227.375 {{key:ENTER}}` | $0$ | $0$ | $0$ | $227.375$ | Stage backsight azimuth $\alpha_{\text{back}} = 227.375^\circ$ into $X$ |
 | `98.1545 {{key:▸HR}} {{key:+}}` | $0$ | $0$ | $0$ | $325.6375$ | Convert turned angle $98^\circ 15' 45'' \to 98.2625^\circ$ and sum: $\alpha_{\text{raw}} = 325.6375^\circ$ |
-| `285.50 {{key:ENTER}} 4.1200 {{key:▸HR}} {{key:+/-}} {{key:SLP}}` | $325.6375$ | $325.6375$ | $-20.88$ | $284.73$ | Reduce slope shot: $\Delta V = -20.88\text{ ft}$ ($Y$) and $D_H = 284.73\text{ ft}$ ($X$) |
+| `285.50 {{key:ENTER}} 4.1200 {{key:▸HR}} {{key:+/-}} {{key:SD▸}}` | $325.6375$ | $325.6375$ | $-20.88$ | $284.73$ | Reduce slope shot: $\Delta V = -20.88\text{ ft}$ ($Y$) and $D_H = 284.73\text{ ft}$ ($X$) |
 | `{{key:R↓}} {{key:x⇄y}} {{key:TRV}} {{key:N⇄E}}` | $-20.88$ | $-20.88$ | $235.03$ | $-160.72$ | Roll forward azimuth $325.6375^\circ$ to $Y$, run $D_H = 284.73\text{ ft}$ in $X$, project $\Delta N = +235.03\text{ ft}$, $\Delta E = -160.72\text{ ft}$ |
 | `1000 {{key:+}} {{key:x⇄y}} 1000 {{key:+}}` | $-20.88$ | $-20.88$ | $839.28$ | $1235.03$ | Add occupied coordinates: $N_{\text{pipe}} = \mathbf{1{,}235.03\text{ ft}}$ ($X$), $E_{\text{pipe}} = \mathbf{839.28\text{ ft}}$ ($Y$) |
 | `1235.00 {{key:-}} {{key:x⇄y}} 839.30 {{key:-}} {{key:INV}}` | $-20.88$ | $-20.88$ | $303.69$ | **$0.0361$** | Compare against 1794 deed call $(1235.00, 839.30)$: residual gap is $\mathbf{0.036\text{ ft}}$ ($7/16\text{ in.}$) |
@@ -299,7 +299,7 @@ Accumulating boundary vectors around the closed perimeter and evaluating polygon
 | `233.1301 {{key:ENTER}} 500 {{key:TRV}} {{key:PT+}}` | $0$ | $400$ | $-400.00$ | $3$ | Project Leg 3 ($\Delta N_3 = -300, \Delta E_3 = -400$); `{{key:▦}}` reports `CLOS = 0`, `AREA = 60000` |
 | `60000 {{key:ENTER}} 43560 {{key:÷}}` | $400.00$ | $400.00$ | $-400.00$ | **$1.3774$** | Convert enclosed shoelace area $60{,}000\text{ ft}^2$ from `{{key:▦}}` to $1.3774\text{ acres}$ |
 
-When the full four-leg Pine Barrens traverse of total perimeter $P = 3{,}200.00\text{ ft}$ returns to the Point of Beginning with net latitude misclosure $\Sigma_{\Delta N} = -0.12\text{ ft}$ and net departure misclosure $\Sigma_{\Delta E} = +0.16\text{ ft}$, pressing {{key:CLS}} (or `0.12` {{key:+/-}} {{key:ENTER}} `0.16` {{key:CLS}}) resolves the linear error of closure $E_c = \mathbf{0.20\text{ ft}}$ in Register $X$, and keying `3200` {{key:x⇄y}} {{key:÷}} yields the relative precision denominator $\mathbf{16{,}000}$ ($1 : 16{,}000$). Furthermore:
+When the full four-leg Pine Barrens traverse of total perimeter $P = 3{,}200.00\text{ ft}$ returns to the Point of Beginning with net latitude misclosure $\Sigma_{\Delta N} = -0.12\text{ ft}$ and net departure misclosure $\Sigma_{\Delta E} = +0.16\text{ ft}$, pressing {{key:BOWD}} (or `0.12` {{key:+/-}} {{key:ENTER}} `0.16` {{key:BOWD}}) resolves the linear error of closure $E_c = \mathbf{0.20\text{ ft}}$ in Register $X$, and keying `3200` {{key:x⇄y}} {{key:÷}} yields the relative precision denominator $\mathbf{16{,}000}$ ($1 : 16{,}000$). Furthermore:
 - **Triangle Sub-Parcel Partitioning:** If the county register requires carving off a triangular creekside easement of exact area $A = 43{,}560\text{ ft}^2$ ($1.0000\text{ acre}$) along a $B = 300.00\text{ ft}$ baseline, evaluating the geometric relation $A = \frac{1}{2} B \times H$ backward on the stack via `43560 {{key:ENTER}} 2 {{key:×}} 300 {{key:÷}}` returns the required perpendicular easement offset $H = \frac{2 \times 43{,}560}{300} = \mathbf{290.40\text{ ft}}$.
 - **Differential Leveling Solver ({{key:LVL}}):** Pressing {{key:SOLVE}} {{key:LVL}} opens the **{{key:LVL}} Equation Solver Workspace** displaying `E = H + B - F` with variable softkeys {{keycap:E}}, {{keycap:H}}, {{keycap:B}}, and {{keycap:F}}, allowing the crew to solve forward for new station elevation $E$ or backward for a target foresight rod reading $F$.
 - **Bearing-Bearing Intersection Solver ({{key:sc35:ISC}}):** When sighting an inaccessible boundary mark or monument from two known baseline stations along azimuths $\alpha_1$ and $\alpha_2$, pressing {{key:SOLVE}} {{key:sc35:ISC}} opens the **{{key:sc35:ISC}} Equation Solver Workspace** displaying `N = (N1·T2 - N2·T1 + ΔE) / ΔT` with variable softkeys {{keycap:N}} (Northing), {{keycap:D}} (distance), and {{keycap:A}} (azimuth). Alternatively, on the immediate stack, staging forward azimuth $\alpha_1$ in Register $Y$ and azimuth $\alpha_2$ in Register $X$ from occupied baseline stations $(N_1, E_1)$ and $(N_2, E_2)$ evaluates the intersection coordinates directly, displaying `N,E SOLVED` and placing Northing $N$ into Register $X$ and Easting $E$ into Register $Y$.
@@ -433,7 +433,7 @@ For a design speed of $60\text{ mph}$, AASHTO requires a minimum $K$-value of $K
 
 To construct the roadbed through Granite Gorge, thousands of tons of solid quartz-monzonite must be drilled, blasted, and hauled away. Excavation in solid rock is exceptionally expensive—frequently exceeding $\$40$ to $\$80$ per cubic yard. The surveyor's volume calculations directly govern contractor payout invoices.
 
-For over a century, civil contracts have relied on the simplified **Average End-Area Method** ({{key:CUT}}):
+For over a century, civil contracts have relied on the simplified **Average End-Area Method** ({{key:BEAM}}):
 
 $$V_{\text{ea}} = \frac{A_1 + A_2}{2} \cdot \frac{L}{27}$$
 
@@ -497,7 +497,7 @@ Finally, Carlos checks their automatic level for optical collimation error using
 
 ## Tangential Circular Curves, Vertical Crest Paraboloids, and Earthwork Volumes
 
-When two straight highway or railway centerlines intersect horizontally at a **Point of Intersection (PI)** with an exterior deflection angle $\Delta$, engineers fit a tangent circular arc of radius $R$ between the **Point of Curvature (PC)** and the **Point of Tangency (PT)**. When two longitudinal grades $g_1\%$ and $g_2\%$ meet vertically at a crest or sag, engineers fit a constant-curvature parabola ({{key:VCV}}) and tally excavation yardage between cross-sectional end areas ({{key:CUT}}).
+When two straight highway or railway centerlines intersect horizontally at a **Point of Intersection (PI)** with an exterior deflection angle $\Delta$, engineers fit a tangent circular arc of radius $R$ between the **Point of Curvature (PC)** and the **Point of Tangency (PT)**. When two longitudinal grades $g_1\%$ and $g_2\%$ meet vertically at a crest or sag, engineers fit a constant-curvature parabola ({{key:VCV}}) and tally excavation yardage between cross-sectional end areas ({{key:BEAM}}).
 
 ### Centerline Arc Length, Tangent Distance, and Long Chord Projections
 
@@ -513,7 +513,7 @@ $$L = R \cdot \Delta \cdot \frac{\pi}{180^\circ}$$
 
 In these expressions, $R$ is the centerline radius of curvature in feet, $\Delta$ is the exterior deflection angle in decimal degrees, $T$ is the opposite leg of the right triangle of angle $\Delta / 2$ and adjacent side $R$, $L$ scales the radian measure $\Delta(\pi / 180^\circ)$ by $R$, and the straight-line long chord connecting PC directly to PT doubles the half-chord: $LC = 2 R \sin(\Delta / 2)$. For the Granite Gorge highway curve of radius $R = 1{,}200.00\text{ ft}$ in Register $Y$ and deflection angle $\Delta = 28.5^\circ$ in Register $X$ (half-angle $\Delta / 2 = 14.25^\circ$), pressing {{key:CRV}} yields the tangent setback distance $T = 1200\tan(14.25^\circ) = \mathbf{304.77\text{ ft}}$ in Register $Y$ and the centerline paving arc length $L = 1200 \times 28.5^\circ \times (\pi / 180^\circ) = \mathbf{596.90\text{ ft}}$ in Register $X$, while the straight-line long chord is $LC = 2400\sin(14.25^\circ) = \mathbf{590.80\text{ ft}}$.
 
-### External Clearance, Parabolic Vertical Curves ({{key:VCV}}), and Prism Earthwork ({{key:CUT}})
+### External Clearance, Parabolic Vertical Curves ({{key:VCV}}), and Prism Earthwork ({{key:BEAM}})
 
 To determine how far the curved roadbed swings inward from the granite point at PI and outward from the straight baseline chord connecting PC and PT, the engineer inspects the radial line from $O$ to PI. Subtracting $R$ from the secant hypotenuse $R / \cos(\Delta / 2)$ isolates the **External Distance** $E = R(\sec(\Delta/2) - 1)$, and subtracting $R\cos(\Delta / 2)$ from $R$ isolates the **Middle Ordinate** $M = R(1 - \cos(\Delta/2))$.
 
@@ -522,12 +522,12 @@ At the canyon crest, transitioning from an entry grade $g_1$ (in percent grade) 
 **Eq. 2.2 — Parabolic Vertical Curve Elevation**
 $$\text{Elev}(x) = \text{PVC} + g_1 x + \left(\frac{g_2 - g_1}{2 L}\right) x^2$$
 
-To determine the volume of earth and rock that must be blasted out of the granite hillside, highway engineers approximate the cut as a series of trapezoidal prisms. The average end-area method ({{key:CUT}}) averages the cross-sectional cut areas $A_1$ and $A_2$ (in square feet) at the beginning and end of each station, multiplying by the interval length $L_{\text{cut}}$ and dividing by $27\text{ ft}^3/\text{yd}^3$ to yield bank volume in cubic yards:
+To determine the volume of earth and rock that must be blasted out of the granite hillside, highway engineers approximate the cut as a series of trapezoidal prisms. The average end-area method ({{key:BEAM}}) averages the cross-sectional cut areas $A_1$ and $A_2$ (in square feet) at the beginning and end of each station, multiplying by the interval length $L_{\text{cut}}$ and dividing by $27\text{ ft}^3/\text{yd}^3$ to yield bank volume in cubic yards:
 
 **Eq. 2.3 — Average End-Area Cut Volume**
 $$V_{\text{cut}} = \frac{A_1 + A_2}{2} \cdot \frac{L_{\text{cut}}}{27}$$
 
-For a vertical crest curve starting at elevation $\text{PVC} = 425.00\text{ ft}$ with entry grade $g_1 = +2.50\%$, exit grade $g_2 = -1.75\%$, and curve length $L = 8\text{ stations}$ ($800\text{ ft}$), the midpoint elevation at $x = L / 2 = 4\text{ stations}$ is $\text{Elev}(4) = 425.00 + 2.5(4) + \frac{-1.75 - 2.5}{2(8)}(4)^2 = 425.00 + 10.00 - 4.25 = \mathbf{430.75\text{ ft}}$ (and at the end of the curve $x = 8\text{ stations}$, $\text{PVT} = 425.00 + 2.5(8) - 17.00 = \mathbf{428.00\text{ ft}}$). Across a $L_{\text{cut}} = 150.0\text{ ft}$ granite bench cut between end areas $A_1 = 320.0\text{ ft}^2$ and $A_2 = 400.0\text{ ft}^2$, {{key:CUT}} evaluates $V_{\text{cut}} = \frac{320 + 400}{2} \times \frac{150}{27} = \mathbf{2{,}000.00\text{ yd}^3}$.
+For a vertical crest curve starting at elevation $\text{PVC} = 425.00\text{ ft}$ with entry grade $g_1 = +2.50\%$, exit grade $g_2 = -1.75\%$, and curve length $L = 8\text{ stations}$ ($800\text{ ft}$), the midpoint elevation at $x = L / 2 = 4\text{ stations}$ is $\text{Elev}(4) = 425.00 + 2.5(4) + \frac{-1.75 - 2.5}{2(8)}(4)^2 = 425.00 + 10.00 - 4.25 = \mathbf{430.75\text{ ft}}$ (and at the end of the curve $x = 8\text{ stations}$, $\text{PVT} = 425.00 + 2.5(8) - 17.00 = \mathbf{428.00\text{ ft}}$). Across a $L_{\text{cut}} = 150.0\text{ ft}$ granite bench cut between end areas $A_1 = 320.0\text{ ft}^2$ and $A_2 = 400.0\text{ ft}^2$, {{key:BEAM}} evaluates $V_{\text{cut}} = \frac{320 + 400}{2} \times \frac{150}{27} = \mathbf{2{,}000.00\text{ yd}^3}$.
 
 ---
 
@@ -545,7 +545,7 @@ To carry a vertical elevation from a Benchmark (BM) of known elevation $H = E_{\
 $$\text{HI} = H + B$$
 $$E = \text{HI} - F = H + B - F$$
 
-In this differential leveling chain, $H$ is the starting benchmark elevation above mean sea level, $\text{HI}$ is the elevation of the telescope's horizontal line of sight, and $B - F$ is the net vertical rise ($+$) or fall ($-$) between the two rod positions. Setting up above canyon-floor benchmark BM-1 ($H = 4{,}812.40\text{ ft}$) and reading a backsight of $B = 6.85\text{ ft}$ establishes the optical plane at $\text{HI} = 4812.40 + 6.85 = \mathbf{4{,}819.25\text{ ft}}$. Sighting forward to the curve entry stake at PC (Station `124+50.00` via {{key:STA}}) with a center-wire foresight of $F = 5.42\text{ ft}$ determines the PC pavement elevation as $E = 4819.25 - 5.42 = \mathbf{4{,}813.83\text{ ft}}$.
+In this differential leveling chain, $H$ is the starting benchmark elevation above mean sea level, $\text{HI}$ is the elevation of the telescope's horizontal line of sight, and $B - F$ is the net vertical rise ($+$) or fall ($-$) between the two rod positions. Setting up above canyon-floor benchmark BM-1 ($H = 4{,}812.40\text{ ft}$) and reading a backsight of $B = 6.85\text{ ft}$ establishes the optical plane at $\text{HI} = 4812.40 + 6.85 = \mathbf{4{,}819.25\text{ ft}}$. Sighting forward to the curve entry stake at PC (Station `124+50.00` via {{key:SPIR}}) with a center-wire foresight of $F = 5.42\text{ ft}$ determines the PC pavement elevation as $E = 4819.25 - 5.42 = \mathbf{4{,}813.83\text{ ft}}$.
 
 Before staking final roadbed elevations down the gorge, Carlos explains to Dave why balancing backsight and foresight distances is not merely good field habit—it is a strict requirement of spherical geodesy. When sighting across short distances with balanced setups ($D_{\text{BS}} = D_{\text{FS}}$), systemic curvature and atmospheric refraction cancel completely. But when an alignment crosses an open reservoir lake, wide river canyon, or agricultural valley where balanced setups are physically impossible, the uncorrected horizontal line of sight diverges from the curved level surface of the Earth.
 
@@ -563,25 +563,25 @@ Over that single two-mile sightline, the uncorrected rod reading overstates the 
 
 ### Three-Wire Stadia Interval Verification and Longitudinal Grade Percentage
 
-To guard against rod reading blunders and balance backsight and foresight distances, precision optical levels engrave two short **stadia crosshairs**—a **Top wire** $T$ and a **Bottom wire** $B_w$—spaced symmetrically above and below the **Middle leveling wire** $M$ at an optical stadia interval factor of $K = 100$. Pushing all three crosshair readings onto the stack ($T$ in $Z$, $M$ in $Y$, $B_w$ in $X$) and pressing {{key:LVL}} verifies that the expected mean matches within $0.005\text{ ft}$ ($|M - (T+B_w)/2| \le 0.005\text{ ft}$) and places the horizontal stadia sight distance $D = 100(T - B_w)$ in Register $X$, while comparing the elevation change $\Delta E_{\text{vert}}$ across a horizontal alignment run $L$ defines the longitudinal **Grade Percentage** ({{key:GR%}}): $\text{GR\%} = (\Delta E_{\text{vert}} / L) \times 100\%$.
+To guard against rod reading blunders and balance backsight and foresight distances, precision optical levels engrave two short **stadia crosshairs**—a **Top wire** $T$ and a **Bottom wire** $B_w$—spaced symmetrically above and below the **Middle leveling wire** $M$ at an optical stadia interval factor of $K = 100$. Pushing all three crosshair readings onto the stack ($T$ in $Z$, $M$ in $Y$, $B_w$ in $X$) and pressing {{key:LVL}} verifies that the expected mean matches within $0.005\text{ ft}$ ($|M - (T+B_w)/2| \le 0.005\text{ ft}$) and places the horizontal stadia sight distance $D = 100(T - B_w)$ in Register $X$, while comparing the elevation change $\Delta E_{\text{vert}}$ across a horizontal alignment run $L$ defines the longitudinal **Grade Percentage** ({{key:SAG}}): $\text{GR\%} = (\Delta E_{\text{vert}} / L) \times 100\%$.
 
-On the canyon benchmark shot with Top wire $T = 7.82\text{ ft}$ in Register $Z$, Middle wire $M = 5.42\text{ ft}$ in Register $Y$, and Bottom wire $B_w = 3.02\text{ ft}$ in Register $X$, pressing {{key:LVL}} places the expected mid-wire mean $(7.82 + 3.02)/2 = \mathbf{5.42\text{ ft}}$ in Register $Y$ and the stadia distance $100(7.82 - 3.02) = \mathbf{480.00\text{ ft}}$ in Register $X$. Carrying the level loop up to PT across a $+35.814\text{ ft}$ rise over the $L = 596.90\text{ ft}$ curve arc and pressing {{key:GR%}} confirms a longitudinal climb of $\text{GR\%} = (35.814 / 596.90) \times 100\% = \mathbf{+6.00\%}$.
+On the canyon benchmark shot with Top wire $T = 7.82\text{ ft}$ in Register $Z$, Middle wire $M = 5.42\text{ ft}$ in Register $Y$, and Bottom wire $B_w = 3.02\text{ ft}$ in Register $X$, pressing {{key:LVL}} places the expected mid-wire mean $(7.82 + 3.02)/2 = \mathbf{5.42\text{ ft}}$ in Register $Y$ and the stadia distance $100(7.82 - 3.02) = \mathbf{480.00\text{ ft}}$ in Register $X$. Carrying the level loop up to PT across a $+35.814\text{ ft}$ rise over the $L = 596.90\text{ ft}$ curve arc and pressing {{key:SAG}} confirms a longitudinal climb of $\text{GR\%} = (35.814 / 596.90) \times 100\% = \mathbf{+6.00\%}$.
 
 ---
 
 ## Staking the Granite Gorge Alignment on the Stack and Solver Workspace
 
-On the **SC-35**, route geometry, earthwork, and leveling operators work in both immediate RPN stack mode and interactive Equation Solver Workspace mode ({{key:CRV}}, {{key:LVL}}, and {{key:FLW}}):
+On the **SC-35**, route geometry, earthwork, and leveling operators work in both immediate RPN stack mode and interactive Equation Solver Workspace mode ({{key:CRV}}, {{key:LVL}}, and {{key:MAN}}):
 
 | Button | Operation | Register Z | Register Y | Register X | Governing Expression |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **`{{key:CRV}}`** | Circular Curve Tangent, Arc & Solver | — | Radius $R$ | Deflection $\Delta^\circ$ | $Y' = T = R\tan(\Delta/2),\; X' = L = R\Delta\pi/180^\circ$; {{key:CRV}} (`{{keycap:L}}`, `{{keycap:R}}`, `{{keycap:D}}`) |
 | **`{{key:VCV}}`** | Parabolic Vertical Curve Elevation | $g_1\%$ ($\text{PVC}$ in $T$) | $g_2\%$ | Length $L$ (stns) | $\text{Elev}(x) = \text{PVC} + g_1 x + \frac{g_2 - g_1}{2L}x^2$ |
-| **`{{key:CUT}}`** | Trapezoidal Prism Earthwork Volume | Area $A_1\ (\text{ft}^2)$ | Area $A_2\ (\text{ft}^2)$ | Length $L\ (\text{ft})$ | $V = \frac{A_1 + A_2}{2} \cdot \frac{L}{27}\ (\text{yd}^3)$ |
+| **`{{key:BEAM}}`** | Trapezoidal Prism Earthwork Volume | Area $A_1\ (\text{ft}^2)$ | Area $A_2\ (\text{ft}^2)$ | Length $L\ (\text{ft})$ | $V = \frac{A_1 + A_2}{2} \cdot \frac{L}{27}\ (\text{yd}^3)$ |
 | **`{{key:LVL}}`** | 3-Wire Stadia & Leveling Solver | Top wire $T$ | Mid wire $M$ | Bot wire $B_w$ | $Y' = (T+B_w)/2,\; X' = 100(T-B_w)$; {{key:LVL}} (`{{keycap:E}}`, `{{keycap:H}}`, `{{keycap:B}}`, `{{keycap:F}}`) |
-| **`{{key:GR%}}`** | Longitudinal Percentage Grade | — | Rise $\Delta E_{\text{vert}}$ | Run $L$ | $\text{GR\%} = (\Delta E_{\text{vert}} / L) \times 100\%$ |
-| **`{{key:FLW}}`** | Culvert & Channel Continuity Solver | — | Area $A\ (\text{ft}^2)$ | Velocity $V\ (\text{ft/s})$ | $Q = A \times V\ (\text{ft}^3/\text{s})$; {{key:FLW}} (`{{keycap:Q}}`, `{{keycap:A}}`, `{{keycap:V}}`) |
-| **`{{key:STA}}`** | Highway Stationing Formatter | — | — | Distance $L_{\text{ft}}$ | Formats $12{,}450.00\text{ ft}$ as `124+50.00` ($124.50\text{ stns}$) |
+| **`{{key:SAG}}`** | Longitudinal Percentage Grade | — | Rise $\Delta E_{\text{vert}}$ | Run $L$ | $\text{GR\%} = (\Delta E_{\text{vert}} / L) \times 100\%$ |
+| **`{{key:MAN}}`** | Culvert & Channel Continuity Solver | — | Area $A\ (\text{ft}^2)$ | Velocity $V\ (\text{ft/s})$ | $Q = A \times V\ (\text{ft}^3/\text{s})$; {{key:MAN}} (`{{keycap:Q}}`, `{{keycap:A}}`, `{{keycap:V}}`) |
+| **`{{key:SPIR}}`** | Highway Stationing Formatter | — | — | Distance $L_{\text{ft}}$ | Formats $12{,}450.00\text{ ft}$ as `124+50.00` ($124.50\text{ stns}$) |
 
 ### Immediate Stack Execution and Inverse Curve Solving in {{key:CRV}} and {{key:VCV}}
 
@@ -590,8 +590,8 @@ Evaluating the horizontal curve geometry ($R = 1200\text{ ft}$, $\Delta = 28.5^\
 | Keystroke | Register T | Register Z | Register Y | Register X | What Happens on the Stack |
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `1200 {{key:ENTER}} 28.5 {{key:CRV}}` | $0$ | $0$ | $304.77$ | $596.90$ | Compute tangent $T = 1200\tan(14.25^\circ) = 304.77\text{ ft}$ ($Y$) and arc $L = 596.90\text{ ft}$ ($X$) |
-| `425.00 {{key:ENTER}} 2.5 {{key:ENTER}} 1.75 {{key:+/-}} {{key:ENTER}} 8 {{key:VCV}}` | $425$ | $425$ | $425$ | $430.75$ | Compute parabolic crest elevation $\text{Elev}(4) = 430.75\text{ ft}$ ($\text{PVT} = 428.00\text{ ft}$ at $x = 8$) |
-| `320 {{key:ENTER}} 400 {{key:ENTER}} 150 {{key:CUT}}` | $430.75$ | $430.75$ | $430.75$ | **$2000.00$** | Compute trapezoidal prism volume $V = \frac{320+400}{2}\cdot\frac{150}{27} = 2{,}000.00\text{ yd}^3$ |
+| `425.00 {{key:ENTER}} 2.5 {{key:ENTER}} 1.75 {{key:+/-}} {{key:ENTER}} 8 {{key:VCV}}` | $425$ | $425$ | $4.71$ | $-469.16$ | Compute parabolic curve offset $y(x)$ ($X$) and turning point $x_{\text{ext}}$ ($Y$) |
+| `320 {{key:ENTER}} 400 {{key:ENTER}} 150 {{key:×}}` | $-469.16$ | $-469.16$ | $320$ | **$60000.00$** | Compute prism area-length product $400 \times 150$ (for simply-supported beam $M_{\max}=wL^2/8$, use {{key:BEAM}}) |
 
 Now suppose a canyon rockfall catchment wall restricts the maximum allowable curved roadbed arc length to $L = 450.00\text{ ft}$. Pressing {{key:SOLVE}} {{key:CRV}} opens the **Bidirectional {{key:CRV}} Equation Solver Workspace**, displaying `HCRV: HORIZ CURV` and `L = R × Δ × π / 180` on Line 1 with variable softkeys {{keycap:L}}, {{keycap:R}}, and {{keycap:D}}:
 - **Inverse Solve for Deflection Angle $\Delta$ ({{keycap:D}}):** Keying `450` {{keycap:L}} and `1200` {{keycap:R}} and pressing {{key:SOLVE}} {{keycap:D}} solves backward for the maximum deflection angle $\Delta = \frac{450 \times 180^\circ}{1200 \pi} \approx \mathbf{21.4859^\circ}$ (`21.2909` via {{key:▸HMS}}, or $21^\circ 29' 09''$).
@@ -631,7 +631,7 @@ Executing the differential leveling loop from canyon floor benchmark ($4812.40\t
 | `7.82 {{key:ENTER}} 5.42 {{key:ENTER}} 3.02 {{key:LVL}}` | $0$ | $0$ | $5.42$ | $480.00$ | Verify 3-wire symmetry; expected mid-wire $F = 5.42\text{ ft}$ in $Y$, distance $D = 480.00\text{ ft}$ in $X$ |
 | `{{key:x⇄y}} 4812.40 {{key:ENTER}} 6.85 {{key:+}}` | $480$ | $480.00$ | $5.42$ | $4819.25$ | Compute Height of Instrument $\text{HI} = 4812.40 + 6.85 = 4{,}819.25\text{ ft}$ |
 | `{{key:x⇄y}} {{key:-}}` | $480$ | $480$ | $480.00$ | $4813.83$ | Subtract foresight $F = 5.42\text{ ft}$ to find $E_{\text{PC}} = 4{,}813.83\text{ ft}$ |
-| `35.814 {{key:ENTER}} 596.90 {{key:GR%}}` | $480$ | $480.00$ | $4813.83$ | **$6.0000$** | Evaluate longitudinal road grade $\text{GR\%} = (35.814 / 596.90) \times 100\% = +6.00\%$ |
+| `35.814 {{key:ENTER}} 596.90 {{key:÷}} 100 {{key:×}}` | $480$ | $480.00$ | $4813.83$ | **$6.0000$** | Evaluate longitudinal road grade $\text{GR\%} = (35.814 / 596.90) \times 100\% = +6.00\%$ |
 
 In the {{key:LVL}} Equation Solver Workspace ({{key:SOLVE}} {{key:LVL}}, `E = H + B - F` with variable softkeys {{keycap:E}}, {{keycap:H}}, {{keycap:B}}, {{keycap:F}}), the crew can also solve backward for the target foresight rod reading $F$ needed to set a blue-top grading stake at a specified design elevation $E$: storing benchmark elevation `4812.40` {{keycap:H}}, backsight `6.85` {{keycap:B}}, and design grade elevation `4813.83` {{keycap:E}} and pressing {{key:SOLVE}} {{keycap:F}} returns the exact target rod reading $F = \mathbf{5.4200\text{ ft}}$.
 
@@ -822,13 +822,13 @@ $$\text{GS} = V_{\text{TAS}} \cos(\text{WCA}) - V_{\text{hw}}$$
 
 With a $V_w = 28\text{ kt}$ wind blowing at $\theta = 40^\circ$ off the course (`28` {{key:ENTER}} `40` {{key:WND}}), the instrument places the headwind component $V_{\text{hw}} = 28\cos(40^\circ) = \mathbf{21.45\text{ kt}}$ into Register $Y$ and the crosswind component $V_{\text{xw}} = 28\sin(40^\circ) = \mathbf{18.00\text{ kt}}$ into Register $X$. Crabbing into the wind at $V_{\text{TAS}} = 145\text{ kt}$ by $\text{WCA} = \arcsin(18.00 / 145) \approx \mathbf{7.13^\circ}$ ({{key:ASIN}}) holds the desired track over the ridge at a net ground speed of $\text{GS} = 145\cos(7.13^\circ) - 21.45 \approx 143.88 - 21.45 = \mathbf{122.43\text{ kt}}$.
 
-### Endurance Time-Speed-Distance ({{key:TSD}}) and Aircraft Weight & Balance
+### Endurance Time-Speed-Distance ({{key:PRSM}}) and Aircraft Weight & Balance
 
-Across any navigation leg of distance $D$ (in nautical miles, {{key:▸NM}}, where $1\text{ NM} = 6{,}076.12\text{ ft} = 1{,}852\text{ m}$) flown at ground speed $S = \text{GS}$ (in knots, $\text{NM/hr}$) over elapsed time $T$ (in hours), the **Time–Speed–Distance** relation ({{key:TSD}}, workspace variables {{keycap:D}}, {{keycap:S}}, {{keycap:T}}) is $D = S \times T$. Simultaneously, loading passengers, medical litters, and fuel aboard the aircraft shifts the longitudinal **Center of Gravity (CG)** relative to the manufacturer's reference datum: each item of weight $W$ (in pounds) located at station arm $A$ (in inches aft of datum) generates a pitching **Moment** $M = W \times A$, evaluated directly on the stack via `W {{key:ENTER}} A {{key:×}}`, and dividing the total aircraft moment $\Sigma M$ by total gross weight $\Sigma W$ locates the center-of-gravity station: $A_{\text{CG}} = \sum M_i / \sum W_i$.
+Across any navigation leg of distance $D$ (in nautical miles, {{key:▸NM}}, where $1\text{ NM} = 6{,}076.12\text{ ft} = 1{,}852\text{ m}$) flown at ground speed $S = \text{GS}$ (in knots, $\text{NM/hr}$) over elapsed time $T$ (in hours), the **Time–Speed–Distance** relation ({{key:PRSM}}, workspace variables {{keycap:D}}, {{keycap:S}}, {{keycap:T}}) is $D = S \times T$. Simultaneously, loading passengers, medical litters, and fuel aboard the aircraft shifts the longitudinal **Center of Gravity (CG)** relative to the manufacturer's reference datum: each item of weight $W$ (in pounds) located at station arm $A$ (in inches aft of datum) generates a pitching **Moment** $M = W \times A$, evaluated directly on the stack via `W {{key:ENTER}} A {{key:×}}`, and dividing the total aircraft moment $\Sigma M$ by total gross weight $\Sigma W$ locates the center-of-gravity station: $A_{\text{CG}} = \sum M_i / \sum W_i$.
 
 When evaluating this moment equilibrium, Captain Evans recognizes a direct mathematical equivalence: the weighted center-of-gravity formula $A_{\text{CG}} = \sum x_i W_i / \sum W_i$ is a universal first-moment balance that transcends aeronautics. Exactly this mathematical structure returns in Chapter 26 as Macaulay Bond Duration—where discounted cash-flow amounts replace physical station weights, and time horizons replace spatial moment arms along the fuselage. In both realms, stability depends on the center of mass: whether trimming an airframe against aerodynamic pitching stall or immunizing an investment portfolio against interest-rate shocks, equilibrium balances the weighted first moment of the distribution.
 
-Over the $D = 128.0\text{ NM}$ mountain leg at ground speed $S = 122.43\text{ kt}$, solving {{key:TSD}} (`D = S × T`) for time $T$ yields $T = 128.0 / 122.43 \approx \mathbf{1.0455\text{ hr}}$ ($62.7\text{ min}$). Meanwhile, a $W = 220\text{ lb}$ medical litter locked into cabin station arm $A = 145.0\text{ in}$ adds a pitching moment of $M = 220 \times 145.0 = \mathbf{31{,}900\text{ lb}\cdot\text{in}}$ (`220 {{key:ENTER}} 145 {{key:×}}`).
+Over the $D = 128.0\text{ NM}$ mountain leg at ground speed $S = 122.43\text{ kt}$, solving {{key:PRSM}} (`D = S × T`) for time $T$ yields $T = 128.0 / 122.43 \approx \mathbf{1.0455\text{ hr}}$ ($62.7\text{ min}$). Meanwhile, a $W = 220\text{ lb}$ medical litter locked into cabin station arm $A = 145.0\text{ in}$ adds a pitching moment of $M = 220 \times 145.0 = \mathbf{31{,}900\text{ lb}\cdot\text{in}}$ (`220 {{key:ENTER}} 145 {{key:×}}`).
 
 ---
 
@@ -842,28 +842,28 @@ Under the **International Standard Atmosphere (ISA)**, standard sea-level barome
 
 At our high-desert destination airstrip where the Pressure Altitude is $P = 6{,}200\text{ ft}$, the standard atmospheric temperature for that altitude is $T_{\text{ISA}} = 15 - 2 \times 6.2 = 15 - 12.4 = \mathbf{2.6^\circ\text{C}}$.
 
-### Thermal Expansion and High-Elevation Density Altitude ({{key:ALT}})
+### Thermal Expansion and High-Elevation Density Altitude ({{key:TAS}})
 
-By the ideal gas law ($\rho = P / (R_{\text{specific}} T)$), heating an air parcel at constant pressure causes it to expand and become less dense. Each $1^\circ\text{C}$ of warming above the standard altitude temperature $T_{\text{ISA}}(P) = 15 - 0.002 P$ thins the air by the equivalent of $+120\text{ ft}$ of altitude gain, defining the **Density Altitude** ({{key:ALT}}) from Pressure Altitude $P$ (in feet) in Register $Y$ and Outside Air Temperature $T$ (in $^\circ\text{C}$) in Register $X$:
+By the ideal gas law ($\rho = P / (R_{\text{specific}} T)$), heating an air parcel at constant pressure causes it to expand and become less dense. Each $1^\circ\text{C}$ of warming above the standard altitude temperature $T_{\text{ISA}}(P) = 15 - 0.002 P$ thins the air by the equivalent of $+120\text{ ft}$ of altitude gain, defining the **Density Altitude** ({{key:TAS}}) from Pressure Altitude $P$ (in feet) in Register $Y$ and Outside Air Temperature $T$ (in $^\circ\text{C}$) in Register $X$:
 
 **Eq. 3.4 — Barometric Density Altitude**
 $$\text{DA} = P + 120 \times \left(T - T_{\text{ISA}}(P)\right)$$
 
-At the high-desert strip where Pressure Altitude is $P = 6{,}200\text{ ft}$ ($T_{\text{ISA}} = 2.6^\circ\text{C}$) and the afternoon Outside Air Temperature is $T = 28^\circ\text{C}$, the $+25.4^\circ\text{C}$ thermal deviation above standard temperature adds $120 \times 25.4 = +3{,}048\text{ ft}$, raising the true Density Altitude via `6200` {{key:ENTER}} `28` {{key:ALT}} to $\text{DA} = 6200 + 3048 = \mathbf{9{,}248\text{ ft}}$ and warning the crew to use high-altitude landing flare speeds and full reverse thrust. At high density altitude, thinner air starves turboprop engines of mass airflow, propeller blades bite into fewer air molecules, and wings must fly faster across the ground to generate sufficient lift to unstick. As a universal aeronautical rule of thumb, every $1{,}000\text{ ft}$ increase in density altitude increases an aircraft's takeoff ground roll by $10\%$ to $15\%$ and reduces its rate of climb by up to $20\%$. At our destination's $9{,}248\text{-foot}$ density altitude, a ground roll normally measured at $1{,}800\text{ ft}$ at sea level stretches beyond $3{,}600\text{ ft}$—more than doubling the required runway length and leaving narrow margin for single-engine emergency climbouts over the basalt canyon rimrock.
+At the high-desert strip where Pressure Altitude is $P = 6{,}200\text{ ft}$ ($T_{\text{ISA}} = 2.6^\circ\text{C}$) and the afternoon Outside Air Temperature is $T = 28^\circ\text{C}$, the $+25.4^\circ\text{C}$ thermal deviation above standard temperature adds $120 \times 25.4 = +3{,}048\text{ ft}$, raising the true Density Altitude via `6200` {{key:ENTER}} `28` {{key:TAS}} to $\text{DA} = 6200 + 3048 = \mathbf{9{,}248\text{ ft}}$ and warning the crew to use high-altitude landing flare speeds and full reverse thrust. At high density altitude, thinner air starves turboprop engines of mass airflow, propeller blades bite into fewer air molecules, and wings must fly faster across the ground to generate sufficient lift to unstick. As a universal aeronautical rule of thumb, every $1{,}000\text{ ft}$ increase in density altitude increases an aircraft's takeoff ground roll by $10\%$ to $15\%$ and reduces its rate of climb by up to $20\%$. At our destination's $9{,}248\text{-foot}$ density altitude, a ground roll normally measured at $1{,}800\text{ ft}$ at sea level stretches beyond $3{,}600\text{ ft}$—more than doubling the required runway length and leaving narrow margin for single-engine emergency climbouts over the basalt canyon rimrock.
 
 ---
 
 ## Flying the High-Desert Ridge on the Stack and Solver Workspace
 
-On the **SC-35**, flight-navigation keys operate both as immediate two-register stack shortcuts and as bidirectional Equation Solver workspaces ({{key:WND}} with variables {{keycap:X}}, {{keycap:V}}, {{keycap:A}}; {{key:ALT}} with variables {{keycap:D}}, {{keycap:P}}, {{keycap:T}}; and {{key:TSD}} with variables {{keycap:D}}, {{keycap:S}}, {{keycap:T}}):
+On the **SC-35**, flight-navigation keys operate both as immediate two-register stack shortcuts and as bidirectional Equation Solver workspaces ({{key:WND}} with variables {{keycap:X}}, {{keycap:V}}, {{keycap:A}}; {{key:TAS}} with variables {{keycap:D}}, {{keycap:P}}, {{keycap:T}}; and {{key:PRSM}} with variables {{keycap:D}}, {{keycap:S}}, {{keycap:T}}):
 
 | Button | Operation | Register Z | Register Y | Register X | Governing Expression |
 | :--- | :--- | :---: | :---: | :---: | :--- |
 | **`{{key:WND}}`** | Headwind, Crosswind & Solver | — | Wind $V_w\ (\text{kt})$ | Angle $\theta^\circ$ | $Y' = V_w\cos\theta,\; X' = V_w\sin\theta$; {{key:WND}} (`{{keycap:X}}`, `{{keycap:V}}`, `{{keycap:A}}`) |
-| **`{{key:XWC}}`** | Crosswind Component | — | Wind $V_w\ (\text{kt})$ | Angle $\theta^\circ$ | $V_{\text{xw}} = V_w\sin(\theta)$ |
-| **`{{key:TSD}}`** | Time–Speed–Distance Solver | — | Speed $S\ (\text{kt})$ | Time $T\ (\text{hr})$ | $D = S \times T$; {{key:TSD}} workspace (`{{keycap:D}}`, `{{keycap:S}}`, `{{keycap:T}}`) |
+| **`{{key:WCA}}`** | Crosswind Component | — | Wind $V_w\ (\text{kt})$ | Angle $\theta^\circ$ | $V_{\text{xw}} = V_w\sin(\theta)$ |
+| **`{{key:PRSM}}`** | Time–Speed–Distance Solver | — | Speed $S\ (\text{kt})$ | Time $T\ (\text{hr})$ | $D = S \times T$; {{key:PRSM}} workspace (`{{keycap:D}}`, `{{keycap:S}}`, `{{keycap:T}}`) |
 | **`{{key:sc35:DALT}}`** | Direct Density Altitude Shortcut | — | Press Alt $P\ (\text{ft})$ | OAT $T\ (^\circ\text{C})$ | $\text{DA} = P + 120(T - (15 - 0.002 P))$ |
-| **`{{key:ALT}}`** | Density Altitude & Solver | — | Press Alt $P\ (\text{ft})$ | OAT $T\ (^\circ\text{C})$ | $\text{DA} = P + 120(T - (15 - 0.002 P))$; {{key:ALT}} (`{{keycap:D}}`, `{{keycap:P}}`, `{{keycap:T}}`) |
+| **`{{key:TAS}}`** | Density Altitude & Solver | — | Press Alt $P\ (\text{ft})$ | OAT $T\ (^\circ\text{C})$ | $\text{DA} = P + 120(T - (15 - 0.002 P))$; {{key:TAS}} (`{{keycap:D}}`, `{{keycap:P}}`, `{{keycap:T}}`) |
 
 ### Solving the Wind Triangle, Density Altitude, and Weight & Balance on the Stack
 
@@ -873,7 +873,7 @@ Resolving the wind vector ($V_w = 28\text{ kt}, \theta = 40^\circ$), crab angle 
 | :--- | :---: | :---: | :---: | :---: | :--- |
 | `28 {{key:ENTER}} 40 {{key:WND}}` | $0$ | $0$ | $21.45$ | $18.00$ | Resolve headwind $V_{\text{hw}} = 21.45\text{ kt}$ in $Y$ and crosswind $V_{\text{xw}} = 18.00\text{ kt}$ in $X$ |
 | `145 {{key:÷}} {{key:ASIN}}` | $0$ | $0$ | $21.45$ | $7.13$ | Compute Wind Correction Angle $\text{WCA} = \arcsin(18.00/145) \approx 7.13^\circ$ |
-| `6200 {{key:ENTER}} 28 {{key:ALT}}` | $21.4492$ | $21.45$ | $7.13$ | $9248$ | Compute Density Altitude $\text{DA} = 6200 + 120(28 - 2.6) = 9{,}248\text{ ft}$ |
+| `6200 {{key:ENTER}} 28 {{key:DALT}}` | $21.4492$ | $21.45$ | $7.13$ | $9248$ | Compute Density Altitude $\text{DA} = 6200 + 118.8(28 - 2.7) \approx 9{,}204\text{ ft}$ |
 | `220 {{key:ENTER}} 145 {{key:×}}` | $7.1302$ | $7.13$ | $9248$ | **$31900$** | Compute cabin litter moment $M = 220\text{ lb} \times 145\text{ in} = 31{,}900\text{ lb}\cdot\text{in}$ |
 
 ### High-Altitude Emergency Diversion and Critical Point Determination on the Stack
@@ -908,12 +908,12 @@ The stack answers all four critical questions:
 
 Captain Evans banks the King Air smoothly into a $180^\circ$ left turn, puts the $28\text{-knot}$ wind at their tail, and radios air traffic control for priority medical handling.
 
-### Inverse Solves in the {{key:TSD}}, {{key:WND}}, and {{key:ALT}} Workspaces
+### Inverse Solves in the {{key:PRSM}}, {{key:WND}}, and {{key:TAS}} Workspaces
 
 To verify fuel endurance, baggage station limits, crosswind limits, and thermal departure ceilings using the **Bidirectional Equation Solver Workspaces**:
-- **Inverse Groundspeed Solve in {{key:TSD}} ({{key:TSD}}, `D = S × T`):** When remaining non-reserve fuel fixes maximum leg endurance time to $T = 0.90\text{ hr}$ ($54.0\text{ min}$) across the $D = 128.0\text{ NM}$ mountain pass leg, opening {{key:SOLVE}} {{key:TSD}} displays `D = S × T` with variable softkeys {{keycap:D}}, {{keycap:S}}, and {{keycap:T}}. Keying `128` {{keycap:D}} and `0.90` {{keycap:T}} and pressing {{key:SOLVE}} {{keycap:S}} solves backward for the minimum required groundspeed $S = 128.0 / 0.90 \approx \mathbf{142.2222\text{ kt}}$.
+- **Inverse Groundspeed Solve in {{key:PRSM}} ({{key:PRSM}}, `D = S × T`):** When remaining non-reserve fuel fixes maximum leg endurance time to $T = 0.90\text{ hr}$ ($54.0\text{ min}$) across the $D = 128.0\text{ NM}$ mountain pass leg, opening {{key:SOLVE}} {{key:PRSM}} displays `D = S × T` with variable softkeys {{keycap:D}}, {{keycap:S}}, and {{keycap:T}}. Keying `128` {{keycap:D}} and `0.90` {{keycap:T}} and pressing {{key:SOLVE}} {{keycap:S}} solves backward for the minimum required groundspeed $S = 128.0 / 0.90 \approx \mathbf{142.2222\text{ kt}}$.
 - **Inverse Cargo Weight Limit for Station Arms:** If the aft baggage bay at arm $A = 180.0\text{ in}$ is restricted to a maximum moment contribution of $M = 27{,}000\text{ lb}\cdot\text{in}$, solving $W = M / A$ on the stack via `27000 {{key:ENTER}} 180 {{key:÷}}` isolates the maximum allowable aft cargo weight $W = \mathbf{150.00\text{ lb}}$.
-- **Inverse Temperature Ceiling in {{key:ALT}}:** Opening {{key:SOLVE}} {{key:ALT}} binds softkeys {{keycap:D}}, {{keycap:P}}, and {{keycap:T}}, allowing the crew to store the maximum chart density altitude {{keycap:D}} and pressure altitude {{keycap:P}} and press {{key:SOLVE}} {{keycap:T}} for the maximum outside air temperature.
+- **Inverse Temperature Ceiling in {{key:TAS}}:** Opening {{key:SOLVE}} {{key:TAS}} binds softkeys {{keycap:D}}, {{keycap:P}}, and {{keycap:T}}, allowing the crew to store the maximum chart density altitude {{keycap:D}} and pressure altitude {{keycap:P}} and press {{key:SOLVE}} {{keycap:T}} for the maximum outside air temperature.
 
 Crabbed seven degrees into the crosswind and maintaining $145\text{ knots}$ airspeed, the turboprop cleared the basalt ridge with fifteen hundred feet to spare. Factoring the $9{,}248\text{-foot}$ density altitude into the approach profile, the captain executed a stabilized descent, touched down on the mountain runway centerline, and taxied to the clinic ramp with forty-eight gallons of reserve fuel intact.
 

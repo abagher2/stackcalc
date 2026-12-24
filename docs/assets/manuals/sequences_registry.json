@@ -14713,7 +14713,7 @@
     "description" : "SC-6 Clock Mode displaying 3:30 on the geared dial",
     "id" : "sc6_clock_330",
     "model" : "sc6",
-    "res" : "3",
+    "res" : "3.3",
     "screenshot" : "sc6_planetary_clock_mode.png",
     "seq" : "{{key:🕒}} `3.30` {{key:ENTER}}",
     "seqKeys" : "{{key:🕒}} {{key:3}} {{key:.}} {{key:3}} {{key:0}} {{key:ENTER}}"

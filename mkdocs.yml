@@ -73,6 +73,7 @@ nav:
           - SC-78 Culinary & Brewing: sc78/index.md
           - SC-80 Clinical & Pharmacy: sc80/index.md
           - SC-95 Finance & Statistics: sc95/index.md
+      - Firmware & UF2 Updates: firmware.md
       - App Store (Scientific Mode) ↗: https://apps.apple.com/app/id6801788040
       - App Store (Visual Learning Mode) ↗: https://apps.apple.com/us/app/stackcalc-calculator/id6801788040?ppid=adb09508-b8f0-4e64-9913-15c8eabb57a8
   - 2D Learning Lab:
@@ -98,7 +99,6 @@ exclude_docs: |
   api/**
   etsy-publishing-guide.md
   hardware.md
-  firmware.md
   ios_app.md
   tutorials.md
   press.md
@@ -127,7 +127,6 @@ not_in_nav: |
   api/**
   etsy-publishing-guide.md
   hardware.md
-  firmware.md
   ios_app.md
   tutorials.md
   press.md

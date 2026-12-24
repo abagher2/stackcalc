@@ -21,7 +21,7 @@ Every instrument in the StackCalc Domain Series provides IEEE 754 double-precisi
 | **Register $X$** | Active Display Line | Consumed as right operand; receives result $f(Y, X)$ | Remains in $X$ (lift disabled for next digit) |
 
 2. **Dual-Mode Domain Keys (Immediate RPN Stack Shortcuts + Bidirectional Equation Solver Workspaces):**
-   - **Immediate Stack Mode:** Pressing a domain key when arguments are staged in Registers $Z$, $Y$, and $X$ evaluates the forward physical transformation in a single keystroke while automatically injecting embedded physical constants ({{key:sc50:c}}, {{key:sc50:kB}}, {{key:sc60:R}}, {{key:sc60:h}}, {{key:sc35:g₀}}, {{key:sc14:ρw}}) and regulatory lookup tables (NEC Table 8 wire gauges, IUPAC atomic masses).
+   - **Immediate Stack Mode:** Pressing a domain key when arguments are staged in Registers $Z$, $Y$, and $X$ evaluates the forward physical transformation in a single keystroke while automatically injecting embedded physical constants ({{key:sc50:c}}, {{key:sc50:kB}}, {{key:sc60:R}}, {{key:sc60:h}}, {{key:sc35:g₀}}, {{key:sc14:PMP}}) and regulatory lookup tables (NEC Table 8 wire gauges, IUPAC atomic masses).
    - **Bidirectional Equation Solver Workspace ({{key:sc35:SOLVE}} / {{key:XEQ}} + Workspace Softkeys):** Opening a domain key's Equation Workspace renders the governing equation across Line 1 of the LCD and binds the top-row softkeys to its symbolic variables. Storing known values in any order and pressing {{key:sc35:SOLVE}} (or {{key:XEQ}}) followed by the target variable softkey solves the governing law **forward or backward for any unknown parameter** via exact algebraic isolation or Secant–Brent numerical root-finding.
    - **Zero-Value Parameter Binding & Shift-Softkey Unsetting:** Entering `0` into a variable softkey explicitly binds $0.0000$ to that parameter (indicated by `*` or `•`), enabling physical boundary conditions such as $FV = 0$ for fully paid loan amortizations or zero datum elevation. To unbind a variable (freeing it to be solved for as the unknown target), pressing Yellow Shift followed by the variable softkey ({{key:f}} `<SOFTKEY>`) unsets the parameter immediately across all Equation, TVM, and Polynomial workspaces.
 3. **Domain Modes, Native Input Parsers, and Live Reference Ledgers ({{key:sc35:▦}}):** Native domain entry modes ({{key:sc35:▸HMS}} via {{key:sc35:▸HR}}/{{key:sc35:▸HMS}}, {{key:sc14:f-i}} via {{key:sc14:f-i}}, {{key:sc16:HEX}}/{{key:sc16:DEC}}/{{key:sc16:OCT}}/{{key:sc16:BIN}} + {{key:sc16:WSZ}} + {{key:sc16:NEG}}, {{key:sc24:FPS}} + {{key:sc24:▸TC}}, chemical formula entry via {{key:sc60:Z}}) and the non-destructive Reference Table ({{key:sc35:▦}}) maintain live domain ledgers (`@COGO`, `@BK%`, `@PAT`/`@MAR`, and bivariate statistical accumulators).
@@ -32,10 +32,10 @@ Across the nine physical trades, identical mathematical structures recur under d
 
 | Mathematical Structure | Governing Law Form | Domain Instantiations Across Units I–IX |
 | :--- | :--- | :--- |
-| **First-Order Exponential Decay & Discounting** | $y(t) = y_0 \, e^{-\lambda t}$ | **Unit III (`SC-16`):** RC settling $v_C(t) = V_{\text{in}}(1 - e^{-t/\tau})$ ({{key:sc16:τ}}, {{key:sc16:PWM}}, {{key:sc16:BPS}}) • **Unit VI (`SC-60`):** Beer–Lambert transmittance $I/I_0 = 10^{-\varepsilon \ell c}$ ({{key:sc60:εbc}}, {{key:sc60:C₁V₁}}) & Arrhenius kinetics $k = A e^{-E_a/(RT)}$ ({{key:sc60:Eₐ}}, {{key:sc60:Kₑq}}, {{key:sc60:ΔG}}, {{key:sc60:E°}}) • **Unit VIII (`SC-80`):** One-compartment drug elimination $C(t) = C_0 e^{-k_e t}$ ({{key:sc80:PK}}, {{key:sc80:GFR}}, {{key:sc80:BSA}}, {{key:sc80:IBW}}, {{key:sc80:ABW}}, {{key:sc80:DRP}}, {{key:sc80:IV}}) • **Unit IX (`SC-95`):** Multi-period and continuous discounting ({{key:sc95:TVM}}, {{key:sc95:CF}}, {{key:sc95:BND}}, {{key:sc95:EAR}}, {{key:sc95:CAGR}}, {{key:sc95:pN}}, {{key:sc95:qN}}) |
-| **Logarithmic Ratio Compression** | $L = \kappa \log_{10}(X / X_{\text{ref}})$ | **Unit IV (`SC-24`):** Acoustic sound pressure level $\text{SPL} = 20\log_{10}(p/p_0)$ ({{key:sc24:SPL}}, {{key:sc24:dB}}, {{key:sc24:EV}}, {{key:sc24:DOF}}, {{key:sc24:FOV}}, {{key:sc24:+TC}}, {{key:sc24:-TC}}, {{key:sc24:FPS}}, {{key:sc24:▸TC}}) • **Unit V (`SC-50`):** RF power ({{key:sc50:dBm}}, {{key:sc50:▸dBm}}), Friis path loss ({{key:sc50:FSL}}, {{key:sc50:LNK}}, {{key:sc50:F₁}}), and noise cascade ({{key:sc50:NF}}, {{key:sc50:Pₙ}}, {{key:sc50:IP3}}, {{key:sc50:SFDR}}) • **Unit VI (`SC-60`):** Sørensen acidity $\text{pH} = -\log_{10}[\text{H}^+]$ ({{key:sc60:pH}}, {{key:sc60:pKₐ}}, {{key:sc60:BUF}}, {{key:sc60:EQV}}, {{key:sc60:MW}}, {{key:sc60:w/w}}, {{key:sc60:PVT}}) |
-| **Shannon Information & Quantization Capacity** | $C = B \log_2(1 + \text{SNR})$ | **Unit III (`SC-16`):** $N$-bit ADC dynamic range ({{key:sc16:ADC}}, {{key:sc16:DAC}}, {{key:sc16:CRC}}, {{key:sc16:NET}}, {{key:sc16:FLT}}, {{key:sc16:SWP}}, {{key:sc16:#B}}, {{key:sc16:CLZ}}, {{key:sc16:MSK}}, {{key:sc16:SB}}, {{key:sc16:CB}}, {{key:sc16:B?}}) • **Unit V (`SC-50`):** Shannon–Hartley channel capacity ({{key:sc50:C/B}}, {{key:sc50:Δf}}, {{key:sc50:RCS}}, {{key:sc50:f₀}}, {{key:sc50:λ/L}}) |
-| **Euclidean & Stoichiometric Decomposition** | $r = \sqrt{x^2 + y^2}$ | **Unit I (`SC-35`):** Survey inverse ({{key:sc35:INV}}, {{key:sc35:TRV}}, {{key:sc35:BRG}}, {{key:sc35:SLP}}, {{key:sc35:GR%}}, {{key:sc35:CUT}}, {{key:sc35:FLW}}) & wind triangle ({{key:sc35:WND}}, {{key:sc35:XWC}}, {{key:sc35:ALT}}, {{key:sc35:TSD}}) • **Unit II (`SC-14`):** Conduit & rafter geometry ({{key:sc14:OFS}}, {{key:sc14:MIT}}, {{key:sc14:FIT}}, {{key:sc14:BC}}, {{key:sc14:SFM}}, {{key:sc14:TAP}}), three-phase power ({{key:sc14:PF}}, {{key:sc14:AWG}}, {{key:sc14:FLA}}), and process hydraulics ({{key:sc14:Cᵥ}}, {{key:sc14:NPH}}, {{key:sc14:mA}}, {{key:sc14:RTD}}) • **Unit V (`SC-50`):** Complex impedance & VSWR ({{key:sc50:CMPLX}}, {{key:sc50:Z₀}}, {{key:sc50:Γ}}, {{key:sc50:SWR}}, {{keycap:RL}}, {{key:sc50:TLN}}) • **Unit VII (`SC-78`):** Culinary & zymurgy scaling ({{key:sc78:BK%}}, {{key:sc78:ΣW}}, {{key:sc78:DIV}}, {{key:sc78:Tw}}, {{key:sc78:MSH}}, {{key:sc78:▸SG}}, {{key:sc78:ABV}}, {{key:sc78:IBU}}, {{key:sc78:SRM}}, {{key:sc78:TDS}}, {{key:sc78:CST}}, {{key:sc78:PRC}}, {{key:sc78:Aw}}, {{key:sc78:MSO2}}) • **Unit IX (`SC-95`):** Unit economics & Six Sigma ({{key:sc95:MGN}}, {{key:sc95:BEP}}, {{key:sc95:EOQ}}, {{key:sc95:Cpk}}, {{key:sc95:SPC}}, {{key:sc95:CI}}, {{key:sc95:z₀}}, {{key:sc95:t₂}}, {{key:sc95:A/B}}, {{key:sc95:n*}}) |
+| **First-Order Exponential Decay & Discounting** | $y(t) = y_0 \, e^{-\lambda t}$ | **Unit III (`SC-16`):** RC settling $v_C(t) = V_{\text{in}}(1 - e^{-t/\tau})$ ({{key:sc16:MOD^}}, {{key:sc16:PWM}}, {{key:sc16:BPS}}) • **Unit VI (`SC-60`):** Beer–Lambert transmittance $I/I_0 = 10^{-\varepsilon \ell c}$ ({{key:sc60:εbc}}, {{key:sc60:C₁V₁}}) & Arrhenius kinetics $k = A e^{-E_a/(RT)}$ ({{key:sc60:Eₐ}}, {{key:sc60:Kₑq}}, {{key:sc60:ΔG}}, {{key:sc60:E°}}) • **Unit VIII (`SC-80`):** One-compartment drug elimination $C(t) = C_0 e^{-k_e t}$ ({{key:sc80:PK}}, {{key:sc80:CrCl}}, {{key:sc80:BSA}}, {{key:sc80:IBW}}, {{key:sc80:ABW}}, {{key:sc80:DRP}}, {{key:sc80:OSM}}) • **Unit IX (`SC-95`):** Multi-period and continuous discounting ({{key:sc95:TVM}}, {{key:sc95:CF}}, {{key:sc95:BND}}, {{key:sc95:EAR}}, {{key:sc95:CAGR}}, {{key:sc95:pN}}, {{key:sc95:qN}}) |
+| **Logarithmic Ratio Compression** | $L = \kappa \log_{10}(X / X_{\text{ref}})$ | **Unit IV (`SC-24`):** Acoustic sound pressure level $\text{SPL} = 20\log_{10}(p/p_0)$ ({{key:sc24:SPL}}, {{key:sc24:dB}}, {{key:sc24:EV}}, {{key:sc24:DOF}}, {{key:sc24:FOV}}, {{key:sc24:+TC}}, {{key:sc24:-TC}}, {{key:sc24:FPS}}, {{key:sc24:▸TC}}) • **Unit V (`SC-50`):** RF power ({{key:sc50:SKIN}}, {{key:sc50:▸dBm}}), Friis path loss ({{key:sc50:FSL}}, {{key:sc50:PTCH}}, {{key:sc50:F₁}}), and noise cascade ({{key:sc50:NF}}, {{key:sc50:MDS}}, {{key:sc50:IP3}}, {{key:sc50:IP3}}) • **Unit VI (`SC-60`):** Sørensen acidity $\text{pH} = -\log_{10}[\text{H}^+]$ ({{key:sc60:pH}}, {{key:sc60:BUF}}, {{key:sc60:C₁V₁}}, {{key:sc60:MW}}, {{key:sc60:w/w}}, {{key:sc60:PVT}}) |
+| **Shannon Information & Quantization Capacity** | $C = B \log_2(1 + \text{SNR})$ | **Unit III (`SC-16`):** $N$-bit ADC dynamic range ({{key:sc16:ADC}}, {{key:sc16:DAC}}, {{key:sc16:CRC}}, {{key:sc16:NET}}, {{key:sc16:FLT}}, {{key:sc16:SWP}}, {{key:sc16:#B}}, {{key:sc16:CLZ}}, {{key:sc16:MSK}}, {{key:sc16:SB}}, {{key:sc16:CB}}, {{key:sc16:B?}}) • **Unit V (`SC-50`):** Shannon–Hartley channel capacity ({{key:sc50:C/B}}, {{key:sc50:Δf}}, {{key:sc50:RDR}}, {{key:sc50:f₀}}, {{key:sc50:λ/L}}) |
+| **Euclidean & Stoichiometric Decomposition** | $r = \sqrt{x^2 + y^2}$ | **Unit I (`SC-35`):** Survey inverse ({{key:sc35:INV}}, {{key:sc35:TRV}}, {{key:sc35:BRG}}, {{key:sc35:SD▸}}, {{key:sc35:SAG}}, {{key:sc35:BEAM}}, {{key:sc35:MAN}}) & wind triangle ({{key:sc35:WND}}, {{key:sc35:WCA}}, {{key:sc35:TAS}}, {{key:sc35:PRSM}}) • **Unit II (`SC-14`):** Conduit & rafter geometry ({{key:sc14:OFS}}, {{key:sc14:MIT}}, {{key:sc14:HEAD}}, {{key:sc14:BC}}, {{key:sc14:SFM}}, {{key:sc14:TAP}}), three-phase power ({{key:sc14:PF}}, {{key:sc14:AWG}}, {{key:sc14:FLA}}), and process hydraulics ({{key:sc14:Cᵥ}}, {{key:sc14:NPH}}, {{key:sc14:DP%}}, {{key:sc14:RTD}}) • **Unit V (`SC-50`):** Complex impedance & VSWR ({{key:sc50:CMPLX}}, {{key:sc50:Z₀}}, {{key:sc50:Γ}}, {{key:sc50:SWR}}, {{keycap:RL}}, {{key:sc50:μSTR}}) • **Unit VII (`SC-78`):** Culinary & zymurgy scaling ({{key:sc78:BK%}}, {{key:sc78:ΣW}}, {{key:sc78:LEV}}, {{key:sc78:Tw}}, {{key:sc78:MSH}}, {{key:sc78:▸SG}}, {{key:sc78:ABV}}, {{key:sc78:IBU}}, {{key:sc78:SRM}}, {{key:sc78:EXT%}}, {{key:sc78:BHE}}, {{key:sc78:BHE}}, {{key:sc78:Aw}}, {{key:sc78:MSO2}}) • **Unit IX (`SC-95`):** Unit economics & Six Sigma ({{key:sc95:WELC}}, {{key:sc95:BEP}}, {{key:sc95:EOQ}}, {{key:sc95:Cpk}}, {{key:sc95:SPC}}, {{key:sc95:CI}}, {{key:sc95:z₀}}, {{key:sc95:t₂}}, {{key:sc95:A/B}}, {{key:sc95:n*}}) |
 
 ---
 
@@ -61,13 +61,13 @@ In this expression, $D$ is the whole-degree component, $M$ is the arcminute coun
 
 ### Eq. 1.2 — Ravine Slope Reduction
 
-When the total station on the north rim of the Pine Barrens ravine sights a prism across an inclined **slope distance** $S$ at a vertical slope angle $\nu$ (measured above $+$ or below $-$ the horizontal horizon), legal property boundaries and map projections depend on the flat **horizontal ground distance** $D_H$ and the **vertical elevation difference** $\Delta V$ (operational shorthand {{key:sc35:SLP}}). In this right triangle, the slant laser range forms the hypotenuse; multiplying by the cosine projects the slope down onto the flat horizon, while multiplying by the sine projects the vertical elevation climb:
+When the total station on the north rim of the Pine Barrens ravine sights a prism across an inclined **slope distance** $S$ at a vertical slope angle $\nu$ (measured above $+$ or below $-$ the horizontal horizon), legal property boundaries and map projections depend on the flat **horizontal ground distance** $D_H$ and the **vertical elevation difference** $\Delta V$ (operational shorthand {{key:sc35:SD▸}}). In this right triangle, the slant laser range forms the hypotenuse; multiplying by the cosine projects the slope down onto the flat horizon, while multiplying by the sine projects the vertical elevation climb:
 
 $$D_H = S \cos(\nu)$$
 
 In this reduction, $S$ is the slant range in Register $Y$, $\nu$ is the vertical inclination angle in Register $X$, $D_H$ is the reduced horizontal distance placed into Register $X$, and $\Delta V$ is the vertical elevation difference placed into Register $Y$. Sighting across the cedar ravine over a slope distance of $S = 412.68\text{ ft}$ at a vertical angle of $\nu = 6^\circ 15' 00''$ (`6.15` in `DDD.MMSS`, or $6.25^\circ$ via {{key:sc35:▸DEG}}) projects a horizontal ground distance of $D_H = \mathbf{410.10\text{ ft}}$ in Register $X$ and a vertical elevation difference of $\Delta V = \mathbf{44.92\text{ ft}}$ in Register $Y$. Across regional surveys, field crews further scale horizontal ground distance to state-plane grid coordinates using the combined factor $k_{\text{comb}} = k_{\text{grid}} \times k_{\text{elev}}$, where elevation factor $k_{\text{elev}} = R_E / (R_E + H + N)$ accounts for mean Earth radius $R_E$, orthometric station elevation $H$, and geoid undulation $N$, linking GPS ellipsoidal heights ($h$) to gravity-based drainage elevation ($H = h - N$).
 
-* **Calculator Interface:** Primary Key: {{key:sc35:SLP}} • Expression / Workspace: `Stack: S in Y, ν in X` • Softkeys: {{keycap:SLP}}
+* **Calculator Interface:** Primary Key: {{key:sc35:SD▸}} • Expression / Workspace: `Stack: S in Y, ν in X` • Softkeys: {{keycap:SLP}}
 
 
 ---
@@ -100,26 +100,26 @@ Whereas geodetic computations use $0^\circ\text{--}360^\circ$ clockwise azimuths
 
 ### Eq. 1.5 — Bowditch Compass Rule Closure
 
-In an exact closed polygon of $n$ sides, the vector sum of all North latitudes $\Sigma_{\Delta N} = \sum_{i=1}^n \Delta N_i$ and the vector sum of all East departures $\Sigma_{\Delta E} = \sum_{i=1}^n \Delta E_i$ both equal zero. Because field measurements contain small random optical and atmospheric errors, the accumulated traverse returns to a coordinate slightly displaced from the POB. The hypotenuse of that residual gap is the **Linear Error of Closure** $E_c$ ({{key:sc35:CLS}}), and dividing total perimeter $P = \sum_{i=1}^n D_i$ by $E_c$ defines the **Relative Precision Ratio**. Once closure meets statutory standards, Nathaniel Bowditch's 1807 **Compass Rule** distributes the misclosure across each leg in proportion to its length fraction:
+In an exact closed polygon of $n$ sides, the vector sum of all North latitudes $\Sigma_{\Delta N} = \sum_{i=1}^n \Delta N_i$ and the vector sum of all East departures $\Sigma_{\Delta E} = \sum_{i=1}^n \Delta E_i$ both equal zero. Because field measurements contain small random optical and atmospheric errors, the accumulated traverse returns to a coordinate slightly displaced from the POB. The hypotenuse of that residual gap is the **Linear Error of Closure** $E_c$ ({{key:sc35:BOWD}}), and dividing total perimeter $P = \sum_{i=1}^n D_i$ by $E_c$ defines the **Relative Precision Ratio**. Once closure meets statutory standards, Nathaniel Bowditch's 1807 **Compass Rule** distributes the misclosure across each leg in proportion to its length fraction:
 
 $$E_c = \sqrt{\left(\Sigma_{\Delta N}\right)^2 + \left(\Sigma_{\Delta E}\right)^2}$$
 
-For a four-leg rectangular boundary loop of total perimeter $P = 3{,}200.00\text{ ft}$ whose field measurements return with net latitude misclosure $\Sigma_{\Delta N} = -0.12\text{ ft}$ and net departure misclosure $\Sigma_{\Delta E} = +0.16\text{ ft}$, the linear error of closure is $E_c = \sqrt{(-0.12)^2 + 0.16^2} = \mathbf{0.20\text{ ft}}$ ({{key:sc35:CLS}}), yielding a relative precision ratio of $1 : (3200 / 0.20) = \mathbf{1 : 16{,}000}$.
+For a four-leg rectangular boundary loop of total perimeter $P = 3{,}200.00\text{ ft}$ whose field measurements return with net latitude misclosure $\Sigma_{\Delta N} = -0.12\text{ ft}$ and net departure misclosure $\Sigma_{\Delta E} = +0.16\text{ ft}$, the linear error of closure is $E_c = \sqrt{(-0.12)^2 + 0.16^2} = \mathbf{0.20\text{ ft}}$ ({{key:sc35:BOWD}}), yielding a relative precision ratio of $1 : (3200 / 0.20) = \mathbf{1 : 16{,}000}$.
 
-* **Calculator Interface:** Primary Key: {{key:sc35:CLS}} • Expression / Workspace: `Traverse ledger closure in {{key:sc35:▦}}` • Softkeys: {{keycap:CLS}} {{keycap:PT+}}
+* **Calculator Interface:** Primary Key: {{key:sc35:BOWD}} • Expression / Workspace: `Traverse ledger closure in {{key:sc35:▦}}` • Softkeys: {{keycap:CLS}} {{keycap:PT+}}
 
 
 ---
 
 ### Eq. 1.6 — Gauss Shoelace Parcel Area
 
-The additive coordinate corrections for each leg $i$ are $\delta N_i = -\Sigma_{\Delta N}(D_i / P)$ and $\delta E_i = -\Sigma_{\Delta E}(D_i / P)$. From the sequential vertex coordinates $(N_1, E_1), (N_2, E_2), \dots, (N_n, E_n)$ of a closed simple polygon (with $(N_{n+1}, E_{n+1}) = (N_1, E_1)$), **Gauss's Shoelace Formula** crosses adjacent coordinates around the perimeter to evaluate the enclosed planar area $A$ (displayed live alongside {{key:sc35:CLS}} inside the `@COGO` reference table {{key:sc35:▦}} via softkey {{keycap:AREA}}), which converts to statutory acreage ($43{,}560\text{ ft}^2/\text{acre}$) and metric hectares ($10{,}000\text{ m}^2/\text{ha}$):
+The additive coordinate corrections for each leg $i$ are $\delta N_i = -\Sigma_{\Delta N}(D_i / P)$ and $\delta E_i = -\Sigma_{\Delta E}(D_i / P)$. From the sequential vertex coordinates $(N_1, E_1), (N_2, E_2), \dots, (N_n, E_n)$ of a closed simple polygon (with $(N_{n+1}, E_{n+1}) = (N_1, E_1)$), **Gauss's Shoelace Formula** crosses adjacent coordinates around the perimeter to evaluate the enclosed planar area $A$ (displayed live alongside {{key:sc35:BOWD}} inside the `@COGO` reference table {{key:sc35:▦}} via softkey {{keycap:AREA}}), which converts to statutory acreage ($43{,}560\text{ ft}^2/\text{acre}$) and metric hectares ($10{,}000\text{ m}^2/\text{ha}$):
 
 $$A = \frac{1}{2} \left\lvert \sum_{i=1}^{n} \left( E_i N_{i+1} - E_{i+1} N_i \right) \right\rvert$$
 
-For a four-leg rectangular boundary loop of total perimeter $P = 3{,}200.00\text{ ft}$ (spanning $600.00\text{ ft}$ North-South by $1{,}000.00\text{ ft}$ East-West) whose field measurements return with net latitude misclosure $\Sigma_{\Delta N} = -0.12\text{ ft}$ and net departure misclosure $\Sigma_{\Delta E} = +0.16\text{ ft}$, the linear error of closure is $E_c = \sqrt{(-0.12)^2 + 0.16^2} = \mathbf{0.20\text{ ft}}$ ({{key:sc35:CLS}}), yielding a relative precision ratio of $1 : (3200 / 0.20) = \mathbf{1 : 16{,}000}$, and Gauss's shoelace sum across the adjusted corners in {{key:sc35:▦}} gives an enclosed area of $A = \mathbf{600{,}000\text{ ft}^2}$, or $600{,}000 / 43{,}560 \approx \mathbf{13.7741\text{ acres}}$ ($5.5742\text{ ha}$).
+For a four-leg rectangular boundary loop of total perimeter $P = 3{,}200.00\text{ ft}$ (spanning $600.00\text{ ft}$ North-South by $1{,}000.00\text{ ft}$ East-West) whose field measurements return with net latitude misclosure $\Sigma_{\Delta N} = -0.12\text{ ft}$ and net departure misclosure $\Sigma_{\Delta E} = +0.16\text{ ft}$, the linear error of closure is $E_c = \sqrt{(-0.12)^2 + 0.16^2} = \mathbf{0.20\text{ ft}}$ ({{key:sc35:BOWD}}), yielding a relative precision ratio of $1 : (3200 / 0.20) = \mathbf{1 : 16{,}000}$, and Gauss's shoelace sum across the adjusted corners in {{key:sc35:▦}} gives an enclosed area of $A = \mathbf{600{,}000\text{ ft}^2}$, or $600{,}000 / 43{,}560 \approx \mathbf{13.7741\text{ acres}}$ ($5.5742\text{ ha}$).
 
-* **Calculator Interface:** Primary Key: {{key:sc35:CLS}} / {{key:sc35:▦}} • Expression / Workspace: `Gauss Shoelace area in {{key:sc35:▦}}` • Softkeys: {{keycap:AREA}} {{keycap:CLOS}}
+* **Calculator Interface:** Primary Key: {{key:sc35:BOWD}} / {{key:sc35:▦}} • Expression / Workspace: `Gauss Shoelace area in {{key:sc35:▦}}` • Softkeys: {{keycap:AREA}} {{keycap:CLOS}}
 
 
 ---
@@ -169,13 +169,13 @@ For a vertical crest curve starting at elevation $\text{PVC} = 425.00\text{ ft}$
 
 ### Eq. 2.3 — Average End-Area Cut Volume
 
-To determine the volume of earth and rock that must be blasted out of the granite hillside, highway engineers approximate the cut as a series of trapezoidal prisms. The average end-area method ({{key:sc35:CUT}}) averages the cross-sectional cut areas $A_1$ and $A_2$ (in square feet) at the beginning and end of each station, multiplying by the interval length $L_{\text{cut}}$ and dividing by $27\text{ ft}^3/\text{yd}^3$ to yield bank volume in cubic yards:
+To determine the volume of earth and rock that must be blasted out of the granite hillside, highway engineers approximate the cut as a series of trapezoidal prisms. The average end-area method ({{key:sc35:BEAM}}) averages the cross-sectional cut areas $A_1$ and $A_2$ (in square feet) at the beginning and end of each station, multiplying by the interval length $L_{\text{cut}}$ and dividing by $27\text{ ft}^3/\text{yd}^3$ to yield bank volume in cubic yards:
 
 $$V_{\text{cut}} = \frac{A_1 + A_2}{2} \cdot \frac{L_{\text{cut}}}{27}$$
 
-For a vertical crest curve starting at elevation $\text{PVC} = 425.00\text{ ft}$ with entry grade $g_1 = +2.50\%$, exit grade $g_2 = -1.75\%$, and curve length $L = 8\text{ stations}$ ($800\text{ ft}$), the midpoint elevation at $x = L / 2 = 4\text{ stations}$ is $\text{Elev}(4) = 425.00 + 2.5(4) + \frac{-1.75 - 2.5}{2(8)}(4)^2 = 425.00 + 10.00 - 4.25 = \mathbf{430.75\text{ ft}}$ (and at the end of the curve $x = 8\text{ stations}$, $\text{PVT} = 425.00 + 2.5(8) - 17.00 = \mathbf{428.00\text{ ft}}$). Across a $L_{\text{cut}} = 150.0\text{ ft}$ granite bench cut between end areas $A_1 = 320.0\text{ ft}^2$ and $A_2 = 400.0\text{ ft}^2$, {{key:sc35:CUT}} evaluates $V_{\text{cut}} = \frac{320 + 400}{2} \times \frac{150}{27} = \mathbf{2{,}000.00\text{ yd}^3}$.
+For a vertical crest curve starting at elevation $\text{PVC} = 425.00\text{ ft}$ with entry grade $g_1 = +2.50\%$, exit grade $g_2 = -1.75\%$, and curve length $L = 8\text{ stations}$ ($800\text{ ft}$), the midpoint elevation at $x = L / 2 = 4\text{ stations}$ is $\text{Elev}(4) = 425.00 + 2.5(4) + \frac{-1.75 - 2.5}{2(8)}(4)^2 = 425.00 + 10.00 - 4.25 = \mathbf{430.75\text{ ft}}$ (and at the end of the curve $x = 8\text{ stations}$, $\text{PVT} = 425.00 + 2.5(8) - 17.00 = \mathbf{428.00\text{ ft}}$). Across a $L_{\text{cut}} = 150.0\text{ ft}$ granite bench cut between end areas $A_1 = 320.0\text{ ft}^2$ and $A_2 = 400.0\text{ ft}^2$, {{key:sc35:BEAM}} evaluates $V_{\text{cut}} = \frac{320 + 400}{2} \times \frac{150}{27} = \mathbf{2{,}000.00\text{ yd}^3}$.
 
-* **Calculator Interface:** Primary Key: {{key:sc35:CUT}} • Expression / Workspace: `Prism earthwork volume` • Softkeys: {{keycap:CUT}} {{keycap:STA}}
+* **Calculator Interface:** Primary Key: {{key:sc35:BEAM}} • Expression / Workspace: `Prism earthwork volume` • Softkeys: {{keycap:CUT}} {{keycap:STA}}
 
 
 ---
@@ -186,7 +186,7 @@ To carry a vertical elevation from a Benchmark (BM) of known elevation $H = E_{\
 
 $$\text{HI} = H + B$$
 
-In this differential leveling chain, $H$ is the starting benchmark elevation above mean sea level, $\text{HI}$ is the elevation of the telescope's horizontal line of sight, and $B - F$ is the net vertical rise ($+$) or fall ($-$) between the two rod positions. Setting up above canyon-floor benchmark BM-1 ($H = 4{,}812.40\text{ ft}$) and reading a backsight of $B = 6.85\text{ ft}$ establishes the optical plane at $\text{HI} = 4812.40 + 6.85 = \mathbf{4{,}819.25\text{ ft}}$. Sighting forward to the curve entry stake at PC (Station `124+50.00` via {{key:sc35:STA}}) with a center-wire foresight of $F = 5.42\text{ ft}$ determines the PC pavement elevation as $E = 4819.25 - 5.42 = \mathbf{4{,}813.83\text{ ft}}$.
+In this differential leveling chain, $H$ is the starting benchmark elevation above mean sea level, $\text{HI}$ is the elevation of the telescope's horizontal line of sight, and $B - F$ is the net vertical rise ($+$) or fall ($-$) between the two rod positions. Setting up above canyon-floor benchmark BM-1 ($H = 4{,}812.40\text{ ft}$) and reading a backsight of $B = 6.85\text{ ft}$ establishes the optical plane at $\text{HI} = 4812.40 + 6.85 = \mathbf{4{,}819.25\text{ ft}}$. Sighting forward to the curve entry stake at PC (Station `124+50.00` via {{key:sc35:SPIR}}) with a center-wire foresight of $F = 5.42\text{ ft}$ determines the PC pavement elevation as $E = 4819.25 - 5.42 = \mathbf{4{,}813.83\text{ ft}}$.
 
 * **Calculator Interface:** Primary Key: {{key:sc35:LVL}} • Expression / Workspace: `LVL: E = H + B - F` • Softkeys: {{keycap:E}} {{keycap:H}} {{keycap:B}} {{keycap:F}}
 
@@ -229,7 +229,7 @@ $$\text{WCA} = \arcsin\!\left(\frac{V_{\text{xw}}}{V_{\text{TAS}}}\right)$$
 
 Crabbing into the wind at $V_{\text{TAS}} = 145\text{ kt}$ with $V_{\text{xw}} = 18.00\text{ kt}$ requires $\text{WCA} = \arcsin(18.00 / 145) \approx \mathbf{7.13^\circ}$ ({{key:sc35:ASIN}}), pinning the aircraft's track to the runway centerline.
 
-* **Calculator Interface:** Primary Key: {{key:sc35:XWC}} • Expression / Workspace: `WCA = arcsin(V_xw / V_TAS)` • Softkeys: {{keycap:XWC}} {{keycap:ASIN}}
+* **Calculator Interface:** Primary Key: {{key:sc35:WCA}} • Expression / Workspace: `WCA = arcsin(V_xw / V_TAS)` • Softkeys: {{keycap:XWC}} {{keycap:ASIN}}
 
 
 ---
@@ -242,20 +242,20 @@ $$\text{GS} = V_{\text{TAS}} \cos(\text{WCA}) - V_{\text{hw}}$$
 
 With a $V_w = 28\text{ kt}$ wind blowing at $\theta = 40^\circ$ off the course (`28` {{key:sc35:ENTER}} `40` {{key:sc35:WND}}), the instrument places the headwind component $V_{\text{hw}} = 28\cos(40^\circ) = \mathbf{21.45\text{ kt}}$ into Register $Y$ and the crosswind component $V_{\text{xw}} = 28\sin(40^\circ) = \mathbf{18.00\text{ kt}}$ into Register $X$. Crabbing into the wind at $V_{\text{TAS}} = 145\text{ kt}$ by $\text{WCA} = \arcsin(18.00 / 145) \approx \mathbf{7.13^\circ}$ ({{key:sc35:ASIN}}) holds the desired track over the ridge at a net ground speed of $\text{GS} = 145\cos(7.13^\circ) - 21.45 \approx 143.88 - 21.45 = \mathbf{122.43\text{ kt}}$.
 
-* **Calculator Interface:** Primary Key: {{key:sc35:TSD}} • Expression / Workspace: `TSD: D = S × T` • Softkeys: {{keycap:D}} {{keycap:S}} {{keycap:T}}
+* **Calculator Interface:** Primary Key: {{key:sc35:PRSM}} • Expression / Workspace: `TSD: D = S × T` • Softkeys: {{keycap:D}} {{keycap:S}} {{keycap:T}}
 
 
 ---
 
 ### Eq. 3.4 — Barometric Density Altitude
 
-By the ideal gas law ($\rho = P / (R_{\text{specific}} T)$), heating an air parcel at constant pressure causes it to expand and become less dense. Each $1^\circ\text{C}$ of warming above the standard altitude temperature $T_{\text{ISA}}(P) = 15 - 0.002 P$ thins the air by the equivalent of $+120\text{ ft}$ of altitude gain, defining the **Density Altitude** ({{key:sc35:ALT}}) from Pressure Altitude $P$ (in feet) in Register $Y$ and Outside Air Temperature $T$ (in $^\circ\text{C}$) in Register $X$:
+By the ideal gas law ($\rho = P / (R_{\text{specific}} T)$), heating an air parcel at constant pressure causes it to expand and become less dense. Each $1^\circ\text{C}$ of warming above the standard altitude temperature $T_{\text{ISA}}(P) = 15 - 0.002 P$ thins the air by the equivalent of $+120\text{ ft}$ of altitude gain, defining the **Density Altitude** ({{key:sc35:TAS}}) from Pressure Altitude $P$ (in feet) in Register $Y$ and Outside Air Temperature $T$ (in $^\circ\text{C}$) in Register $X$:
 
 $$\text{DA} = P + 120 \times \left(T - T_{\text{ISA}}(P)\right)$$
 
-At the high-desert strip where Pressure Altitude is $P = 6{,}200\text{ ft}$ ($T_{\text{ISA}} = 2.6^\circ\text{C}$) and the afternoon Outside Air Temperature is $T = 28^\circ\text{C}$, the $+25.4^\circ\text{C}$ thermal deviation above standard temperature adds $120 \times 25.4 = +3{,}048\text{ ft}$, raising the true Density Altitude via `6200` {{key:sc35:ENTER}} `28` {{key:sc35:ALT}} to $\text{DA} = 6200 + 3048 = \mathbf{9{,}248\text{ ft}}$ and warning the crew to use high-altitude landing flare speeds and full reverse thrust.
+At the high-desert strip where Pressure Altitude is $P = 6{,}200\text{ ft}$ ($T_{\text{ISA}} = 2.6^\circ\text{C}$) and the afternoon Outside Air Temperature is $T = 28^\circ\text{C}$, the $+25.4^\circ\text{C}$ thermal deviation above standard temperature adds $120 \times 25.4 = +3{,}048\text{ ft}$, raising the true Density Altitude via `6200` {{key:sc35:ENTER}} `28` {{key:sc35:TAS}} to $\text{DA} = 6200 + 3048 = \mathbf{9{,}248\text{ ft}}$ and warning the crew to use high-altitude landing flare speeds and full reverse thrust.
 
-* **Calculator Interface:** Primary Key: {{key:sc35:ALT}} • Expression / Workspace: `ALT: D = P + 120 × (T - 15)` • Softkeys: {{keycap:D}} {{keycap:P}} {{keycap:T}}
+* **Calculator Interface:** Primary Key: {{key:sc35:TAS}} • Expression / Workspace: `ALT: D = P + 120 × (T - 15)` • Softkeys: {{keycap:D}} {{keycap:P}} {{keycap:T}}
 
 
 ---
@@ -332,7 +332,7 @@ In this power triangle, $S$ is the hypotenuse that sizes transformers, switchgea
 
 ### Eq. 4.6 — Three-Phase Motor Full-Load Current
 
-This geometric ratio $\sqrt{3} \approx 1.73205$ produces the two standard commercial voltage systems in North America: multiplying $V_{LN} = 120\text{ V}$ by $\sqrt{3}$ gives $207.85\text{ V}$ ($208\text{Y}/120\text{ V}$), and multiplying $V_{LN} = 277\text{ V}$ by $\sqrt{3}$ gives $479.78\text{ V}$ ($480\text{Y}/277\text{ V}$). Because each of the three phases delivers apparent power $V_{LN} I_L = (V_{LL}/\sqrt{3})I_L$, total three-phase apparent power across all three phases is $3(V_{LL}/\sqrt{3})I_L = \sqrt{3}\,V_{LL}I_L$. Expressing three-phase apparent power $S_{\text{kVA}}$ in kilovolt-amperes ({{key:sc14:kVA}}) to solve for per-phase line current $I_L$, or converting rated mechanical output horsepower $\text{HP}$ ($1\text{ HP} = 746\text{ W}$) and fractional efficiency $\eta \in (0, 1]$ into three-phase motor **Full-Load Amps** $I_{\text{FLA}}$ ({{key:sc14:FLA}}), gives:
+This geometric ratio $\sqrt{3} \approx 1.73205$ produces the two standard commercial voltage systems in North America: multiplying $V_{LN} = 120\text{ V}$ by $\sqrt{3}$ gives $207.85\text{ V}$ ($208\text{Y}/120\text{ V}$), and multiplying $V_{LN} = 277\text{ V}$ by $\sqrt{3}$ gives $479.78\text{ V}$ ($480\text{Y}/277\text{ V}$). Because each of the three phases delivers apparent power $V_{LN} I_L = (V_{LL}/\sqrt{3})I_L$, total three-phase apparent power across all three phases is $3(V_{LL}/\sqrt{3})I_L = \sqrt{3}\,V_{LL}I_L$. Expressing three-phase apparent power $S_{\text{kVA}}$ in kilovolt-amperes ({{key:sc14:SLIP}}) to solve for per-phase line current $I_L$, or converting rated mechanical output horsepower $\text{HP}$ ($1\text{ HP} = 746\text{ W}$) and fractional efficiency $\eta \in (0, 1]$ into three-phase motor **Full-Load Amps** $I_{\text{FLA}}$ ({{key:sc14:FLA}}), gives:
 
 $$I_{\text{FLA}} = \frac{\text{HP} \times 746}{\sqrt{3} \cdot V_{LL} \cdot \eta}$$
 
@@ -358,13 +358,13 @@ In these expressions, $O$ is the perpendicular offset depth in inches, $\theta$ 
 
 ### Eq. 5.2 — Compound Rolling Offset Travel
 
-When a conduit run must simultaneously shift vertically by a **Rise** $R_{\text{vert}}$ and horizontally by a lateral **Roll** $R_{\text{horiz}}$ to enter a misaligned cabinet, the two perpendicular displacements form a right triangle in the cross-sectional plane perpendicular to the conduit axis. By the Pythagorean theorem, rotating the conduit bender in that plane aligns the shoe with the **True Offset Depth** $O_{\text{true}}$ ({{key:sc14:FIT}} or {{key:sc14:MIT}}), which then scales by $\csc\theta$ via {{key:sc14:OFS}} to yield the rolling travel distance $T_{\text{roll}}$:
+When a conduit run must simultaneously shift vertically by a **Rise** $R_{\text{vert}}$ and horizontally by a lateral **Roll** $R_{\text{horiz}}$ to enter a misaligned cabinet, the two perpendicular displacements form a right triangle in the cross-sectional plane perpendicular to the conduit axis. By the Pythagorean theorem, rotating the conduit bender in that plane aligns the shoe with the **True Offset Depth** $O_{\text{true}}$ ({{key:sc14:HEAD}} or {{key:sc14:MIT}}), which then scales by $\csc\theta$ via {{key:sc14:OFS}} to yield the rolling travel distance $T_{\text{roll}}$:
 
 $$O_{\text{true}} = \sqrt{R_{\text{vert}}^2 + R_{\text{horiz}}^2}$$
 
-Here $R_{\text{vert}}$ and $R_{\text{horiz}}$ are the orthogonal vertical and horizontal shifts in inches, $O_{\text{true}}$ is the diagonal offset depth in the rotated bending plane evaluated via {{key:sc14:FIT}} or {{key:sc14:MIT}}, and $T_{\text{roll}}$ is the center-to-center distance between bend marks along the conduit evaluated via {{key:sc14:OFS}}. Where the boiler-room rack rises $R_{\text{vert}} = 6.0\text{ in.}$ and rolls laterally $R_{\text{horiz}} = 8.0\text{ in.}$ into the MCC knockouts, keying `6` {{key:sc14:ENTER}} `8` {{key:sc14:FIT}} returns the true diagonal offset $O_{\text{true}} = \sqrt{6.0^2 + 8.0^2} = \mathbf{10.00\text{ in.}}$, and keying `30` {{key:sc14:OFS}} bends that compound offset at $\theta = 30^\circ$ with a travel distance of $T_{\text{roll}} = 10.00 / \sin(30^\circ) = \mathbf{20.00\text{ in.}}$ between marks.
+Here $R_{\text{vert}}$ and $R_{\text{horiz}}$ are the orthogonal vertical and horizontal shifts in inches, $O_{\text{true}}$ is the diagonal offset depth in the rotated bending plane evaluated via {{key:sc14:HEAD}} or {{key:sc14:MIT}}, and $T_{\text{roll}}$ is the center-to-center distance between bend marks along the conduit evaluated via {{key:sc14:OFS}}. Where the boiler-room rack rises $R_{\text{vert}} = 6.0\text{ in.}$ and rolls laterally $R_{\text{horiz}} = 8.0\text{ in.}$ into the MCC knockouts, keying `6` {{key:sc14:ENTER}} `8` {{key:sc14:HEAD}} returns the true diagonal offset $O_{\text{true}} = \sqrt{6.0^2 + 8.0^2} = \mathbf{10.00\text{ in.}}$, and keying `30` {{key:sc14:OFS}} bends that compound offset at $\theta = 30^\circ$ with a travel distance of $T_{\text{roll}} = 10.00 / \sin(30^\circ) = \mathbf{20.00\text{ in.}}$ between marks.
 
-* **Calculator Interface:** Primary Key: {{key:sc14:FIT}} • Expression / Workspace: `FIT: Rolling compound offset` • Softkeys: {{keycap:FIT}} {{keycap:MIT}}
+* **Calculator Interface:** Primary Key: {{key:sc14:HEAD}} • Expression / Workspace: `FIT: Rolling compound offset` • Softkeys: {{keycap:FIT}} {{keycap:MIT}}
 
 
 ---
@@ -397,7 +397,7 @@ Here $A_{\text{conduit}}$ is the total internal cross-sectional area of the race
 
 ### Eq. 6.1 — Spindle Rotational Speed and Table Feed Rate
 
-When a lathe turns a cylindrical bar of diameter $D$ (in inches) or a milling machine spins an end-mill of diameter $D$ at spindle rotational speed $N$ (in Revolutions Per Minute, $\text{RPM}$), each revolution carries a cutting tooth around the outer circumference $\pi D\text{ inches} = \frac{\pi D}{12}\text{ feet}$. Multiplying by $N\text{ rev/min}$ defines the tangential cutting velocity in **Surface Feet per Minute** ({{key:sc14:SFM}}), and inverting that relation determines the required **Spindle Speed** $N$ ({{key:sc14:SFM}} / {{key:sc14:RPM}}), the linear table **Feed Rate** $F_m$ (in $\text{in/min}$) for a cutter with $Z$ flutes and chip load $f_t$ (in $\text{in/tooth}$), and the $75\%$-thread **Tap Drill Diameter** $D_{\text{tap}}$ ({{key:sc14:TAP}}) for a screw of major diameter $D_{\text{major}}$ and pitch $P_{\text{tpi}}$ (threads per inch, or metric/decimal pitch $p$ when $X \le 3$):
+When a lathe turns a cylindrical bar of diameter $D$ (in inches) or a milling machine spins an end-mill of diameter $D$ at spindle rotational speed $N$ (in Revolutions Per Minute, $\text{RPM}$), each revolution carries a cutting tooth around the outer circumference $\pi D\text{ inches} = \frac{\pi D}{12}\text{ feet}$. Multiplying by $N\text{ rev/min}$ defines the tangential cutting velocity in **Surface Feet per Minute** ({{key:sc14:SFM}}), and inverting that relation determines the required **Spindle Speed** $N$ ({{key:sc14:SFM}} / {{key:sc14:BELT}}), the linear table **Feed Rate** $F_m$ (in $\text{in/min}$) for a cutter with $Z$ flutes and chip load $f_t$ (in $\text{in/tooth}$), and the $75\%$-thread **Tap Drill Diameter** $D_{\text{tap}}$ ({{key:sc14:TAP}}) for a screw of major diameter $D_{\text{major}}$ and pitch $P_{\text{tpi}}$ (threads per inch, or metric/decimal pitch $p$ when $X \le 3$):
 
 $$N = \frac{12 \cdot \text{SFM}}{\pi \cdot D} \approx \frac{3.8197 \cdot \text{SFM}}{D}$$
 
@@ -423,7 +423,7 @@ Cartesian hole coordinates follow as $X_k = \frac{D_{\text{bolt}}}{2}\cos(\theta
 
 ### Eq. 6.3 — Control Valve Volumetric Flow and Pump Power
 
-In the cooling header supplying the machining center, incompressible fluid of cross-sectional pipe area $A$ moving at velocity $V$ obeys the **Pipe Flow Continuity Law** $Q = A \times V$ (evaluated on the stack via $A \times V$). Downstream, a control valve of **Flow Coefficient** $C_v$ ({{key:sc14:Cᵥ}}) passes $Q\text{ GPM}$ ({{key:sc14:▸GPM}}) of fluid of specific gravity $G = \rho / \rho_w$ ({{key:sc14:ρw}}) across pressure drop $\Delta P$ (in $\text{psi}$, {{key:sc14:▸PSI}}), lifting $Q\text{ GPM}$ against $H\text{ feet}$ of total dynamic head requires hydraulic **Pump Power** $P_{\text{BHP}} = (Q \times H) / 3960$ (where $33{,}000\text{ ft}\cdot\text{lb/min} \div 8.333\text{ lb/gal} = 3{,}960$), and preventing cavitation at the pump impeller eye requires maintaining **Available Net Positive Suction Head** $\text{NPSH}_a$ ({{key:sc14:NPH}}) above the pump's required threshold:
+In the cooling header supplying the machining center, incompressible fluid of cross-sectional pipe area $A$ moving at velocity $V$ obeys the **Pipe Flow Continuity Law** $Q = A \times V$ (evaluated on the stack via $A \times V$). Downstream, a control valve of **Flow Coefficient** $C_v$ ({{key:sc14:Cᵥ}}) passes $Q\text{ GPM}$ ({{key:sc14:▸GPM}}) of fluid of specific gravity $G = \rho / \rho_w$ ({{key:sc14:PMP}}) across pressure drop $\Delta P$ (in $\text{psi}$, {{key:sc14:▸PSI}}), lifting $Q\text{ GPM}$ against $H\text{ feet}$ of total dynamic head requires hydraulic **Pump Power** $P_{\text{BHP}} = (Q \times H) / 3960$ (where $33{,}000\text{ ft}\cdot\text{lb/min} \div 8.333\text{ lb/gal} = 3{,}960$), and preventing cavitation at the pump impeller eye requires maintaining **Available Net Positive Suction Head** $\text{NPSH}_a$ ({{key:sc14:NPH}}) above the pump's required threshold:
 
 $$Q = C_v \sqrt{\frac{\Delta P}{G}}$$
 
@@ -436,13 +436,13 @@ Continuity dictates $Q = A \cdot V$, while suction margin follows as $\text{NPSH
 
 ### Eq. 6.4 — Four-to-Twenty Milliampere Current Scaling
 
-Across the $16.0\text{ mA}$ active span between $4.0\text{ mA}$ ($0\%$) and $20.0\text{ mA}$ ($100\%$), loop current $I_{\text{mA}}$ scales linearly with process percentage $\text{Pct} \in [0, 100]$ via {{key:sc14:mA}}, while an industrial **$\text{Pt100}$ Resistance Temperature Detector** ({{key:sc14:RTD}})—standardized to ice-point resistance $R_0 = 100.0\ \Omega$ at $0^\circ\text{C}$ with IEC 60751 platinum temperature coefficient $\alpha = 0.00385\ \Omega/(\Omega\cdot^\circ\text{C})$—follows the linear Callendar–Van Dusen relation at temperature $T$ (in $^\circ\text{C}$):
+Across the $16.0\text{ mA}$ active span between $4.0\text{ mA}$ ($0\%$) and $20.0\text{ mA}$ ($100\%$), loop current $I_{\text{mA}}$ scales linearly with process percentage $\text{Pct} \in [0, 100]$ via {{key:sc14:DP%}}, while an industrial **$\text{Pt100}$ Resistance Temperature Detector** ({{key:sc14:RTD}})—standardized to ice-point resistance $R_0 = 100.0\ \Omega$ at $0^\circ\text{C}$ with IEC 60751 platinum temperature coefficient $\alpha = 0.00385\ \Omega/(\Omega\cdot^\circ\text{C})$—follows the linear Callendar–Van Dusen relation at temperature $T$ (in $^\circ\text{C}$):
 
 $$I_{\text{mA}} = 4.0 + 16.0 \times \left(\frac{\text{Pct}}{100}\right)$$
 
-Here $\text{Pct}$ is the percentage of calibrated transmitter span, $I_{\text{mA}}$ is the loop current in milliamperes evaluated via {{key:sc14:mA}}, and $R(T)$ is the $\text{Pt100}$ sensor resistance in ohms evaluated via {{key:sc14:RTD}}. When the fixture's $0\text{--}3{,}000\text{ psi}$ hydraulic transmitter is pressurized to $1{,}875\text{ psi}$ ($\text{Pct} = (1875 / 3000) \times 100\% = 62.5\%$), keying `62.5` {{key:sc14:mA}} gives the calibrated loop current $I_{\text{mA}} = 4.0 + 16.0(0.625) = \mathbf{14.00\text{ mA}}$ (developing $14.0\text{ mA} \times 250\ \Omega = 3.50\text{ V}$ across the PLC's $250\ \Omega$ sense resistor), confirming that the transmitter is accurate and the intermittent alarm was caused by a loose terminal screw rather than hydraulic pressure loss.
+Here $\text{Pct}$ is the percentage of calibrated transmitter span, $I_{\text{mA}}$ is the loop current in milliamperes evaluated via {{key:sc14:DP%}}, and $R(T)$ is the $\text{Pt100}$ sensor resistance in ohms evaluated via {{key:sc14:RTD}}. When the fixture's $0\text{--}3{,}000\text{ psi}$ hydraulic transmitter is pressurized to $1{,}875\text{ psi}$ ($\text{Pct} = (1875 / 3000) \times 100\% = 62.5\%$), keying `62.5` {{key:sc14:DP%}} gives the calibrated loop current $I_{\text{mA}} = 4.0 + 16.0(0.625) = \mathbf{14.00\text{ mA}}$ (developing $14.0\text{ mA} \times 250\ \Omega = 3.50\text{ V}$ across the PLC's $250\ \Omega$ sense resistor), confirming that the transmitter is accurate and the intermittent alarm was caused by a loose terminal screw rather than hydraulic pressure loss.
 
-* **Calculator Interface:** Primary Key: {{key:sc14:mA}} • Expression / Workspace: `Four-to-twenty milliampere loop scaling` • Softkeys: {{keycap:mA}} {{keycap:RTD}}
+* **Calculator Interface:** Primary Key: {{key:sc14:DP%}} • Expression / Workspace: `Four-to-twenty milliampere loop scaling` • Softkeys: {{keycap:mA}} {{keycap:RTD}}
 
 
 ---
@@ -497,7 +497,7 @@ Once the 32-bit word is in native host order, the **IEEE 754 Single-Precision (`
 
 $$V_{\text{float}} = (-1)^S \times \left(1 + \frac{M}{2^{23}}\right) \times 2^{E - 127}$$
 
-On microcontrollers without floating-point hardware, **$Q_{m.n}$ Fixed-Point Scaling** ({{key:sc16:Q.n}} and {{key:sc16:FXP}}) instead converts between a real value and an integer scaled by $2^n$: $Q_{\text{int}} = \operatorname{round}(V_{\text{real}} \cdot 2^n)$ and $V_{\text{real}} = Q_{\text{int}} / 2^n$. When the biased exponent bits in an IEEE 754 word are all zero ($E = 0$), the representation shifts into subnormal gradual underflow with an implicit leading zero bit ($v = (-1)^S \times 2^{-126} \times 0.m$), avoiding sudden precision cliffs when subtracting nearly equal quantities. In the byte-swapped 32-bit telemetry word `0x41440000` (`0100 0001 0100 0100 0000 0000 0000 0000`), sign bit $S = 0$ indicates a positive value, biased exponent $E = \text{1000 0010}_2 = 130$ gives true exponent $e = 130 - 127 = +3$, and the fractional mantissa bits `.1000100..._2` evaluate to $2^{-1} + 2^{-5} = 0.5 + 0.03125 = 0.53125$, yielding $V_{\text{float}} = +1.53125 \times 2^3 = \mathbf{+12.25^\circ\text{C}}$ (while `0x41480000` $= 1{,}095{,}237{,}632$ decodes via {{key:sc16:FLT}} to $+1.5625 \times 2^3 = \mathbf{+12.50^\circ\text{C}}$, and pressing {{key:sc16:FLT}} on `12.5` encodes back to `1095237632` $= \text{0x41480000}$).
+On microcontrollers without floating-point hardware, **$Q_{m.n}$ Fixed-Point Scaling** ({{key:sc16:Q.n}} and {{key:sc16:▸FLT}}) instead converts between a real value and an integer scaled by $2^n$: $Q_{\text{int}} = \operatorname{round}(V_{\text{real}} \cdot 2^n)$ and $V_{\text{real}} = Q_{\text{int}} / 2^n$. When the biased exponent bits in an IEEE 754 word are all zero ($E = 0$), the representation shifts into subnormal gradual underflow with an implicit leading zero bit ($v = (-1)^S \times 2^{-126} \times 0.m$), avoiding sudden precision cliffs when subtracting nearly equal quantities. In the byte-swapped 32-bit telemetry word `0x41440000` (`0100 0001 0100 0100 0000 0000 0000 0000`), sign bit $S = 0$ indicates a positive value, biased exponent $E = \text{1000 0010}_2 = 130$ gives true exponent $e = 130 - 127 = +3$, and the fractional mantissa bits `.1000100..._2` evaluate to $2^{-1} + 2^{-5} = 0.5 + 0.03125 = 0.53125$, yielding $V_{\text{float}} = +1.53125 \times 2^3 = \mathbf{+12.25^\circ\text{C}}$ (while `0x41480000` $= 1{,}095{,}237{,}632$ decodes via {{key:sc16:FLT}} to $+1.5625 \times 2^3 = \mathbf{+12.50^\circ\text{C}}$, and pressing {{key:sc16:FLT}} on `12.5` encodes back to `1095237632` $= \text{0x41480000}$).
 
 * **Calculator Interface:** Primary Key: {{key:sc16:FLT}} • Expression / Workspace: `IEEE 754 binary32 encode/decode` • Softkeys: {{keycap:FLT}} {{keycap:F16}} {{keycap:F64}}
 
@@ -573,13 +573,13 @@ In these quantization equations, $N$ is the converter resolution in bits, $2^N$ 
 
 ### Eq. 9.3 — Resistor-Capacitor Filter Cutoff and Exponential Settling
 
-To prevent front-end charge-injection droop from degrading $\text{ENOB}$, the external RC anti-aliasing and sample-and-hold network ({{key:sc16:τ}}) of time constant $\tau = R C$ and $-3\text{ dB}$ cutoff frequency $f_c$ must settle following an input step until tracking error falls below half an LSB:
+To prevent front-end charge-injection droop from degrading $\text{ENOB}$, the external RC anti-aliasing and sample-and-hold network ({{key:sc16:MOD^}}) of time constant $\tau = R C$ and $-3\text{ dB}$ cutoff frequency $f_c$ must settle following an input step until tracking error falls below half an LSB:
 
 $$\tau = R \cdot C$$
 
 Full settling requires $t_{\text{acq}} \ge (N + 1)\ln(2)\,\tau$, or at least $9.01$ time constants for a 12-bit converter. On our vibration node's 12-bit {{key:sc16:ADC}} with reference $V_{\text{ref}} = 3.30\text{ V}$, the step size is $V_{\text{LSB}} = 3.30 / 4096 \approx \mathbf{0.80566\text{ mV/LSB}}$ ($805.66\ \mu\text{V}$), a DC bias input of $V_{\text{in}} = 1.65\text{ V}$ maps to mid-scale code $D = \lfloor (1.65 / 3.30) \times 4096 \rfloor = \mathbf{2{,}048}$ (`0x800`), and a live DMA register sample $D = 2{,}894$ (`0xB4E`) inverts in the {{key:sc16:ADC}} workspace (`D = V / R × 2^N`, softkeys {{keycap:D}}, {{keycap:V}}, {{keycap:R}}, {{keycap:N}}) to $V_{\text{in}} = 2894 \times 3.30 / 4096 = \mathbf{2.3316\text{ V}}$.
 
-* **Calculator Interface:** Primary Key: {{key:sc16:τ}} • Expression / Workspace: `RC anti-aliasing cutoff and settling` • Softkeys: {{keycap:τ}} {{keycap:fc}}
+* **Calculator Interface:** Primary Key: {{key:sc16:MOD^}} • Expression / Workspace: `RC anti-aliasing cutoff and settling` • Softkeys: {{keycap:τ}} {{keycap:fc}}
 
 
 ---
@@ -814,7 +814,7 @@ $$P_{\text{dBm}} = 10 \log_{10}\left(\frac{P_{\text{mW}}}{1\text{ mW}}\right) = 
 
 In these expressions, $P_{\text{dBm}}$ is the absolute power level in $\text{dBm}$, $P_{\text{mW}}$ is linear power in milliwatts, $P_{\text{W}} = P_{\text{mW}} / 1000$ is linear power in watts, and $Z_0$ is the transmission-line characteristic impedance in ohms ($\Omega$, standardized at $50\ \Omega$ for transmitters and $75\ \Omega$ for video/broadcast coax).
 
-* **Calculator Interface:** Primary Key: {{key:sc50:dBm}} • Expression / Workspace: `Decibel-milliwatt logarithmic power` • Softkeys: {{keycap:dBm}} {{keycap:▸dBm}} {{keycap:▸dBW}}
+* **Calculator Interface:** Primary Key: {{key:sc50:SKIN}} • Expression / Workspace: `Decibel-milliwatt logarithmic power` • Softkeys: {{keycap:dBm}} {{keycap:▸dBm}} {{keycap:▸dBW}}
 
 
 ---
@@ -866,7 +866,7 @@ $$\ell_{\lambda/4} = \frac{\lambda}{4} \cdot \text{VF} = \frac{c}{4 f} \cdot \te
 
 Here $f_{\text{MHz}}$ is the operating frequency in megahertz, $\lambda = c/f = 299.792458 / f_{\text{MHz}}\text{ m}$ is the free-space wavelength in meters, $\text{VF} = 1 / \sqrt{\varepsilon_r}$ is the coaxial cable velocity factor, and $Z_{\text{match}}$ is the geometric-mean characteristic impedance in ohms. At the repeater frequency of $f = 146.0\text{ MHz}$, the free-space wavelength is $\lambda = 299.792458 / 146.0 \approx \mathbf{2.0534\text{ m}}$ and a free-space quarter-wave whip measures $\ell_{\lambda/4} = 2.0534 / 4 \approx \mathbf{0.5133\text{ m}}$ ($51.33\text{ cm}$). Cut from foam-dielectric coaxial cable with velocity factor $\text{VF} = 0.82$, the physical quarter-wave stub length is $0.5133 \times 0.82 \approx \mathbf{0.4209\text{ m}}$ ($42.1\text{ cm}$). To match a $Z_S = 50\ \Omega$ line to a $Z_L = 112.5\ \Omega$ antenna resistance, the required quarter-wave section impedance is $Z_{\text{match}} = \sqrt{50 \times 112.5} = \sqrt{5625} = \mathbf{75.0\ \Omega}$, allowing standard $75\ \Omega$ video coax to serve as an exact quarter-wave transformer.
 
-* **Calculator Interface:** Primary Key: {{key:sc50:TLN}} • Expression / Workspace: `Quarter-wave transformer stub length` • Softkeys: {{keycap:TLN}} {{keycap:λ/L}}
+* **Calculator Interface:** Primary Key: {{key:sc50:μSTR}} • Expression / Workspace: `Quarter-wave transformer stub length` • Softkeys: {{keycap:TLN}} {{keycap:λ/L}}
 
 
 ---
@@ -905,7 +905,7 @@ $$P_{\text{rx,dBm}} = P_{\text{tx,dBm}} + G_{\text{dB}} - L_{\text{dB}}$$
 
 Here $P_{\text{rx,dBm}}$ is the unfaded received signal power in $\text{dBm}$, $S_{\text{min,dBm}}$ is the receiver's minimum sensitivity threshold for a target modulation scheme and bit-error rate, and $M_{\text{fade}}$ is the link's **Fade Margin** in $\text{dB}$ against heavy rain, snow, or atmospheric multipath ducting. Along terrestrial paths, microwave engineers also verify that intervening terrain obstacles maintain at least $60\%$ clearance of the First Fresnel Zone ($r_1 \approx 13.14\sqrt{d_{\text{km}}/(4 f_{\text{GHz}})}\text{ m}$) to prevent destructive diffraction fading.
 
-* **Calculator Interface:** Primary Key: {{key:sc50:LNK}} • Expression / Workspace: `LNK: R = P + G - L` • Softkeys: {{keycap:R}} {{keycap:P}} {{keycap:G}} {{keycap:L}}
+* **Calculator Interface:** Primary Key: {{key:sc50:PTCH}} • Expression / Workspace: `LNK: R = P + G - L` • Softkeys: {{keycap:R}} {{keycap:P}} {{keycap:G}} {{keycap:L}}
 
 
 ---
@@ -929,9 +929,9 @@ Thermal agitation of electrons sets the ultimate physical limit on radio recepti
 
 $$N_{\text{floor,dBm}} = 10 \log_{10}(k_B T_0 \cdot 1000) + 10 \log_{10}(B_{\text{Hz}}) \approx -173.977 + 10 \log_{10}(B_{\text{Hz}})$$
 
-Across a $B = 20\text{ MHz}$ channel at reference temperature $T_0 = 290\text{ K}$, {{key:sc50:Pₙ}} evaluates the thermal noise floor as $P_n = -174 + 10\log_{10}(20 \times 10^6) = -174 + 73.01 = \mathbf{-100.99\text{ dBm}}$ (or $\mathbf{-101.0\text{ dBm}}$).
+Across a $B = 20\text{ MHz}$ channel at reference temperature $T_0 = 290\text{ K}$, {{key:sc50:MDS}} evaluates the thermal noise floor as $P_n = -174 + 10\log_{10}(20 \times 10^6) = -174 + 73.01 = \mathbf{-100.99\text{ dBm}}$ (or $\mathbf{-101.0\text{ dBm}}$).
 
-* **Calculator Interface:** Primary Key: {{key:sc50:Pₙ}} • Expression / Workspace: `Johnson–Nyquist thermal noise floor` • Softkeys: {{keycap:Pₙ}} {{keycap:T₀}} {{keycap:kB}}
+* **Calculator Interface:** Primary Key: {{key:sc50:MDS}} • Expression / Workspace: `Johnson–Nyquist thermal noise floor` • Softkeys: {{keycap:Pₙ}} {{keycap:T₀}} {{keycap:kB}}
 
 
 ---
@@ -981,7 +981,7 @@ When a radio wave is received from a moving transmitter, wave crests are compres
 
 $$\Delta f_{\text{1-way}} = \frac{f_0 \cdot v}{c}$$
 
-For our CubeSat transmitting at $f_0 = 437.0\text{ MHz}$ ($4.37 \times 10^8\text{ Hz}$) with a radial closure speed of $v = 7500\text{ m/s}$ (`437` {{key:sc50:ENTER}} `7500` {{key:sc50:Δf}}), the one-way telemetry downlink shift in Register $X$ is $\Delta f_{\text{1-way}} = (4.37 \times 10^8 \times 7500) / 299{,}792{,}458 \approx \mathbf{10{,}932.6\text{ Hz}}$ ($10.93\text{ kHz}$), and the two-way monostatic radar shift in Register $Y$ is $\Delta f_{\text{2-way}} \approx \mathbf{21{,}865.1\text{ Hz}}$ ($21.87\text{ kHz}$). Because two-way radar return scales with $\sigma / ((4\pi)^3 R^4)$ ({{key:sc50:RCS}} with range $R$ in Register $Y$ and cross-section $\sigma$ in Register $X$), doubling a radar's maximum detection range $R_{\max}$ requires increasing transmitter power sixteen-fold ($2^4 = 16$, or $+12.04\text{ dB}$).
+For our CubeSat transmitting at $f_0 = 437.0\text{ MHz}$ ($4.37 \times 10^8\text{ Hz}$) with a radial closure speed of $v = 7500\text{ m/s}$ (`437` {{key:sc50:ENTER}} `7500` {{key:sc50:Δf}}), the one-way telemetry downlink shift in Register $X$ is $\Delta f_{\text{1-way}} = (4.37 \times 10^8 \times 7500) / 299{,}792{,}458 \approx \mathbf{10{,}932.6\text{ Hz}}$ ($10.93\text{ kHz}$), and the two-way monostatic radar shift in Register $Y$ is $\Delta f_{\text{2-way}} \approx \mathbf{21{,}865.1\text{ Hz}}$ ($21.87\text{ kHz}$). Because two-way radar return scales with $\sigma / ((4\pi)^3 R^4)$ ({{key:sc50:RDR}} with range $R$ in Register $Y$ and cross-section $\sigma$ in Register $X$), doubling a radar's maximum detection range $R_{\max}$ requires increasing transmitter power sixteen-fold ($2^4 = 16$, or $+12.04\text{ dB}$).
 
 * **Calculator Interface:** Primary Key: {{key:sc50:Δf}} • Expression / Workspace: `Doppler frequency shift and radar echo` • Softkeys: {{keycap:Δf}} {{keycap:RCS}}
 
@@ -1029,7 +1029,7 @@ $$C = \frac{n}{V} = \frac{W}{M \cdot V}$$
 
 Here $C$ is the target molar concentration in $\text{mol/L}$ ($\text{M}$), $V$ is the final solution volume in liters ($\text{L}$, where $1\text{ mL} = 10^{-3}\text{ L}$), $n$ is the dissolved solute amount in moles, $M$ is the reagent molar mass in $\text{g/mol}$, and $W$ is the dry mass in grams.
 
-* **Calculator Interface:** Primary Key: {{key:sc60:RXN}} • Expression / Workspace: `RXN: N = C × V` • Softkeys: {{keycap:N}} {{keycap:C}} {{keycap:V}}
+* **Calculator Interface:** Primary Key: {{key:sc60:C₁V₁}} • Expression / Workspace: `C1V1: C × V = D × U` • Softkeys: {{keycap:C}} {{keycap:V}} {{keycap:D}} {{keycap:U}}
 
 
 ---
@@ -1129,13 +1129,13 @@ Substituting our initial phosphate concentrations ($[\text{A}^-]_0 = 61.31\text{
 
 ### Eq. 17.5 — Volumetric Titration Equivalence Point
 
-When an analytical chemist standardizes an acid or base by **Volumetric Titration** ({{key:sc60:EQV}}), a burette dispenses a measured volume $V_A$ of titrant of known molarity $C_A$ (producing $\nu_A$ moles of $\text{H}^+$ or $\text{OH}^-$ per formula unit) into a sample volume $V_B$ of unknown molarity $C_B$ (accepting or donating $\nu_B$ equivalents per formula unit). At the stoichiometric **equivalence point**, total acid equivalents equal total base equivalents:
+When an analytical chemist standardizes an acid or base by **Volumetric Titration** ({{key:sc60:C₁V₁}}), a burette dispenses a measured volume $V_A$ of titrant of known molarity $C_A$ (producing $\nu_A$ moles of $\text{H}^+$ or $\text{OH}^-$ per formula unit) into a sample volume $V_B$ of unknown molarity $C_B$ (accepting or donating $\nu_B$ equivalents per formula unit). At the stoichiometric **equivalence point**, total acid equivalents equal total base equivalents:
 
 $$\nu_A \cdot C_A \cdot V_A = \nu_B \cdot C_B \cdot V_B \iff C_B = \left(\frac{\nu_A}{\nu_B}\right)\frac{C_A \cdot V_A}{V_B}$$
 
 For a **monoprotic** neutralization ($\nu_A = \nu_B = 1$, such as $\text{HCl} + \text{NaOH} \longrightarrow \text{NaCl} + \text{H}_2\text{O}$), equivalence simplifies to $C_A V_A = C_B V_B$: if $V_A = 24.50\text{ mL}$ of $C_A = 0.1000\text{ M}$ standard $\text{NaOH}$ neutralizes a $V_B = 25.00\text{ mL}$ monoprotic acid sample, the acid molarity is $C_B = (0.1000 \times 24.50) / 25.00 = \mathbf{0.0980\text{ M}}$.
 
-* **Calculator Interface:** Primary Key: {{key:sc60:EQV}} • Expression / Workspace: `Volumetric titration equivalence point` • Softkeys: {{keycap:EQV}} {{keycap:RXN}}
+* **Calculator Interface:** Primary Key: {{key:sc60:C₁V₁}} • Expression / Workspace: `Volumetric titration equivalence point` • Softkeys: {{keycap:C₁V₁}} {{keycap:BUF}}
 
 
 ---
@@ -1216,13 +1216,13 @@ Rearranging the balance enables backward calibration of the mixer's empirical fr
 
 ### Eq. 19.3 — Latent-Heat Flake Ice Mass Substitution
 
-When the required strike-water temperature $T_{\text{target}} = W$ falls below the temperature of municipal tap water ($T_{\text{tap}} = 21.0^\circ\text{C}$) and the bakery lacks a refrigerated water chiller, the baker substitutes crushed or flake ice for part of the liquid water mass $W_{\text{water}}$. Liquid water cools sensibly by one kilocalorie per kilogram for each degree Celsius dropped. Solid ice at $0^\circ\text{C}$, by contrast, absorbs approximately eighty kilocalories per kilogram in latent heat (recalled via {{key:sc78:ΔHf}}) solely to undergo the solid-to-liquid phase transition. Dividing the sensible cooling deficit by eighty determines the required flake-ice mass:
+When the required strike-water temperature $T_{\text{target}} = W$ falls below the temperature of municipal tap water ($T_{\text{tap}} = 21.0^\circ\text{C}$) and the bakery lacks a refrigerated water chiller, the baker substitutes crushed or flake ice for part of the liquid water mass $W_{\text{water}}$. Liquid water cools sensibly by one kilocalorie per kilogram for each degree Celsius dropped. Solid ice at $0^\circ\text{C}$, by contrast, absorbs approximately eighty kilocalories per kilogram in latent heat (recalled via {{key:sc78:PRIM}}) solely to undergo the solid-to-liquid phase transition. Dividing the sensible cooling deficit by eighty determines the required flake-ice mass:
 
 $$W_{\text{ice}} = \frac{W_{\text{water}} \cdot \left(T_{\text{tap}} - W\right)}{80}$$
 
 The remaining liquid tap-water addition is then simply the difference between total water and ice mass:
 
-* **Calculator Interface:** Primary Key: {{key:sc78:Tw}} / {{key:sc78:ΔHf}} • Expression / Workspace: `Stack: W × ΔT / 80` • Softkeys: {{keycap:Tw}} {{keycap:ΔHf}}
+* **Calculator Interface:** Primary Key: {{key:sc78:Tw}} / {{key:sc78:PRIM}} • Expression / Workspace: `Stack: W × ΔT / 80` • Softkeys: {{keycap:Tw}} {{keycap:ΔHf}}
 
 
 ---
@@ -1287,7 +1287,7 @@ $$C_{\text{EP}} = \frac{C_{\text{AP}}}{y_{\text{cum}}} = \frac{C_{\text{AP}}}{\p
 
 Multiplying that edible unit cost by portion serving weight $w_{\text{portion}}$ yields the raw plate protein cost:
 
-* **Calculator Interface:** Primary Key: {{key:sc78:CST}} • Expression / Workspace: `CST: P = C / (F / 100)` • Softkeys: {{keycap:P}} {{keycap:C}} {{keycap:F}}
+* **Calculator Interface:** Primary Key: {{key:sc78:BHE}} • Expression / Workspace: `CST: P = C / (F / 100)` • Softkeys: {{keycap:P}} {{keycap:C}} {{keycap:F}}
 
 
 ---
@@ -1300,7 +1300,7 @@ $$f = \frac{C}{P} \iff P = \frac{C}{f} = \frac{C}{1 - m} = C \left(1 + u\right)$
 
 The inverse transformations convert bidirectionally between gross margin $m$ and markup on cost $u$:
 
-* **Calculator Interface:** Primary Key: {{key:sc78:PRC}} • Expression / Workspace: `Food cost to gross margin hyperbolic mapping` • Softkeys: {{keycap:PRC}} {{keycap:CST}}
+* **Calculator Interface:** Primary Key: {{key:sc78:BHE}} • Expression / Workspace: `Food cost to gross margin hyperbolic mapping` • Softkeys: {{keycap:PRC}} {{keycap:CST}}
 
 
 ---
@@ -1338,13 +1338,13 @@ When a patient's total body weight $\text{TBW}$ exceeds $\text{IBW}$ by more tha
 
 ### Eq. 22.3 — Cockcroft–Gault Creatinine Clearance Estimation
 
-Creatinine is a nitrogenous breakdown product of creatine phosphate in skeletal muscle, released into blood plasma at a steady daily rate proportional to muscle mass and filtered freely by the renal glomeruli into the urine. At steady state, urinary creatinine excretion matches muscle creatinine production, making **Creatinine Clearance** ({{key:sc80:GFR}}, $C$)—the volume of plasma cleared of creatinine per minute ($\text{mL/min}$)—inversely proportional to steady-state serum creatinine ($S$, in $\text{mg/dL}$). Because skeletal muscle mass and nephron count decline linearly with adult age ($A$, in years), Donald Cockcroft and Henry Gault (1976) formulated bedside {{key:sc80:GFR}} from dosing weight $W$, using the empirical constant $72$ in the denominator and a $0.85$ factor in biological females ({{keycap:FEM}} in {{keycap:PAT}}) to reflect lower average skeletal muscle mass per kilogram:
+Creatinine is a nitrogenous breakdown product of creatine phosphate in skeletal muscle, released into blood plasma at a steady daily rate proportional to muscle mass and filtered freely by the renal glomeruli into the urine. At steady state, urinary creatinine excretion matches muscle creatinine production, making **Creatinine Clearance** ({{key:sc80:CrCl}}, $C$)—the volume of plasma cleared of creatinine per minute ($\text{mL/min}$)—inversely proportional to steady-state serum creatinine ($S$, in $\text{mg/dL}$). Because skeletal muscle mass and nephron count decline linearly with adult age ($A$, in years), Donald Cockcroft and Henry Gault (1976) formulated bedside {{key:sc80:CrCl}} from dosing weight $W$, using the empirical constant $72$ in the denominator and a $0.85$ factor in biological females ({{keycap:FEM}} in {{keycap:PAT}}) to reflect lower average skeletal muscle mass per kilogram:
 
 $$C_{\text{male}} = \frac{\left(140 - A\right) \cdot W}{72 \cdot S}$$
 
 A fifteen percent reduction accounts for lower average muscular mass in biological females:
 
-* **Calculator Interface:** Primary Key: {{key:sc80:GFR}} • Expression / Workspace: `GFR: C = (140 - A) × W / (72 × S)` • Softkeys: {{keycap:C}} {{keycap:A}} {{keycap:W}} {{keycap:S}}
+* **Calculator Interface:** Primary Key: {{key:sc80:CrCl}} • Expression / Workspace: `GFR: C = (140 - A) × W / (72 × S)` • Softkeys: {{keycap:C}} {{keycap:A}} {{keycap:W}} {{keycap:S}}
 
 
 ---
@@ -1355,9 +1355,9 @@ To replace daily insensible (respiratory and cutaneous) and urinary water losses
 
 $$R_{\text{maint,mL/hr}} = \begin{cases} 4 \cdot W & \text{if } W \le 10 \\ 40 + 2\left(W - 10\right) & \text{if } 10 < W \le 20 \\ 60 + 1\left(W - 20\right) & \text{if } W > 20 \end{cases}$$
 
-Across clinical nutrition ({{key:sc80:REE}}) and veterinary medicine ({{key:sc80:VET}}), basal caloric demand follows Max Kleiber's $3/4$-power allometric **Resting Energy Expenditure** (in $\text{kcal/day}$):
+Across clinical nutrition ({{key:sc80:BMR}}) and veterinary medicine ({{key:sc80:VET}}), basal caloric demand follows Max Kleiber's $3/4$-power allometric **Resting Energy Expenditure** (in $\text{kcal/day}$):
 
-* **Calculator Interface:** Primary Key: {{key:sc80:IV}} • Expression / Workspace: `Holliday–Segar pediatric 4-2-1 fluid rate` • Softkeys: {{keycap:IV}} {{keycap:DOS}}
+* **Calculator Interface:** Primary Key: {{key:sc80:OSM}} • Expression / Workspace: `Holliday–Segar pediatric 4-2-1 fluid rate` • Softkeys: {{keycap:IV}} {{keycap:DOS}}
 
 
 ---
@@ -1377,13 +1377,13 @@ The active drug concentration $C$ in micrograms per milliliter reflects the phar
 
 ### Eq. 23.2 — Gravity Drop Frequency from Volumetric Flow
 
-Every manual intravenous administration set manufactures its drip-chamber orifice to form drops of a fixed volumetric size, specified by the tubing **Drop Factor** ($DF_{\text{gtt/mL}}$, in drops per milliliter, $\text{gtt/mL}$). Standard adult **macro-drip** sets deliver $10$, $15$, or $20\text{ gtt/mL}$, whereas pediatric and critical-care **micro-drip** sets use a fine stainless-steel needle orifice that delivers $60\text{ gtt/mL}$. Multiplying the hourly volumetric flow rate $R_{\text{mL/hr}}$ by $DF_{\text{gtt/mL}}$ gives drops per hour, and dividing by $60\text{ min/hr}$ yields the **Gravity Drip Rate** ({{key:sc80:gtt}}, $R_{\text{gtt/min}}$, in drops per minute):
+Every manual intravenous administration set manufactures its drip-chamber orifice to form drops of a fixed volumetric size, specified by the tubing **Drop Factor** ($DF_{\text{gtt/mL}}$, in drops per milliliter, $\text{gtt/mL}$). Standard adult **macro-drip** sets deliver $10$, $15$, or $20\text{ gtt/mL}$, whereas pediatric and critical-care **micro-drip** sets use a fine stainless-steel needle orifice that delivers $60\text{ gtt/mL}$. Multiplying the hourly volumetric flow rate $R_{\text{mL/hr}}$ by $DF_{\text{gtt/mL}}$ gives drops per hour, and dividing by $60\text{ min/hr}$ yields the **Gravity Drip Rate** ({{key:sc80:421}}, $R_{\text{gtt/min}}$, in drops per minute):
 
 $$R_{\text{gtt/min}} = \frac{R_{\text{mL/hr}} \cdot DF_{\text{gtt/mL}}}{60}$$
 
-In a $60\text{ gtt/mL}$ micro-drip chamber: when $DF_{\text{gtt/mL}} = 60$, the ratio $60 / 60$ equals unity, so $R_{\text{gtt/min}} = R_{\text{mL/hr}}$ numerically. For our ICU transport running at $R_{\text{mL/hr}} = 15.00\text{ mL/hr}$, a macro-drip set with $DF = 15\text{ gtt/mL}$ produces a drip rate via {{key:sc80:gtt}} of $R_{\text{gtt/min}} = (15.00 \times 15) / 60 = \mathbf{3.75\text{ gtt/min}}$, whereas switching to a $60\text{ gtt/mL}$ micro-drip chamber raises the drip frequency to $\mathbf{15.00\text{ gtt/min}}$ (one drop every $4.0\text{ seconds}$).
+In a $60\text{ gtt/mL}$ micro-drip chamber: when $DF_{\text{gtt/mL}} = 60$, the ratio $60 / 60$ equals unity, so $R_{\text{gtt/min}} = R_{\text{mL/hr}}$ numerically. For our ICU transport running at $R_{\text{mL/hr}} = 15.00\text{ mL/hr}$, a macro-drip set with $DF = 15\text{ gtt/mL}$ produces a drip rate via {{key:sc80:421}} of $R_{\text{gtt/min}} = (15.00 \times 15) / 60 = \mathbf{3.75\text{ gtt/min}}$, whereas switching to a $60\text{ gtt/mL}$ micro-drip chamber raises the drip frequency to $\mathbf{15.00\text{ gtt/min}}$ (one drop every $4.0\text{ seconds}$).
 
-* **Calculator Interface:** Primary Key: {{key:sc80:gtt}} • Expression / Workspace: `Gravity drop frequency from flow rate` • Softkeys: {{keycap:gtt}} {{keycap:DRP}}
+* **Calculator Interface:** Primary Key: {{key:sc80:421}} • Expression / Workspace: `Gravity drop frequency from flow rate` • Softkeys: {{keycap:gtt}} {{keycap:DRP}}
 
 
 ---
@@ -1394,9 +1394,9 @@ Vasoactive infusions are titrated to restore organ perfusion pressure and cardia
 
 $$\text{MAP} = \text{DBP} + \frac{1}{3}\left(\text{SBP} - \text{DBP}\right) = \frac{\text{SBP} + 2 \cdot \text{DBP}}{3}$$
 
-Multiplying heart rate $H$ ($\text{bpm}$) by stroke volume $S$ ($\text{mL/beat}$) and dividing by $1000\text{ mL/L}$ gives **Cardiac Output** ({{key:sc80:ICU}}, $Q = H \cdot S / 1000\text{ L/min}$). Simultaneously, Charles Baxter's 1968 **Parkland Formula** ({{key:sc80:BRN}}) sizes the total $24\text{-hour}$ Lactated Ringer's crystalloid resuscitation volume $V$ (in $\text{mL}$) from patient weight $W$ (pre-populated from {{keycap:PAT}}) and the percentage of Total Body Surface Area burned ($B = \%\,\text{TBSA}$, entered as a whole number such as $35$ for $35\%$):
+Multiplying heart rate $H$ ($\text{bpm}$) by stroke volume $S$ ($\text{mL/beat}$) and dividing by $1000\text{ mL/L}$ gives **Cardiac Output** ({{key:sc80:SVR}}, $Q = H \cdot S / 1000\text{ L/min}$). Simultaneously, Charles Baxter's 1968 **Parkland Formula** ({{key:sc80:BRN}}) sizes the total $24\text{-hour}$ Lactated Ringer's crystalloid resuscitation volume $V$ (in $\text{mL}$) from patient weight $W$ (pre-populated from {{keycap:PAT}}) and the percentage of Total Body Surface Area burned ($B = \%\,\text{TBSA}$, entered as a whole number such as $35$ for $35\%$):
 
-* **Calculator Interface:** Primary Key: {{key:sc80:ICU}} • Expression / Workspace: `Mean arterial pressure and Parkland resuscitation` • Softkeys: {{keycap:ICU}} {{keycap:BRN}}
+* **Calculator Interface:** Primary Key: {{key:sc80:SVR}} • Expression / Workspace: `Mean arterial pressure and Parkland resuscitation` • Softkeys: {{keycap:ICU}} {{keycap:BRN}}
 
 
 ---
@@ -1461,9 +1461,9 @@ $$A = A_0 \cdot 2^{-T / H} = A_0 \cdot \exp\left(-\frac{\ln 2}{H} \cdot T\right)
 
 Inverting the relationship solves for the required compounding pre-calibration activity $A_0 = A \cdot 2^{T/H}$ needed to deliver a target patient dose at injection time, or evaluates the decay time $T = -H \frac{\ln(A / A_0)}{\ln 2}$.
 
-On the SC-80, staging initial activity $A_0$ in Register $Y$ and elapsed time $T$ in Register $X$ before pressing {{key:sc80:VIL}} calculates the remaining activity $A$ (using isotope half-life $H$ stored in variable `H`, defaulting to $6.0\text{ hours}$ for Technetium-$99\text{m}$). In the bidirectional Equation Solver Workspace ({{key:XEQ}} {{key:sc80:VIL}}), the calculator displays `RAD: DECAY / HL` with governing equation `A = A0 × 2^(-T / H)` and softkeys {{keycap:A}}, {{keycap:O}}, {{keycap:T}}, and {{keycap:H}}.
+On the SC-80, staging initial activity $A_0$ in Register $Y$ and elapsed time $T$ in Register $X$ before pressing {{key:sc80:RAD}} calculates the remaining activity $A$ (using isotope half-life $H$ stored in variable `H`, defaulting to $6.0\text{ hours}$ for Technetium-$99\text{m}$). In the bidirectional Equation Solver Workspace ({{key:XEQ}} {{key:sc80:RAD}}), the calculator displays `RAD: DECAY / HL` with governing equation `A = A0 × 2^(-T / H)` and softkeys {{keycap:A}}, {{keycap:O}}, {{keycap:T}}, and {{keycap:H}}.
 
-* **Calculator Interface:** Primary Key: {{key:sc80:VIL}} • Expression / Workspace: `RAD: A = A0 × 2^(-T / H)` • Softkeys: {{keycap:A}} {{keycap:O}} {{keycap:T}} {{keycap:H}}
+* **Calculator Interface:** Primary Key: {{key:sc80:RAD}} • Expression / Workspace: `RAD: A = A0 × 2^(-T / H)` • Softkeys: {{keycap:A}} {{keycap:O}} {{keycap:T}} {{keycap:H}}
 
 
 ---
